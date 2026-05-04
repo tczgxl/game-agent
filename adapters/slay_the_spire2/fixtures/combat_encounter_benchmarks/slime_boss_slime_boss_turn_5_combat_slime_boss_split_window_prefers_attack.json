@@ -1,0 +1,285 @@
+﻿{
+  "schema_version": "combat_benchmark_v1",
+  "benchmark_name": "slime_boss__slime_boss__turn_5__combat_slime_boss_split_window_prefers_attack",
+  "benchmark_tag": "split_window",
+  "source": {
+    "source_type": "fast_decision_smoke",
+    "fixture_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\fast_decision_smoke.json",
+    "fixture_item_index": 17,
+    "scenario_name": "combat_slime_boss_split_window_prefers_attack",
+    "builder": "_build_combat_fast_decision",
+    "user_text": "打哪张"
+  },
+  "identity": {
+    "screen": "COMBAT",
+    "scene_key": "slime_boss_floor_33",
+    "state_id": "combat_slime_boss_split_window_prefers_attack_slime_boss_turn_5",
+    "turn": 5,
+    "character_id": "ironclad",
+    "player_hp": 58,
+    "player_block": 0,
+    "player_energy": 2,
+    "enemy_count": 1,
+    "encounter_signature": "Slime Boss"
+  },
+  "encounter_context": {
+    "profile_id": "slime_boss",
+    "display_name": "Slime Boss",
+    "active_tags": [
+      "slime_boss"
+    ],
+    "source": "fast_decision_smoke",
+    "scenario_name": "combat_slime_boss_split_window_prefers_attack",
+    "review_focus": "Reward safe split progress instead of low-impact defense when split timing matters."
+  },
+  "state": {
+    "screen": "COMBAT",
+    "run": {
+      "character_id": "ironclad",
+      "character_name": "Ironclad",
+      "current_hp": 58,
+      "max_hp": 80,
+      "gold": 302,
+      "floor": 33,
+      "relics": [],
+      "deck": [
+        {
+          "name": "Bash"
+        },
+        {
+          "name": "Defend"
+        }
+      ]
+    },
+    "turn": 5,
+    "combat": {
+      "player": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "energy": 2,
+        "block": 0
+      },
+      "enemies": [
+        {
+          "index": 0,
+          "name": "Slime Boss",
+          "current_hp": 74,
+          "max_hp": 140,
+          "is_alive": true,
+          "is_hittable": true,
+          "intents": [
+            {
+              "intent_type": "ATTACK",
+              "label": "5",
+              "total_damage": 5
+            }
+          ]
+        }
+      ],
+      "hand": [
+        {
+          "index": 0,
+          "name": "Bash",
+          "card_type": "Attack",
+          "description": "Deal 8 damage. Apply 2 Vulnerable.",
+          "energy_cost": 2,
+          "playable": true,
+          "requires_target": true,
+          "valid_target_indices": [
+            0
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Defend",
+          "card_type": "Skill",
+          "description": "Gain 5 Block.",
+          "energy_cost": 1,
+          "playable": true,
+          "requires_target": false
+        }
+      ]
+    },
+    "available_actions": [
+      "play_card",
+      "end_turn"
+    ]
+  },
+  "expected_action": {
+    "action_name": "play_card",
+    "card_index": 0,
+    "target_index": 0,
+    "candidate_id": "play_card|0|0",
+    "card_id": "Bash",
+    "card_name": "Bash",
+    "target_name": "Slime Boss",
+    "confidence": 0.75,
+    "decision_tags": [
+      "play_card",
+      "split_window",
+      "slime_boss"
+    ]
+  },
+  "expected_candidate": {
+    "candidate_id": "play_card|0|0",
+    "action_name": "play_card",
+    "card_index": 0,
+    "target_index": 0,
+    "label": "Bash",
+    "card_name": "Bash",
+    "card_id": "Bash",
+    "card_type": "Attack",
+    "enabled": true,
+    "reason": "这一步能把 Slime Boss 压进分裂线，通常比单纯平推更值。",
+    "headline": "局面判断：这一手能把 Slime Boss 压进分裂线，原始缺口 5，打完后剩 5。",
+    "teaching": "教学重点：只要血线缓冲允许，主动把 Slime Boss 推进合理分裂，通常比单纯多挡几点更值。",
+    "matchup_note": "对局提醒：Slime Boss 要提前管理分裂线，安全压进分裂通常比平推更重要。",
+    "target_name": "Slime Boss",
+    "target_reason": "目标选择：先点【Slime Boss】，因为这一步能把它压进分裂线。",
+    "notes": [
+      "仅基于当前可见信息的预估。",
+      "Slime Boss 要提前规划分裂线；安全压进分裂通常比平推更值。"
+    ],
+    "matchup_tags": [
+      "slime_boss"
+    ],
+    "action": {
+      "action_name": "play_card",
+      "card_index": 0,
+      "target_index": 0
+    },
+    "features": {
+      "is_end_turn": 0.0,
+      "is_play_card": 1.0,
+      "card_cost": 2.0,
+      "card_damage": 0.0,
+      "card_block": 0.0,
+      "projected_damage": 8.0,
+      "projected_block_delta": 0.0,
+      "projected_self_damage": 0.0,
+      "projected_unblocked_after": 5.0,
+      "gap_reduction": 0.0,
+      "gap_remaining_ratio": 1.0,
+      "post_gap_leq_one": 0.0,
+      "post_gap_zero": 0.0,
+      "projected_kill_count": 0.0,
+      "projected_prevented_damage": 0.0,
+      "remaining_energy": 0.0,
+      "local_confidence": 0.75,
+      "targets_all_enemies": 0.0,
+      "requires_target": 1.0,
+      "is_attack": 1.0,
+      "is_skill": 0.0,
+      "is_power": 0.0,
+      "target_current_hp": 74.0,
+      "target_remaining_hp_after": 66.0,
+      "target_damage_ratio": 0.1081,
+      "target_intent_damage": 5.0,
+      "target_is_attacker": 1.0,
+      "projected_split_triggered": 1.0,
+      "skill_tax_attack": 0.0,
+      "skill_tax_skill": 0.0
+    },
+    "feature_vector": [
+      0.0,
+      1.0,
+      2.0,
+      0.0,
+      0.0,
+      8.0,
+      0.0,
+      0.0,
+      5.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.75,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      74.0,
+      66.0,
+      0.1081,
+      5.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    "preview": {
+      "phase": "COMBAT",
+      "action_name": "play_card",
+      "label": "Bash",
+      "enabled": true,
+      "card_index": 0,
+      "target_index": 0,
+      "target_name": "Slime Boss",
+      "energy_cost": 2,
+      "projected_damage": 8,
+      "projected_block_delta": 0,
+      "projected_self_damage": 0,
+      "projected_block_after": 0,
+      "projected_incoming_after": 5,
+      "projected_unblocked_after": 5,
+      "projected_kill_count": 0,
+      "projected_prevented_damage": 0,
+      "remaining_energy": 0,
+      "confidence": 0.75,
+      "reason": "这一步能把 Slime Boss 压进分裂线，通常比单纯平推更值。",
+      "notes": [
+        "仅基于当前可见信息的预估。",
+        "Slime Boss 要提前规划分裂线；安全压进分裂通常比平推更值。"
+      ],
+      "matchup_tags": [
+        "slime_boss"
+      ],
+      "alternative_line": "为什么不先打【Defend】：【Bash】这一步能把 Slime Boss 压进分裂线。",
+      "target_pick_reason": "preferred_target",
+      "target_reason": "目标选择：先点【Slime Boss】，因为这一步能把它压进分裂线。",
+      "projected_split_triggered": true,
+      "projected_enemies": [
+        {
+          "index": 0,
+          "name": "Slime Boss",
+          "enemy_id": "",
+          "current_hp": 66,
+          "max_hp": 140,
+          "is_alive": true,
+          "is_hittable": true,
+          "intents": [
+            {
+              "intent_type": "ATTACK",
+              "label": "5",
+              "total_damage": 5
+            }
+          ]
+        }
+      ],
+      "targets_all_enemies": false,
+      "headline": "局面判断：这一手能把 Slime Boss 压进分裂线，原始缺口 5，打完后剩 5。",
+      "teaching": "教学重点：只要血线缓冲允许，主动把 Slime Boss 推进合理分裂，通常比单纯多挡几点更值。",
+      "matchup_note": "对局提醒：Slime Boss 要提前管理分裂线，安全压进分裂通常比平推更重要。",
+      "best_alternative": {
+        "label": "Defend",
+        "card_index": 1,
+        "target_index": null,
+        "target_name": "",
+        "reason": "这一步能补住一部分当前伤害缺口，同时不完全放掉节奏。",
+        "projected_unblocked_after": 0,
+        "projected_damage": 0,
+        "projected_block_delta": 5
+      }
+    },
+    "candidate_index": 0
+  },
+  "notes": {
+    "label_quality": "scenario_authored",
+    "summary": "Reward safe split progress instead of low-impact defense when split timing matters."
+  }
+}

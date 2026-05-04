@@ -1,0 +1,142 @@
+{
+  "results": [
+    {
+      "name": "captured_focus",
+      "accuracy": 0.50994,
+      "top3_accuracy": 0.835984,
+      "pairwise_accuracy": 0.752047,
+      "avg_regret_weighted_error": 2.897555,
+      "params": {
+        "name": "captured_focus",
+        "teacher_label_weight": 12.0,
+        "local_teacher_weight": 0.7,
+        "manual_label_weight": 12.0,
+        "reward_weight_scale": 0.1,
+        "intent_zero_loss_weight": 1.05,
+        "intent_low_loss_weight": 1.0,
+        "intent_mid_loss_weight": 1.0,
+        "intent_all_in_weight": 0.95,
+        "intent_transition_weight": 0.95,
+        "intent_cycle_weight": 0.9,
+        "intent_finisher_weight": 1.0
+      },
+      "policy_path": "c:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\tuning\\combat_linear_ranker_policy_captured_focus.json",
+      "eval_path": "c:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\tuning\\combat_linear_ranker_policy_captured_focus_eval.json"
+    },
+    {
+      "name": "local_boost_2",
+      "accuracy": 0.508946,
+      "top3_accuracy": 0.83499,
+      "pairwise_accuracy": 0.751913,
+      "avg_regret_weighted_error": 2.929414,
+      "params": {
+        "name": "local_boost_2",
+        "teacher_label_weight": 10.0,
+        "local_teacher_weight": 0.8,
+        "manual_label_weight": 10.0,
+        "reward_weight_scale": 0.2,
+        "intent_zero_loss_weight": 1.15,
+        "intent_low_loss_weight": 1.05,
+        "intent_mid_loss_weight": 0.95,
+        "intent_all_in_weight": 0.9,
+        "intent_transition_weight": 1.2,
+        "intent_cycle_weight": 1.25,
+        "intent_finisher_weight": 1.35
+      },
+      "policy_path": "c:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\tuning\\combat_linear_ranker_policy_local_boost_2.json",
+      "eval_path": "c:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\tuning\\combat_linear_ranker_policy_local_boost_2_eval.json"
+    },
+    {
+      "name": "transition_flat",
+      "accuracy": 0.507952,
+      "top3_accuracy": 0.83499,
+      "pairwise_accuracy": 0.752182,
+      "avg_regret_weighted_error": 2.897376,
+      "params": {
+        "name": "transition_flat",
+        "teacher_label_weight": 14.0,
+        "local_teacher_weight": 0.5,
+        "manual_label_weight": 12.0,
+        "reward_weight_scale": 0.2,
+        "intent_zero_loss_weight": 1.1,
+        "intent_low_loss_weight": 1.0,
+        "intent_mid_loss_weight": 1.0,
+        "intent_all_in_weight": 0.95,
+        "intent_transition_weight": 1.0,
+        "intent_cycle_weight": 1.0,
+        "intent_finisher_weight": 1.1
+      },
+      "policy_path": "c:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\tuning\\combat_linear_ranker_policy_transition_flat.json",
+      "eval_path": "c:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\tuning\\combat_linear_ranker_policy_transition_flat_eval.json"
+    },
+    {
+      "name": "base_ref",
+      "accuracy": 0.507952,
+      "top3_accuracy": 0.833996,
+      "pairwise_accuracy": 0.750839,
+      "avg_regret_weighted_error": 2.914205,
+      "params": {
+        "name": "base_ref",
+        "teacher_label_weight": 16.0,
+        "local_teacher_weight": 0.25,
+        "manual_label_weight": 12.0,
+        "reward_weight_scale": 0.35,
+        "intent_zero_loss_weight": 1.15,
+        "intent_low_loss_weight": 1.05,
+        "intent_mid_loss_weight": 0.95,
+        "intent_all_in_weight": 0.9,
+        "intent_transition_weight": 1.2,
+        "intent_cycle_weight": 1.25,
+        "intent_finisher_weight": 1.35
+      },
+      "policy_path": "c:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\tuning\\combat_linear_ranker_policy_base_ref.json",
+      "eval_path": "c:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\tuning\\combat_linear_ranker_policy_base_ref_eval.json"
+    },
+    {
+      "name": "local_boost_1",
+      "accuracy": 0.506958,
+      "top3_accuracy": 0.83499,
+      "pairwise_accuracy": 0.751108,
+      "avg_regret_weighted_error": 2.922714,
+      "params": {
+        "name": "local_boost_1",
+        "teacher_label_weight": 12.0,
+        "local_teacher_weight": 0.6,
+        "manual_label_weight": 12.0,
+        "reward_weight_scale": 0.25,
+        "intent_zero_loss_weight": 1.15,
+        "intent_low_loss_weight": 1.05,
+        "intent_mid_loss_weight": 0.95,
+        "intent_all_in_weight": 0.9,
+        "intent_transition_weight": 1.2,
+        "intent_cycle_weight": 1.25,
+        "intent_finisher_weight": 1.35
+      },
+      "policy_path": "c:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\tuning\\combat_linear_ranker_policy_local_boost_1.json",
+      "eval_path": "c:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\tuning\\combat_linear_ranker_policy_local_boost_1_eval.json"
+    },
+    {
+      "name": "reward_low",
+      "accuracy": 0.506958,
+      "top3_accuracy": 0.833996,
+      "pairwise_accuracy": 0.750973,
+      "avg_regret_weighted_error": 2.922714,
+      "params": {
+        "name": "reward_low",
+        "teacher_label_weight": 16.0,
+        "local_teacher_weight": 0.25,
+        "manual_label_weight": 12.0,
+        "reward_weight_scale": 0.15,
+        "intent_zero_loss_weight": 1.15,
+        "intent_low_loss_weight": 1.05,
+        "intent_mid_loss_weight": 0.95,
+        "intent_all_in_weight": 0.9,
+        "intent_transition_weight": 1.2,
+        "intent_cycle_weight": 1.25,
+        "intent_finisher_weight": 1.35
+      },
+      "policy_path": "c:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\tuning\\combat_linear_ranker_policy_reward_low.json",
+      "eval_path": "c:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\tuning\\combat_linear_ranker_policy_reward_low_eval.json"
+    }
+  ]
+}

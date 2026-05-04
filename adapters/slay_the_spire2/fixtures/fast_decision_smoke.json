@@ -1,0 +1,2166 @@
+[
+  {
+    "name": "event_prefers_remove_option",
+    "builder": "_build_event_fast_decision",
+    "builder_expect": {
+      "type": "event_choice",
+      "action_name": "choose_event_option",
+      "option_index": 1
+    },
+    "user_text": "which option",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "EVENT",
+        "decision_type": "event_choice",
+        "action_name": "choose_event_option",
+        "option_index": 1
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "EVENT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 72,
+        "max_hp": 80,
+        "gold": 99,
+        "floor": 3,
+        "relics": [],
+        "deck": [
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Defend" },
+          { "name": "Defend" },
+          { "name": "Defend" },
+          { "name": "Defend" },
+          { "name": "Bash" }
+        ]
+      },
+      "event": {
+        "title": "Custom Test Event",
+        "description": "A simple test event with visible choices only.",
+        "options": [
+          {
+            "index": 0,
+            "title": "Take 75 Gold",
+            "description": "Gain 75 Gold.",
+            "is_locked": false
+          },
+          {
+            "index": 1,
+            "title": "Remove a card",
+            "description": "Remove a card from your deck.",
+            "is_locked": false
+          },
+          {
+            "index": 2,
+            "title": "Leave",
+            "description": "Leave.",
+            "is_locked": false
+          }
+        ]
+      },
+      "available_actions": [
+        "choose_event_option"
+      ]
+    }
+  },
+  {
+    "name": "map_prefers_event_route",
+    "builder": "_build_map_fast_decision",
+    "builder_expect": {
+      "type": "map_route",
+      "action_name": "choose_map_node",
+      "option_index": 2
+    },
+    "user_text": "which path",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "MAP",
+        "decision_type": "map_route",
+        "action_name": "choose_map_node",
+        "option_index": 2
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "MAP",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 72,
+        "max_hp": 80,
+        "gold": 99,
+        "floor": 3,
+        "relics": [],
+        "deck": [
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Defend" },
+          { "name": "Defend" },
+          { "name": "Defend" },
+          { "name": "Defend" },
+          { "name": "Bash" }
+        ]
+      },
+      "map": {
+        "available_nodes": [
+          { "index": 0, "node_type": "event", "row": 5, "col": 0 },
+          { "index": 1, "node_type": "monster", "row": 5, "col": 1 },
+          { "index": 2, "node_type": "rest", "row": 5, "col": 2 }
+        ],
+        "nodes": [
+          {
+            "row": 5,
+            "col": 0,
+            "node_type": "event",
+            "children": [
+              { "row": 6, "col": 0 }
+            ]
+          },
+          {
+            "row": 5,
+            "col": 1,
+            "node_type": "monster",
+            "children": [
+              { "row": 6, "col": 1 }
+            ]
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "node_type": "rest",
+            "children": [
+              { "row": 6, "col": 2 }
+            ]
+          },
+          { "row": 6, "col": 0, "node_type": "event", "children": [] },
+          { "row": 6, "col": 1, "node_type": "monster", "children": [] },
+          { "row": 6, "col": 2, "node_type": "shop", "children": [] }
+        ]
+      },
+      "available_actions": [
+        "choose_map_node"
+      ]
+    }
+  },
+  {
+    "name": "combat_safe_summary_prefers_defend_first",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 1
+    },
+    "user_text": "what should i play",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "COMBAT",
+        "decision_type": "combat_safe_summary",
+        "action_name": "play_card",
+        "card_index": 1
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 70,
+        "max_hp": 80,
+        "gold": 99,
+        "floor": 2,
+        "relics": [],
+        "deck": [
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Defend" },
+          { "name": "Defend" },
+          { "name": "Defend" },
+          { "name": "Defend" },
+          { "name": "Bash" }
+        ]
+      },
+      "turn": 1,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 3,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "Jaw Worm",
+            "current_hp": 42,
+            "max_hp": 42,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "6",
+                "total_damage": 6
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Strike",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0]
+          },
+          {
+            "index": 1,
+            "name": "Defend",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          },
+          {
+            "index": 2,
+            "name": "Bash",
+            "energy_cost": 2,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0]
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_single_target_card_uses_only_target",
+    "builder": "_build_combat_fast_decision",
+  "builder_expect": {
+    "type": "combat_safe_summary",
+    "action_name": "play_card",
+    "card_index": 0,
+    "target_index": 0
+  },
+    "user_text": "play?",
+    "fast_path_expect": {
+    "meta": {
+      "screen": "COMBAT",
+      "decision_type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 0,
+      "target_index": 0
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 68,
+        "max_hp": 80,
+        "gold": 99,
+        "floor": 2,
+        "relics": [],
+        "deck": [
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Defend" },
+          { "name": "Defend" },
+          { "name": "Defend" },
+          { "name": "Defend" },
+          { "name": "Bash" }
+        ]
+      },
+      "turn": 2,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 2,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "Cultist",
+            "current_hp": 48,
+            "max_hp": 48,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "BUFF",
+                "label": "Ritual",
+                "total_damage": 0
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Bash",
+            "energy_cost": 2,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0]
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_no_playable_cards_ends_turn",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_end_turn",
+      "action_name": "end_turn"
+    },
+    "user_text": "end turn?",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "COMBAT",
+        "decision_type": "combat_end_turn",
+        "action_name": "end_turn"
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 60,
+        "max_hp": 80,
+        "gold": 99,
+        "floor": 2,
+        "relics": [],
+        "deck": [
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Defend" },
+          { "name": "Defend" },
+          { "name": "Defend" },
+          { "name": "Defend" },
+          { "name": "Bash" }
+        ]
+      },
+      "turn": 3,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 0,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "Jaw Worm",
+            "current_hp": 36,
+            "max_hp": 42,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "8",
+                "total_damage": 8
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Strike",
+            "energy_cost": 1,
+            "playable": false,
+            "requires_target": true,
+            "valid_target_indices": [0],
+            "unplayable_reason": "Not enough energy"
+          },
+          {
+            "index": 1,
+            "name": "Defend",
+            "energy_cost": 1,
+            "playable": false,
+            "requires_target": false,
+            "unplayable_reason": "Not enough energy"
+          }
+        ]
+      },
+      "available_actions": [
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_skips_risky_pain_card_and_keeps_single_step",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 0,
+      "target_index": 0
+    },
+    "user_text": "选牌？",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "COMBAT",
+        "decision_type": "combat_safe_summary",
+        "action_name": "play_card",
+        "card_index": 0,
+        "target_index": 0
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 62,
+        "max_hp": 80,
+        "gold": 87,
+        "floor": 4,
+        "relics": [],
+        "deck": [
+          { "name": "打击" },
+          { "name": "打击" },
+          { "name": "打击" },
+          { "name": "打击" },
+          { "name": "打击" },
+          { "name": "防御" },
+          { "name": "防御" },
+          { "name": "防御" },
+          { "name": "防御" },
+          { "name": "痛殴" }
+        ]
+      },
+      "turn": 2,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 3,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "旧日雕像",
+            "current_hp": 38,
+            "max_hp": 40,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "BUFF",
+                "label": "准备",
+                "total_damage": 0
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "打击",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0]
+          },
+          {
+            "index": 1,
+            "name": "防御",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          },
+          {
+            "index": 2,
+            "name": "防御",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          },
+          {
+            "index": 3,
+            "name": "痛殴",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0]
+          },
+          {
+            "index": 4,
+            "name": "打击",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0]
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_recognizes_block_skill_by_description",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 0
+    },
+    "user_text": "这手打什么",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "COMBAT",
+        "decision_type": "combat_safe_summary",
+        "action_name": "play_card",
+        "card_index": 0
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 41,
+        "max_hp": 80,
+        "gold": 111,
+        "floor": 11,
+        "relics": [],
+        "deck": [
+          { "name": "Shrug It Off" },
+          { "name": "Strike" },
+          { "name": "Strike" },
+          { "name": "Bash" }
+        ]
+      },
+      "turn": 2,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 2,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "Spheric Guardian",
+            "current_hp": 33,
+            "max_hp": 40,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "11",
+                "total_damage": 11
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Shrug It Off",
+            "card_type": "Skill",
+            "description": "Gain 8 Block. Draw 1 card.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          },
+          {
+            "index": 1,
+            "name": "Strike",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0]
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_multi_target_safe_attack_picks_highest_visible_threat",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 0,
+      "target_index": 1
+    },
+    "user_text": "选哪张",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "COMBAT",
+        "decision_type": "combat_safe_summary",
+        "action_name": "play_card",
+        "card_index": 0,
+        "target_index": 1
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 55,
+        "max_hp": 80,
+        "gold": 120,
+        "floor": 9,
+        "relics": [],
+        "deck": [
+          { "name": "Bash" },
+          { "name": "Defend" },
+          { "name": "痛殴" }
+        ]
+      },
+      "turn": 1,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 2,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "绿头地精",
+            "current_hp": 18,
+            "max_hp": 18,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "6",
+                "total_damage": 6
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "name": "蓝头地精",
+            "current_hp": 16,
+            "max_hp": 16,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "9",
+                "total_damage": 9
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Bash",
+            "card_type": "Attack",
+            "description": "Deal 8 damage. Apply 2 Vulnerable.",
+            "energy_cost": 2,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0, 1]
+          },
+          {
+            "index": 1,
+            "name": "痛殴",
+            "description": "Lose 2 HP. Deal 15 damage.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0, 1]
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_visible_lethal_prefers_attack_over_defend",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 0,
+      "target_index": 0
+    },
+    "user_text": "这手怎么打",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "COMBAT",
+        "decision_type": "combat_safe_summary",
+        "action_name": "play_card",
+        "card_index": 0,
+        "target_index": 0
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 27,
+        "max_hp": 80,
+        "gold": 140,
+        "floor": 13,
+        "relics": [],
+        "deck": [
+          { "name": "Strike" },
+          { "name": "Defend" },
+          { "name": "Shrug It Off" }
+        ]
+      },
+      "turn": 4,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 1,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "Cultist",
+            "current_hp": 6,
+            "max_hp": 48,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "6",
+                "total_damage": 6
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Strike",
+            "card_type": "Attack",
+            "description": "Deal 6 damage.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0]
+          },
+          {
+            "index": 1,
+            "name": "Defend",
+            "card_type": "Skill",
+            "description": "Gain 5 Block.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_aoe_finisher_ends_multi_enemy_fight",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 0
+    },
+    "user_text": "打哪张",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "COMBAT",
+        "decision_type": "combat_safe_summary",
+        "action_name": "play_card",
+        "card_index": 0
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 32,
+        "max_hp": 80,
+        "gold": 151,
+        "floor": 14,
+        "relics": [],
+        "deck": [
+          { "name": "Cleave" },
+          { "name": "Strike" },
+          { "name": "Defend" }
+        ]
+      },
+      "turn": 2,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 1,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "Red Louse",
+            "current_hp": 5,
+            "max_hp": 12,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "5",
+                "total_damage": 5
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "name": "Green Louse",
+            "current_hp": 5,
+            "max_hp": 11,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "6",
+                "total_damage": 6
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Cleave",
+            "card_type": "Attack",
+            "description": "Deal 5 damage to ALL enemies.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          },
+          {
+            "index": 1,
+            "name": "Defend",
+            "card_type": "Skill",
+            "description": "Gain 5 Block.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_near_lethal_allows_small_greed_attack",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 0,
+      "target_index": 0
+    },
+    "user_text": "打哪张",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "COMBAT",
+        "decision_type": "combat_safe_summary",
+        "action_name": "play_card",
+        "card_index": 0,
+        "target_index": 0
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 52,
+        "max_hp": 80,
+        "gold": 166,
+        "floor": 15,
+        "relics": [],
+        "deck": [
+          { "name": "Bash" },
+          { "name": "Defend" }
+        ]
+      },
+      "turn": 3,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 2,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "Jaw Worm",
+            "current_hp": 10,
+            "max_hp": 42,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "4",
+                "total_damage": 4
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Bash",
+            "card_type": "Attack",
+            "description": "Deal 8 damage. Apply 2 Vulnerable.",
+            "energy_cost": 2,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0]
+          },
+          {
+            "index": 1,
+            "name": "Defend",
+            "card_type": "Skill",
+            "description": "Gain 5 Block.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_blocking_attack_beats_plain_defend_in_low_pressure",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 0,
+      "target_index": 0
+    },
+    "user_text": "怎么出",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "COMBAT",
+        "decision_type": "combat_safe_summary",
+        "action_name": "play_card",
+        "card_index": 0,
+        "target_index": 0
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 44,
+        "max_hp": 80,
+        "gold": 170,
+        "floor": 16,
+        "relics": [],
+        "deck": [
+          { "name": "Iron Wave" },
+          { "name": "Defend" }
+        ]
+      },
+      "turn": 2,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 1,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "Looter",
+            "current_hp": 12,
+            "max_hp": 44,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "6",
+                "total_damage": 6
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Iron Wave",
+            "card_type": "Attack",
+            "description": "Gain 5 Block. Deal 5 damage.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0]
+          },
+          {
+            "index": 1,
+            "name": "Defend",
+            "card_type": "Skill",
+            "description": "Gain 5 Block.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_elite_skill_tax_prefers_attack_over_defend",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 1,
+      "target_index": 0
+    },
+    "user_text": "打哪张",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "COMBAT",
+        "decision_type": "combat_safe_summary",
+        "action_name": "play_card",
+        "card_index": 1,
+        "target_index": 0
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 38,
+        "max_hp": 80,
+        "gold": 181,
+        "floor": 18,
+        "relics": [],
+        "deck": [
+          { "name": "Defend" },
+          { "name": "Pommel Strike" }
+        ]
+      },
+      "turn": 2,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 2,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "Gremlin Nob",
+            "current_hp": 82,
+            "max_hp": 90,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "16",
+                "total_damage": 16
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Defend",
+            "card_type": "Skill",
+            "description": "Gain 5 Block.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          },
+          {
+            "index": 1,
+            "name": "Pommel Strike",
+            "card_type": "Attack",
+            "description": "Deal 9 damage. Draw 1 card.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0]
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_boss_high_pressure_prefers_defense_when_no_finish",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 0
+    },
+    "user_text": "打哪张",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "COMBAT",
+        "decision_type": "combat_safe_summary",
+        "action_name": "play_card",
+        "card_index": 0
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 41,
+        "max_hp": 80,
+        "gold": 210,
+        "floor": 51,
+        "relics": [],
+        "deck": [
+          { "name": "Shrug It Off" },
+          { "name": "Strike" }
+        ]
+      },
+      "turn": 2,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 1,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "Hexaghost",
+            "current_hp": 180,
+            "max_hp": 250,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "18",
+                "total_damage": 18
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Shrug It Off",
+            "card_type": "Skill",
+            "description": "Gain 8 Block. Draw 1 card.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          },
+          {
+            "index": 1,
+            "name": "Strike",
+            "card_type": "Attack",
+            "description": "Deal 6 damage.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0]
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_time_eater_prefers_single_card_value_attack",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 1,
+      "target_index": 0
+    },
+    "user_text": "打哪张",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "COMBAT",
+        "decision_type": "combat_safe_summary",
+        "action_name": "play_card",
+        "card_index": 1,
+        "target_index": 0
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 57,
+        "max_hp": 80,
+        "gold": 230,
+        "floor": 52,
+        "relics": [],
+        "deck": [
+          { "name": "Anger" },
+          { "name": "Clothesline" }
+        ]
+      },
+      "turn": 3,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 2,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "Time Eater",
+            "current_hp": 310,
+            "max_hp": 456,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "BUFF",
+                "label": "Haste",
+                "total_damage": 0
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Anger",
+            "card_type": "Attack",
+            "description": "Deal 6 damage. Add a copy of this card into your discard pile.",
+            "energy_cost": 0,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0]
+          },
+          {
+            "index": 1,
+            "name": "Clothesline",
+            "card_type": "Attack",
+            "description": "Deal 12 damage. Apply 2 Weak.",
+            "energy_cost": 2,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0]
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_high_pressure_skips_slow_setup_card",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 0
+    },
+    "user_text": "打哪张",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "COMBAT",
+        "decision_type": "combat_safe_summary",
+        "action_name": "play_card",
+        "card_index": 0
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 36,
+        "max_hp": 80,
+        "gold": 240,
+        "floor": 20,
+        "relics": [],
+        "deck": [
+          { "name": "Shrug It Off" },
+          { "name": "Inflame" }
+        ]
+      },
+      "turn": 2,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 1,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "Book of Stabbing",
+            "current_hp": 145,
+            "max_hp": 160,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "15",
+                "total_damage": 15
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Shrug It Off",
+            "card_type": "Skill",
+            "description": "Gain 8 Block. Draw 1 card.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          },
+          {
+            "index": 1,
+            "name": "Inflame",
+            "card_type": "Power",
+            "description": "Gain 2 Strength.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_lagavulin_setup_window_prefers_power",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 0
+    },
+    "user_text": "打哪张",
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 64,
+        "max_hp": 80,
+        "gold": 255,
+        "floor": 26,
+        "relics": [],
+        "deck": [
+          { "name": "Inflame" },
+          { "name": "Strike" }
+        ]
+      },
+      "turn": 1,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 1,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "Lagavulin",
+            "current_hp": 109,
+            "max_hp": 109,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "BUFF",
+                "label": "Sleep",
+                "total_damage": 0
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Inflame",
+            "card_type": "Power",
+            "description": "Gain 2 Strength.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          },
+          {
+            "index": 1,
+            "name": "Strike",
+            "card_type": "Attack",
+            "description": "Deal 6 damage.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0]
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_slime_boss_split_window_prefers_attack",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 0,
+      "target_index": 0
+    },
+    "user_text": "打哪张",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "COMBAT",
+        "decision_type": "combat_safe_summary",
+        "action_name": "play_card",
+        "card_index": 0,
+        "target_index": 0
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 58,
+        "max_hp": 80,
+        "gold": 302,
+        "floor": 33,
+        "relics": [],
+        "deck": [
+          { "name": "Bash" },
+          { "name": "Defend" }
+        ]
+      },
+      "turn": 5,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 2,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "Slime Boss",
+            "current_hp": 74,
+            "max_hp": 140,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "5",
+                "total_damage": 5
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Bash",
+            "card_type": "Attack",
+            "description": "Deal 8 damage. Apply 2 Vulnerable.",
+            "energy_cost": 2,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0]
+          },
+          {
+            "index": 1,
+            "name": "Defend",
+            "card_type": "Skill",
+            "description": "Gain 5 Block.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_guardian_setup_window_prefers_power",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 0
+    },
+    "user_text": "打哪张",
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 66,
+        "max_hp": 80,
+        "gold": 337,
+        "floor": 17,
+        "relics": [],
+        "deck": [
+          { "name": "Inflame" },
+          { "name": "Strike" }
+        ]
+      },
+      "turn": 2,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 1,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "The Guardian",
+            "current_hp": 224,
+            "max_hp": 240,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "BUFF",
+                "label": "Mode Shift",
+                "total_damage": 0
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Inflame",
+            "card_type": "Power",
+            "description": "Gain 2 Strength.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          },
+          {
+            "index": 1,
+            "name": "Strike",
+            "card_type": "Attack",
+            "description": "Deal 6 damage.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0]
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_champ_setup_window_prefers_power",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 0
+    },
+    "user_text": "打哪张",
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 61,
+        "max_hp": 80,
+        "gold": 401,
+        "floor": 49,
+        "relics": [],
+        "deck": [
+          { "name": "Inflame" },
+          { "name": "Strike" }
+        ]
+      },
+      "turn": 4,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 1,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "Champ",
+            "current_hp": 205,
+            "max_hp": 420,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "BUFF",
+                "label": "Taunt",
+                "total_damage": 0
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Inflame",
+            "card_type": "Power",
+            "description": "Gain 2 Strength.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          },
+          {
+            "index": 1,
+            "name": "Strike",
+            "card_type": "Attack",
+            "description": "Deal 6 damage.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0]
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_donu_deca_prefers_donu_target",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 0,
+      "target_index": 0
+    },
+    "user_text": "打哪张",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "COMBAT",
+        "decision_type": "combat_safe_summary",
+        "action_name": "play_card",
+        "card_index": 0,
+        "target_index": 0
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 63,
+        "max_hp": 80,
+        "gold": 488,
+        "floor": 57,
+        "relics": [],
+        "deck": [
+          { "name": "Bash" }
+        ]
+      },
+      "turn": 3,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 2,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "Donu",
+            "current_hp": 248,
+            "max_hp": 250,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "BUFF",
+                "label": "Strength Up",
+                "total_damage": 0
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "name": "Deca",
+            "current_hp": 248,
+            "max_hp": 250,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "10",
+                "total_damage": 10
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Bash",
+            "card_type": "Attack",
+            "description": "Deal 8 damage. Apply 2 Vulnerable.",
+            "energy_cost": 2,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0, 1]
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_reptomancer_prefers_dagger_target",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 0,
+      "target_index": 1
+    },
+    "user_text": "打哪张",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "COMBAT",
+        "decision_type": "combat_safe_summary",
+        "action_name": "play_card",
+        "card_index": 0,
+        "target_index": 1
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 58,
+        "max_hp": 80,
+        "gold": 520,
+        "floor": 51,
+        "relics": [],
+        "deck": [
+          { "name": "Bash" },
+          { "name": "Defend" }
+        ]
+      },
+      "turn": 2,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 2,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "Reptomancer",
+            "current_hp": 190,
+            "max_hp": 190,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "13",
+                "total_damage": 13
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "name": "Dagger",
+            "current_hp": 8,
+            "max_hp": 25,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "9",
+                "total_damage": 9
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Bash",
+            "card_type": "Attack",
+            "description": "Deal 8 damage. Apply 2 Vulnerable.",
+            "energy_cost": 2,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0, 1]
+          },
+          {
+            "index": 1,
+            "name": "Defend",
+            "card_type": "Skill",
+            "description": "Gain 5 Block.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_collector_prefers_torch_head_target",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 0,
+      "target_index": 1
+    },
+    "user_text": "打哪张",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "COMBAT",
+        "decision_type": "combat_safe_summary",
+        "action_name": "play_card",
+        "card_index": 0,
+        "target_index": 1
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 60,
+        "max_hp": 80,
+        "gold": 544,
+        "floor": 52,
+        "relics": [],
+        "deck": [
+          { "name": "Bash" },
+          { "name": "Defend" }
+        ]
+      },
+      "turn": 3,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 2,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "The Collector",
+            "current_hp": 280,
+            "max_hp": 300,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "12",
+                "total_damage": 12
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "name": "Torch Head",
+            "current_hp": 8,
+            "max_hp": 40,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "7",
+                "total_damage": 7
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Bash",
+            "card_type": "Attack",
+            "description": "Deal 8 damage. Apply 2 Vulnerable.",
+            "energy_cost": 2,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0, 1]
+          },
+          {
+            "index": 1,
+            "name": "Defend",
+            "card_type": "Skill",
+            "description": "Gain 5 Block.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  },
+  {
+    "name": "combat_automaton_prefers_orb_target",
+    "builder": "_build_combat_fast_decision",
+    "builder_expect": {
+      "type": "combat_safe_summary",
+      "action_name": "play_card",
+      "card_index": 0,
+      "target_index": 1
+    },
+    "user_text": "打哪张",
+    "fast_path_expect": {
+      "meta": {
+        "screen": "COMBAT",
+        "decision_type": "combat_safe_summary",
+        "action_name": "play_card",
+        "card_index": 0,
+        "target_index": 1
+      },
+      "reply_nonempty": true
+    },
+    "state": {
+      "screen": "COMBAT",
+      "run": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "current_hp": 62,
+        "max_hp": 80,
+        "gold": 571,
+        "floor": 53,
+        "relics": [],
+        "deck": [
+          { "name": "Bash" },
+          { "name": "Defend" }
+        ]
+      },
+      "turn": 2,
+      "combat": {
+        "player": {
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "energy": 2,
+          "block": 0
+        },
+        "enemies": [
+          {
+            "index": 0,
+            "name": "Bronze Automaton",
+            "current_hp": 290,
+            "max_hp": 300,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "12",
+                "total_damage": 12
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "name": "Bronze Orb",
+            "current_hp": 8,
+            "max_hp": 52,
+            "is_alive": true,
+            "is_hittable": true,
+            "intents": [
+              {
+                "intent_type": "ATTACK",
+                "label": "8",
+                "total_damage": 8
+              }
+            ]
+          }
+        ],
+        "hand": [
+          {
+            "index": 0,
+            "name": "Bash",
+            "card_type": "Attack",
+            "description": "Deal 8 damage. Apply 2 Vulnerable.",
+            "energy_cost": 2,
+            "playable": true,
+            "requires_target": true,
+            "valid_target_indices": [0, 1]
+          },
+          {
+            "index": 1,
+            "name": "Defend",
+            "card_type": "Skill",
+            "description": "Gain 5 Block.",
+            "energy_cost": 1,
+            "playable": true,
+            "requires_target": false
+          }
+        ]
+      },
+      "available_actions": [
+        "play_card",
+        "end_turn"
+      ]
+    }
+  }
+]

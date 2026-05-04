@@ -1,0 +1,110 @@
+{
+  "incremental": {
+    "description": "Default day-to-day profile. Reuses the current corpus, refreshes the candidate ranker, and keeps smoke validation on.",
+    "bridge": {
+      "latest_only": true,
+      "history_context": 20,
+      "limit": 0
+    },
+    "refresh": {
+      "dataset_profile": "hybrid",
+      "policy_kind": "mlp",
+      "include_latest_label_queue": true,
+      "rebuild_sessions_from_captured": false,
+      "teacher_min_confidence": 0.62,
+      "teacher_label_weight": 18.0,
+      "manual_label_weight": 14.0,
+      "local_teacher_weight": 0.2,
+      "teacher_label_min_rows": 12,
+      "teacher_training_min_rows": 4,
+      "teacher_tag_min_accuracy": 0.78,
+      "teacher_tag_min_cases": 4,
+      "focus_encounter_weight": 3.5,
+      "low_hp_loss_threshold": 0.1,
+      "low_hp_loss_weight": 2.25,
+      "high_hp_loss_threshold": 0.3,
+      "high_hp_loss_weight": 0.55,
+      "train_args": [
+        "--epochs",
+        "900",
+        "--hidden-size",
+        "48"
+      ]
+    }
+  },
+  "teacher_focus": {
+    "description": "Teacher-heavy profile. Rebuilds sessions from captured states and gives reviewed teacher rows more influence.",
+    "bridge": {
+      "latest_only": true,
+      "history_context": 30,
+      "limit": 0
+    },
+    "refresh": {
+      "dataset_profile": "hybrid",
+      "policy_kind": "mlp",
+      "include_latest_label_queue": true,
+      "rebuild_sessions_from_captured": true,
+      "teacher_min_confidence": 0.6,
+      "teacher_label_weight": 20.0,
+      "manual_label_weight": 14.0,
+      "local_teacher_weight": 0.15,
+      "teacher_label_min_rows": 8,
+      "teacher_training_min_rows": 4,
+      "teacher_tag_min_accuracy": 0.74,
+      "teacher_tag_min_cases": 4,
+      "focus_encounter_weight": 4.5,
+      "low_hp_loss_threshold": 0.12,
+      "low_hp_loss_weight": 2.5,
+      "high_hp_loss_threshold": 0.32,
+      "high_hp_loss_weight": 0.5,
+      "train_args": [
+        "--epochs",
+        "1200",
+        "--hidden-size",
+        "48"
+      ]
+    }
+  },
+  "corpus_rebuild": {
+    "description": "Slower rebuild profile. Replays captured states, refreshes teacher assets, and trains a wider MLP over the rebuilt corpus.",
+    "bridge": {
+      "latest_only": false,
+      "history_context": 0,
+      "limit": 32
+    },
+    "refresh": {
+      "dataset_profile": "hybrid",
+      "policy_kind": "mlp",
+      "include_latest_label_queue": true,
+      "rebuild_sessions_from_captured": true,
+      "teacher_min_confidence": 0.58,
+      "teacher_label_weight": 18.0,
+      "manual_label_weight": 12.0,
+      "local_teacher_weight": 0.2,
+      "teacher_label_min_rows": 16,
+      "teacher_training_min_rows": 6,
+      "teacher_tag_min_accuracy": 0.75,
+      "teacher_tag_min_cases": 5,
+      "focus_encounter_weight": 3.0,
+      "low_hp_loss_threshold": 0.12,
+      "low_hp_loss_weight": 2.0,
+      "high_hp_loss_threshold": 0.3,
+      "high_hp_loss_weight": 0.6,
+      "train_args": [
+        "--epochs",
+        "1400",
+        "--hidden-size",
+        "64"
+      ]
+    }
+  },
+  "bridge_audit": {
+    "description": "Audit only. Build the true-RL bridge readiness report and stop.",
+    "bridge": {
+      "latest_only": false,
+      "history_context": 0,
+      "limit": 32
+    },
+    "refresh": null
+  }
+}

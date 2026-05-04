@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "discoverable": true,
+  "adapter_id": "slay_the_spire2",
+  "game_name": "杀戮尖塔2",
+  "default_config": {
+    "script_path": "${PROJECT_DIR}/ow_companion_llm.py",
+    "save_dir": "",
+    "adapter_dir": "${PROJECT_DIR}/adapters/slay_the_spire2",
+    "role_card": "你是一个冷静、可靠、表达清晰的战术教练。优先给出推荐、可见理由和下一步。若有共享场景快照和本地运行时契约，就优先使用它们。",
+    "model": "",
+    "request_visible_messages": 4,
+    "persisted_visible_messages": 4,
+    "restored_visible_messages": 2,
+    "enable_voice_input": false,
+    "enable_voice_output": false,
+    "enable_vision": false,
+    "interaction_mode": "coach",
+    "spoiler_level": "normal",
+    "action_permission": "analysis_only",
+    "enable_session_summary": true,
+    "status": "ready"
+  }
+}

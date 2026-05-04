@@ -1,0 +1,288 @@
+﻿{
+  "schema_version": "combat_benchmark_v1",
+  "benchmark_name": "time_eater__time_eater__turn_3__combat_time_eater_prefers_single_card_value_attack",
+  "benchmark_tag": "single_card_value",
+  "source": {
+    "source_type": "fast_decision_smoke",
+    "fixture_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\fast_decision_smoke.json",
+    "fixture_item_index": 14,
+    "scenario_name": "combat_time_eater_prefers_single_card_value_attack",
+    "builder": "_build_combat_fast_decision",
+    "user_text": "打哪张"
+  },
+  "identity": {
+    "screen": "COMBAT",
+    "scene_key": "time_eater_floor_52",
+    "state_id": "combat_time_eater_prefers_single_card_value_attack_time_eater_turn_3",
+    "turn": 3,
+    "character_id": "ironclad",
+    "player_hp": 57,
+    "player_block": 0,
+    "player_energy": 2,
+    "enemy_count": 1,
+    "encounter_signature": "Time Eater"
+  },
+  "encounter_context": {
+    "profile_id": "time_eater",
+    "display_name": "Time Eater",
+    "active_tags": [
+      "time_eater"
+    ],
+    "source": "fast_decision_smoke",
+    "scenario_name": "combat_time_eater_prefers_single_card_value_attack",
+    "review_focus": "Prefer higher single-card value instead of low-impact filler under Time Eater."
+  },
+  "state": {
+    "screen": "COMBAT",
+    "run": {
+      "character_id": "ironclad",
+      "character_name": "Ironclad",
+      "current_hp": 57,
+      "max_hp": 80,
+      "gold": 230,
+      "floor": 52,
+      "relics": [],
+      "deck": [
+        {
+          "name": "Anger"
+        },
+        {
+          "name": "Clothesline"
+        }
+      ]
+    },
+    "turn": 3,
+    "combat": {
+      "player": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "energy": 2,
+        "block": 0
+      },
+      "enemies": [
+        {
+          "index": 0,
+          "name": "Time Eater",
+          "current_hp": 310,
+          "max_hp": 456,
+          "is_alive": true,
+          "is_hittable": true,
+          "intents": [
+            {
+              "intent_type": "BUFF",
+              "label": "Haste",
+              "total_damage": 0
+            }
+          ]
+        }
+      ],
+      "hand": [
+        {
+          "index": 0,
+          "name": "Anger",
+          "card_type": "Attack",
+          "description": "Deal 6 damage. Add a copy of this card into your discard pile.",
+          "energy_cost": 0,
+          "playable": true,
+          "requires_target": true,
+          "valid_target_indices": [
+            0
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Clothesline",
+          "card_type": "Attack",
+          "description": "Deal 12 damage. Apply 2 Weak.",
+          "energy_cost": 2,
+          "playable": true,
+          "requires_target": true,
+          "valid_target_indices": [
+            0
+          ]
+        }
+      ]
+    },
+    "available_actions": [
+      "play_card",
+      "end_turn"
+    ]
+  },
+  "expected_action": {
+    "action_name": "play_card",
+    "card_index": 1,
+    "target_index": 0,
+    "candidate_id": "play_card|1|0",
+    "card_id": "Clothesline",
+    "card_name": "Clothesline",
+    "target_name": "Time Eater",
+    "confidence": 0.75,
+    "decision_tags": [
+      "play_card",
+      "single_card_value",
+      "time_eater"
+    ]
+  },
+  "expected_candidate": {
+    "candidate_id": "play_card|1|0",
+    "action_name": "play_card",
+    "card_index": 1,
+    "target_index": 0,
+    "label": "Clothesline",
+    "card_name": "Clothesline",
+    "card_id": "Clothesline",
+    "card_type": "Attack",
+    "enabled": true,
+    "reason": "这一步是当前可打牌里最直接的稳定推进。 Time Eater 对局里，更优先看这张牌单独能换到多少价值。",
+    "headline": "局面判断：这一手是在可见输出窗口里拿稳定收益。",
+    "teaching": "教学重点：没有可见压力时，优先拿稳定输出或高质量铺垫，不必硬交风险牌。",
+    "matchup_note": "对局提醒：Time Eater 更看重单卡价值，尽量避免低收益连打。",
+    "target_name": "Time Eater",
+    "target_reason": "目标选择：当前按你指定的目标处理【Time Eater】。",
+    "notes": [
+      "仅基于当前可见信息的预估。",
+      "Time Eater 更看重单卡价值，而不是低收益连打。"
+    ],
+    "matchup_tags": [
+      "time_eater"
+    ],
+    "action": {
+      "action_name": "play_card",
+      "card_index": 1,
+      "target_index": 0
+    },
+    "features": {
+      "is_end_turn": 0.0,
+      "is_play_card": 1.0,
+      "card_cost": 2.0,
+      "card_damage": 0.0,
+      "card_block": 0.0,
+      "projected_damage": 12.0,
+      "projected_block_delta": 0.0,
+      "projected_self_damage": 0.0,
+      "projected_unblocked_after": 0.0,
+      "gap_reduction": 0.0,
+      "gap_remaining_ratio": 0.0,
+      "post_gap_leq_one": 1.0,
+      "post_gap_zero": 1.0,
+      "projected_kill_count": 0.0,
+      "projected_prevented_damage": 0.0,
+      "remaining_energy": 0.0,
+      "local_confidence": 0.75,
+      "targets_all_enemies": 0.0,
+      "requires_target": 1.0,
+      "is_attack": 1.0,
+      "is_skill": 0.0,
+      "is_power": 0.0,
+      "target_current_hp": 310.0,
+      "target_remaining_hp_after": 298.0,
+      "target_damage_ratio": 0.0387,
+      "target_intent_damage": 0.0,
+      "target_is_attacker": 0.0,
+      "projected_split_triggered": 0.0,
+      "skill_tax_attack": 0.0,
+      "skill_tax_skill": 0.0
+    },
+    "feature_vector": [
+      0.0,
+      1.0,
+      2.0,
+      0.0,
+      0.0,
+      12.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.75,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      310.0,
+      298.0,
+      0.0387,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "preview": {
+      "phase": "COMBAT",
+      "action_name": "play_card",
+      "label": "Clothesline",
+      "enabled": true,
+      "card_index": 1,
+      "target_index": 0,
+      "target_name": "Time Eater",
+      "energy_cost": 2,
+      "projected_damage": 12,
+      "projected_block_delta": 0,
+      "projected_self_damage": 0,
+      "projected_block_after": 0,
+      "projected_incoming_after": 0,
+      "projected_unblocked_after": 0,
+      "projected_kill_count": 0,
+      "projected_prevented_damage": 0,
+      "remaining_energy": 0,
+      "confidence": 0.75,
+      "reason": "这一步是当前可打牌里最直接的稳定推进。 Time Eater 对局里，更优先看这张牌单独能换到多少价值。",
+      "notes": [
+        "仅基于当前可见信息的预估。",
+        "Time Eater 更看重单卡价值，而不是低收益连打。"
+      ],
+      "matchup_tags": [
+        "time_eater"
+      ],
+      "alternative_line": "为什么不先打【Anger】：在 Time Eater 对局里，【Clothesline】的单卡价值更高。",
+      "target_pick_reason": "preferred_target",
+      "target_reason": "目标选择：当前按你指定的目标处理【Time Eater】。",
+      "projected_split_triggered": false,
+      "projected_enemies": [
+        {
+          "index": 0,
+          "name": "Time Eater",
+          "enemy_id": "",
+          "current_hp": 298,
+          "max_hp": 456,
+          "is_alive": true,
+          "is_hittable": true,
+          "intents": [
+            {
+              "intent_type": "BUFF",
+              "label": "Haste",
+              "total_damage": 0
+            }
+          ]
+        }
+      ],
+      "targets_all_enemies": false,
+      "headline": "局面判断：这一手是在可见输出窗口里拿稳定收益。",
+      "teaching": "教学重点：没有可见压力时，优先拿稳定输出或高质量铺垫，不必硬交风险牌。",
+      "matchup_note": "对局提醒：Time Eater 更看重单卡价值，尽量避免低收益连打。",
+      "best_alternative": {
+        "label": "Anger",
+        "card_index": 0,
+        "target_index": 0,
+        "target_name": "Time Eater",
+        "reason": "这一步是当前可打牌里最直接的稳定推进。 Time Eater 对局里，更优先看这张牌单独能换到多少价值。",
+        "projected_unblocked_after": 0,
+        "projected_damage": 6,
+        "projected_block_delta": 0
+      }
+    },
+    "candidate_index": 1
+  },
+  "notes": {
+    "label_quality": "scenario_authored",
+    "summary": "Prefer higher single-card value instead of low-impact filler under Time Eater."
+  }
+}

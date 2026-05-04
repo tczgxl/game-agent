@@ -1,0 +1,54 @@
+{
+  "updated_at": "2026-04-11 13:05:25",
+  "case_records": [
+    {
+      "id": "record-f70283703ee3",
+      "timestamp": "2026-04-11 13:05:25",
+      "source": "detector_case",
+      "screen": "CARD_SELECTION",
+      "summary": "CARD_SELECTION medium 冲突：工具推荐没有进入最终回复",
+      "rules": [
+        "检查二次总结是否漏掉了工具明确推荐。"
+      ],
+      "tags": [
+        "card_pick",
+        "detector_case",
+        "system_behavior",
+        "tool_vs_reply_mismatch"
+      ],
+      "local_effects": [
+        "prefer_local_high_confidence_reply_lock"
+      ],
+      "user_text_excerpt": "选牌",
+      "related_request_id": "req-1775883922012",
+      "related_case_id": "case-1775883925087",
+      "metadata": {
+        "conflict_kinds": [
+          "tool_vs_reply_mismatch"
+        ]
+      }
+    }
+  ],
+  "case_rules": [
+    {
+      "id": "rule-2927107afc71",
+      "updated_at": "2026-04-11 13:05:25",
+      "source": "detector_case",
+      "summary": "CARD_SELECTION medium 冲突：工具推荐没有进入最终回复",
+      "rules": [
+        "检查二次总结是否漏掉了工具明确推荐。"
+      ],
+      "tags": [
+        "card_pick",
+        "detector_case",
+        "system_behavior",
+        "tool_vs_reply_mismatch"
+      ],
+      "local_effects": [
+        "prefer_local_high_confidence_reply_lock"
+      ],
+      "active": true,
+      "related_record_id": "record-f70283703ee3"
+    }
+  ]
+}

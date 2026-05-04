@@ -1,0 +1,203 @@
+{
+  "updated_at": "2026-04-28 12:15:09",
+  "case_records": [
+    {
+      "id": "record-97ca9a1e8366",
+      "timestamp": "2026-04-26 18:39:09",
+      "source": "ai_tool_record",
+      "screen": "MAP",
+      "summary": "??case???????????????",
+      "rules": [
+        "??case???????????????"
+      ],
+      "tags": [
+        "ai_record",
+        "map",
+        "route",
+        "ux"
+      ],
+      "local_effects": [],
+      "user_text_excerpt": "??case???????????????",
+      "metadata": {
+        "scene_state": {
+          "screen": "MAP",
+          "phase": "MAP_CHOICE",
+          "floor": 3,
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "metadata": {
+            "screen": "MAP",
+            "floor": 3,
+            "character_id": "ironclad",
+            "character_name": "Ironclad",
+            "deck_size": 3
+          },
+          "deck_summary": {
+            "total_cards": 3,
+            "unique_cards": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "record-99d56c80d0c4",
+      "timestamp": "2026-04-26 20:51:39",
+      "source": "ai_tool_record",
+      "screen": "MAP",
+      "summary": "地图先验不要只剩参数。",
+      "rules": [
+        "地图先验不要只剩参数。"
+      ],
+      "tags": [
+        "ai_record",
+        "map",
+        "route",
+        "ux"
+      ],
+      "local_effects": [],
+      "user_text_excerpt": "地图先验不要只剩参数。",
+      "metadata": {
+        "scene_state": {
+          "screen": "MAP",
+          "phase": "MAP_CHOICE",
+          "floor": 3,
+          "character_id": "ironclad",
+          "character_name": "Ironclad",
+          "metadata": {
+            "screen": "MAP",
+            "floor": 3,
+            "character_id": "ironclad",
+            "character_name": "Ironclad",
+            "deck_size": 10
+          },
+          "deck_summary": {
+            "total_cards": 10,
+            "unique_cards": 3
+          }
+        }
+      }
+    },
+    {
+      "id": "record-4cc2ae8e0c0c",
+      "timestamp": "2026-04-27 13:54:09",
+      "source": "combat_handoff_note",
+      "screen": "COMBAT",
+      "summary": "If both daggers are alive and incoming damage is high, prefer stabilizing bef...",
+      "rules": [
+        "If both daggers are alive and incoming damage is high, prefer stabilizing bef..."
+      ],
+      "tags": [
+        "combat",
+        "handoff",
+        "verification"
+      ],
+      "local_effects": [],
+      "user_text_excerpt": "If both daggers are alive and incoming damage is high, prefer stabilizing bef..."
+    },
+    {
+      "id": "record-70f77b560465",
+      "timestamp": "2026-04-27 13:54:09",
+      "source": "event_handoff_note",
+      "screen": "EVENT",
+      "summary": "When current HP is healthy, Golden Idol is often worth the immediate pain for...",
+      "rules": [
+        "When current HP is healthy, Golden Idol is often worth the immediate pain for..."
+      ],
+      "tags": [
+        "event",
+        "handoff",
+        "verification"
+      ],
+      "local_effects": [],
+      "user_text_excerpt": "When current HP is healthy, Golden Idol is often worth the immediate pain for..."
+    },
+    {
+      "id": "record-d100753e4df9",
+      "timestamp": "2026-04-28 12:15:09",
+      "source": "detector_case",
+      "screen": "EVENT",
+      "summary": "EVENT high 冲突：工具选择与画面不匹配",
+      "rules": [
+        "检查工具筛选逻辑和当前 screen 对应关系。"
+      ],
+      "tags": [
+        "detector_case",
+        "event",
+        "screen_tool_mismatch",
+        "system_behavior"
+      ],
+      "local_effects": [],
+      "user_text_excerpt": "事件",
+      "related_request_id": "req-1777275780707",
+      "related_case_id": "case-1777275785805",
+      "metadata": {
+        "conflict_kinds": [
+          "screen_tool_mismatch"
+        ]
+      }
+    },
+    {
+      "id": "record-f704432a24e0",
+      "timestamp": "2026-04-27 16:00:26",
+      "source": "detector_case",
+      "screen": "CARD_SELECTION",
+      "summary": "CARD_SELECTION high 冲突：工具选择与画面不匹配",
+      "rules": [
+        "检查工具筛选逻辑和当前 screen 对应关系。"
+      ],
+      "tags": [
+        "card_pick",
+        "detector_case",
+        "screen_tool_mismatch",
+        "system_behavior"
+      ],
+      "local_effects": [],
+      "user_text_excerpt": "选牌",
+      "related_request_id": "req-1777276631479",
+      "related_case_id": "case-1777276634119",
+      "metadata": {
+        "conflict_kinds": [
+          "screen_tool_mismatch"
+        ]
+      }
+    }
+  ],
+  "case_rules": [
+    {
+      "id": "rule-78333108a7cc",
+      "updated_at": "2026-04-28 12:15:09",
+      "source": "detector_case",
+      "summary": "EVENT high 冲突：工具选择与画面不匹配",
+      "rules": [
+        "检查工具筛选逻辑和当前 screen 对应关系。"
+      ],
+      "tags": [
+        "detector_case",
+        "event",
+        "screen_tool_mismatch",
+        "system_behavior"
+      ],
+      "local_effects": [],
+      "active": true,
+      "related_record_id": "record-d100753e4df9"
+    },
+    {
+      "id": "rule-872035a8d94d",
+      "updated_at": "2026-04-27 16:00:26",
+      "source": "detector_case",
+      "summary": "CARD_SELECTION high 冲突：工具选择与画面不匹配",
+      "rules": [
+        "检查工具筛选逻辑和当前 screen 对应关系。"
+      ],
+      "tags": [
+        "card_pick",
+        "detector_case",
+        "screen_tool_mismatch",
+        "system_behavior"
+      ],
+      "local_effects": [],
+      "active": true,
+      "related_record_id": "record-f704432a24e0"
+    }
+  ]
+}

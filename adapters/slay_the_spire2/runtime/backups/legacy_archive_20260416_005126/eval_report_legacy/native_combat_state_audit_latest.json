@@ -1,0 +1,206 @@
+﻿{
+  "source": "state_file:C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured\\live_coach\\live_combat_floorx_turn3_20260407_170613.json",
+  "state_surface": {
+    "screen": "COMBAT",
+    "floor": null,
+    "turn": 3,
+    "run_id": "BTU8R3QGM6",
+    "available_actions": [
+      "end_turn",
+      "use_potion",
+      "discard_potion"
+    ],
+    "enemy_count_raw": 4,
+    "hand_count_raw": 4,
+    "top_level_keys": [
+      "available_actions",
+      "character_select",
+      "chest",
+      "combat",
+      "event",
+      "game_over",
+      "in_combat",
+      "map",
+      "modal",
+      "multiplayer",
+      "multiplayer_lobby",
+      "rest",
+      "reward",
+      "run",
+      "run_id",
+      "screen",
+      "selection",
+      "session",
+      "shop",
+      "state_version",
+      "timeline",
+      "turn"
+    ]
+  },
+  "pile_report": {
+    "native_pile_identity_available": false,
+    "native_pile_count_available": false,
+    "pile_fields": [
+      {
+        "path": "run.draw_pile",
+        "present": false,
+        "value_type": "NoneType",
+        "nonempty": false,
+        "card_like_list": false
+      },
+      {
+        "path": "run.discard_pile",
+        "present": false,
+        "value_type": "NoneType",
+        "nonempty": false,
+        "card_like_list": false
+      },
+      {
+        "path": "run.exhaust_pile",
+        "present": false,
+        "value_type": "NoneType",
+        "nonempty": false,
+        "card_like_list": false
+      },
+      {
+        "path": "combat.draw_pile",
+        "present": false,
+        "value_type": "NoneType",
+        "nonempty": false,
+        "card_like_list": false
+      },
+      {
+        "path": "combat.discard_pile",
+        "present": false,
+        "value_type": "NoneType",
+        "nonempty": false,
+        "card_like_list": false
+      },
+      {
+        "path": "combat.exhaust_pile",
+        "present": false,
+        "value_type": "NoneType",
+        "nonempty": false,
+        "card_like_list": false
+      },
+      {
+        "path": "player.draw_pile",
+        "present": false,
+        "value_type": "NoneType",
+        "nonempty": false,
+        "card_like_list": false
+      },
+      {
+        "path": "player.discard_pile",
+        "present": false,
+        "value_type": "NoneType",
+        "nonempty": false,
+        "card_like_list": false
+      },
+      {
+        "path": "player.exhaust_pile",
+        "present": false,
+        "value_type": "NoneType",
+        "nonempty": false,
+        "card_like_list": false
+      }
+    ],
+    "pile_count_fields": [
+      {
+        "path": "run.draw_pile_count",
+        "present": false,
+        "is_int": false,
+        "value": null
+      },
+      {
+        "path": "run.discard_pile_count",
+        "present": false,
+        "is_int": false,
+        "value": null
+      },
+      {
+        "path": "run.exhaust_pile_count",
+        "present": false,
+        "is_int": false,
+        "value": null
+      },
+      {
+        "path": "combat.draw_pile_count",
+        "present": false,
+        "is_int": false,
+        "value": null
+      },
+      {
+        "path": "combat.discard_pile_count",
+        "present": false,
+        "is_int": false,
+        "value": null
+      },
+      {
+        "path": "combat.exhaust_pile_count",
+        "present": false,
+        "is_int": false,
+        "value": null
+      },
+      {
+        "path": "player.draw_pile_count",
+        "present": false,
+        "is_int": false,
+        "value": null
+      },
+      {
+        "path": "player.discard_pile_count",
+        "present": false,
+        "is_int": false,
+        "value": null
+      },
+      {
+        "path": "player.exhaust_pile_count",
+        "present": false,
+        "is_int": false,
+        "value": null
+      }
+    ]
+  },
+  "rng_report": {
+    "rng_context_available": false,
+    "matching_paths": []
+  },
+  "pile_keyword_matches": [],
+  "events_report": {
+    "enabled": false,
+    "events_captured": 0,
+    "distinct_event_names": [],
+    "action_boundary_signal_present": false,
+    "rng_signal_present": false,
+    "pile_signal_present": false,
+    "events": []
+  },
+  "decisions": {
+    "native_pile_identity_available": false,
+    "native_pile_count_available": false,
+    "rng_context_available": false,
+    "event_stream_has_action_boundary_signal": false,
+    "event_stream_has_rng_signal": false,
+    "event_stream_has_pile_signal": false,
+    "native_state_ready_for_search": false
+  },
+  "gaps": [
+    "missing_native_pile_identities",
+    "missing_rng_context"
+  ],
+  "required_backend_fields": {
+    "state_required": [
+      "combat.draw_pile[] with native card identity",
+      "combat.discard_pile[] with native card identity",
+      "combat.exhaust_pile[] with native card identity",
+      "combat.rng.seed or equivalent deterministic RNG context",
+      "combat.rng.step / counter or equivalent replay pointer"
+    ],
+    "event_stream_required": [
+      "post_action or state_committed event",
+      "turn_start / turn_end event or equivalent phase boundary",
+      "payload field that lets capture align action->state transitions"
+    ]
+  }
+}

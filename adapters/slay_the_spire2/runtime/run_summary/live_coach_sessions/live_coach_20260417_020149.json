@@ -1,0 +1,61 @@
+﻿{
+  "version": 1,
+  "session_id": "live_coach_20260417_020149",
+  "started_at": "2026-04-17T02:01:49",
+  "updated_at": "2026-04-17T02:01:58",
+  "settings": {
+    "poll_seconds": 0.8,
+    "only_combat": false,
+    "auto_capture": true,
+    "capture_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured\\live_training_runs\\run_0001_20260417_020149"
+  },
+  "transitions": [],
+  "overrides": [],
+  "latest_actionable_scene": {
+    "captured_at": "2026-04-17T02:01:58",
+    "scene_key": "9bcb3dc8c81e7608fbdba5ff7a3567358101a8a7",
+    "screen": "EVENT",
+    "available_actions": [
+      "choose_event_option"
+    ],
+    "scene_summary": {
+      "screen": "EVENT",
+      "available_action_count": 1,
+      "available_actions": [
+        "choose_event_option"
+      ]
+    },
+    "pending_choice": {
+      "prompt": "涅奥",
+      "resolver_action": "choose_event_option",
+      "allow_skip": false,
+      "options": [
+        {
+          "index": 0,
+          "label": "轰鸣海螺",
+          "enabled": true
+        },
+        {
+          "index": 1,
+          "label": "失物盒",
+          "enabled": true
+        },
+        {
+          "index": 2,
+          "label": "松动羊毛剪",
+          "enabled": true
+        }
+      ]
+    },
+    "coach_recommendation": {
+      "source": "visible_event_heuristic",
+      "action_name": "choose_event_option",
+      "card_index": null,
+      "target_index": null,
+      "option_index": 2,
+      "confidence": 0.9,
+      "reply": "推荐：松动羊毛剪。 理由：直接精简牌库，前期收益很高。 当前【中速稳健】本来就很吃牌库精简。",
+      "option_label": "松动羊毛剪"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "system_id": "ow_sts2_backend_system_v2",
+  "profile": "godot_direct",
+  "profile_description": "Long-term stable path: direct upstream Godot full-run HTTP with local adapter mapping.",
+  "started_at": "2026-04-15T16:47:54.256244+00:00",
+  "output_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\backend_reports",
+  "summary_output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\backend_system_last_run.json",
+  "profile_source": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\backend\\profiles.json",
+  "dry_run": true,
+  "status": "dry_run",
+  "commands": [
+    {
+      "step": "doctor_game_backend",
+      "status": "planned",
+      "command": [
+        "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+        "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\doctor_game_backend.py",
+        "--backend",
+        "godot_upstream",
+        "--mode",
+        "native_full_run",
+        "--base-url",
+        "http://127.0.0.1:15526",
+        "--preflight-timeout",
+        "1.0",
+        "--output",
+        "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\backend_reports\\godot_direct_doctor.json"
+      ],
+      "report_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\backend_reports\\godot_direct_doctor.json"
+    },
+    {
+      "step": "smoke_godot_upstream_backend",
+      "status": "skipped",
+      "reason": "profile_or_flags_disable_smoke"
+    },
+    {
+      "step": "smoke_live_adapter_reuse",
+      "status": "skipped",
+      "reason": "profile_or_flags_disable_reuse_smoke"
+    }
+  ],
+  "completed_at": "2026-04-15T16:47:54.258478+00:00"
+}

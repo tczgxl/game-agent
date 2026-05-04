@@ -1,0 +1,138 @@
+﻿{
+  "summary": {
+    "generated_at": "2026-04-19T17:31:40",
+    "queue_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\queue\\combat_teacher_repair_queue\\latest_queue.json",
+    "benchmark_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\combat_benchmarks",
+    "repair_benchmark_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\combat_teacher_repair_benchmarks",
+    "teacher_eval_report": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_teacher_eval_report.json",
+    "training_labels": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_teacher_labels_training.jsonl",
+    "current_weak_tags": [
+      "general_play",
+      "turn_commit",
+      "draw_cycle",
+      "exhaust_setup",
+      "loop_setup"
+    ],
+    "queue_total": 13,
+    "queue_pending": 13,
+    "queue_approved": 0,
+    "queue_rejected": 0,
+    "promoted_benchmark_count": 0,
+    "repair_benchmark_count": 18,
+    "training_safe_teacher_rows": 0,
+    "latest_repair_applied_at": "",
+    "queue_summary": {
+      "benchmark_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\combat_teacher_repair_benchmarks",
+      "item_count": 13,
+      "total_tag_counts": {
+        "draw_cycle": 8,
+        "exhaust_setup": 2,
+        "turn_commit": 3
+      },
+      "written_tag_counts": {
+        "turn_commit": 3,
+        "exhaust_setup": 2,
+        "draw_cycle": 8
+      }
+    }
+  },
+  "by_tag": {
+    "general_play": {
+      "status": "benchmark_weak",
+      "eval_passed": 2,
+      "eval_total": 6,
+      "eval_accuracy": 0.3333,
+      "queue_total": 0,
+      "queue_pending": 0,
+      "queue_approved": 0,
+      "queue_rejected": 0,
+      "promoted_benchmarks": 0,
+      "repair_benchmarks": 0,
+      "currently_weak": true
+    },
+    "turn_commit": {
+      "status": "needs_review",
+      "eval_passed": 1,
+      "eval_total": 6,
+      "eval_accuracy": 0.1667,
+      "queue_total": 3,
+      "queue_pending": 3,
+      "queue_approved": 0,
+      "queue_rejected": 0,
+      "promoted_benchmarks": 0,
+      "repair_benchmarks": 8,
+      "currently_weak": true
+    },
+    "draw_cycle": {
+      "status": "needs_review",
+      "eval_passed": 1,
+      "eval_total": 6,
+      "eval_accuracy": 0.1667,
+      "queue_total": 8,
+      "queue_pending": 8,
+      "queue_approved": 0,
+      "queue_rejected": 0,
+      "promoted_benchmarks": 0,
+      "repair_benchmarks": 8,
+      "currently_weak": true
+    },
+    "exhaust_setup": {
+      "status": "needs_review",
+      "eval_passed": 0,
+      "eval_total": 6,
+      "eval_accuracy": 0.0,
+      "queue_total": 2,
+      "queue_pending": 2,
+      "queue_approved": 0,
+      "queue_rejected": 0,
+      "promoted_benchmarks": 0,
+      "repair_benchmarks": 2,
+      "currently_weak": true
+    },
+    "loop_setup": {
+      "status": "benchmark_weak",
+      "eval_passed": 0,
+      "eval_total": 4,
+      "eval_accuracy": 0.0,
+      "queue_total": 0,
+      "queue_pending": 0,
+      "queue_approved": 0,
+      "queue_rejected": 0,
+      "promoted_benchmarks": 0,
+      "repair_benchmarks": 0,
+      "currently_weak": true
+    }
+  },
+  "next_review_items": [
+    {
+      "queue_id": "turn_commit__蟾蜍蝌蚪_蟾蜍蝌蚪__turn_1__f9548d2b",
+      "weak_tag": "turn_commit",
+      "priority": 105.0,
+      "top1": "play 打击 -> 蟾蜍蝌蚪"
+    },
+    {
+      "queue_id": "turn_commit__噬尸蛞蝓_噬尸蛞蝓__turn_3__a8d9694a",
+      "weak_tag": "turn_commit",
+      "priority": 105.0,
+      "top1": "play 打击 -> 噬尸蛞蝓"
+    },
+    {
+      "queue_id": "turn_commit__噬尸蛞蝓_噬尸蛞蝓__turn_1__f2ceeb0d",
+      "weak_tag": "turn_commit",
+      "priority": 105.0,
+      "top1": "play 防御"
+    },
+    {
+      "queue_id": "exhaust_setup__火箭_碾碎爪__turn_3__0bfe6a4d",
+      "weak_tag": "exhaust_setup",
+      "priority": 100.0,
+      "top1": "play 怨恨 -> 碾碎爪"
+    },
+    {
+      "queue_id": "exhaust_setup__拳击构装体_立柱构造体_立柱构造体__turn_3__046c8a59",
+      "weak_tag": "exhaust_setup",
+      "priority": 100.0,
+      "top1": "end_turn"
+    }
+  ]
+}

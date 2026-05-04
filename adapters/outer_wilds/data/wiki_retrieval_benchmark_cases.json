@@ -1,0 +1,462 @@
+[
+  {
+    "id": "quantum_moon_route",
+    "category": "quantum",
+    "query": "量子月怎么去",
+    "expected_any": [
+      "量子卫星",
+      "量子三大法则"
+    ],
+    "note": "自然问句，测试别名扩展和量子相关召回。"
+  },
+  {
+    "id": "quantum_rules",
+    "category": "quantum",
+    "query": "量子规则是什么",
+    "expected_any": [
+      "量子三大法则",
+      "量子卫星"
+    ],
+    "note": "规则解释型问句。"
+  },
+  {
+    "id": "anglerfish",
+    "category": "hazard",
+    "query": "安康鱼怕什么",
+    "expected_any": [
+      "安康鱼",
+      "黑棘星"
+    ],
+    "note": "危险物和地点混合命名。"
+  },
+  {
+    "id": "ghost_matter",
+    "category": "hazard",
+    "query": "幽灵物质是什么",
+    "expected_any": [
+      "幽灵物质",
+      "物理法则",
+      "挪麦人"
+    ],
+    "note": "物理规则类条目。"
+  },
+  {
+    "id": "nomai_extinction",
+    "category": "lore",
+    "query": "Nomai 为什么灭绝",
+    "expected_any": [
+      "挪麦人",
+      "幽灵物质"
+    ],
+    "note": "中英混合查询。"
+  },
+  {
+    "id": "eye_of_universe",
+    "category": "lore",
+    "query": "宇宙之眼是什么",
+    "expected_any": [
+      "宇宙之眼",
+      "世界观"
+    ],
+    "note": "世界观核心概念。"
+  },
+  {
+    "id": "hearthians",
+    "category": "civilization",
+    "query": "哈斯人是什么种族",
+    "expected_any": [
+      "哈斯人"
+    ],
+    "note": "文明与种族解释。"
+  },
+  {
+    "id": "ash_twin_project",
+    "category": "lore",
+    "query": "灰烬双星计划是什么",
+    "expected_any": [
+      "灰烬双星计划",
+      "世界观"
+    ],
+    "note": "核心项目解释。"
+  },
+  {
+    "id": "stranger_dream",
+    "category": "dlc",
+    "query": "异星客梦境",
+    "expected_any": [
+      "异星客",
+      "鹿人",
+      "梦世界"
+    ],
+    "note": "DLC 别称召回。"
+  },
+  {
+    "id": "stranger_alias",
+    "category": "dlc",
+    "query": "陌生人是谁",
+    "expected_any": [
+      "异星客",
+      "鹿人",
+      "梦世界"
+    ],
+    "note": "测试陌生人 -> 异星客的别名桥接。"
+  },
+  {
+    "id": "artifact_usage",
+    "category": "dlc",
+    "query": "文物是干什么的",
+    "expected_any": [
+      "文物",
+      "入梦",
+      "提灯"
+    ],
+    "note": "测试 DLC 关键道具用途解释。"
+  },
+  {
+    "id": "dream_entry",
+    "category": "dlc",
+    "query": "怎么进梦里",
+    "expected_any": [
+      "入梦",
+      "绿火",
+      "文物"
+    ],
+    "note": "测试玩家自然问法对入梦条目的召回。"
+  },
+  {
+    "id": "dream_raft_navigation",
+    "category": "dlc",
+    "query": "木筏怎么开",
+    "expected_any": [
+      "木筏",
+      "暗河",
+      "区域移动"
+    ],
+    "note": "测试梦境水路导航机制。"
+  },
+  {
+    "id": "guard_risk_check",
+    "category": "dlc",
+    "query": "他打着灯，我该靠近他吗",
+    "expected_any": [
+      "守卫",
+      "警钟",
+      "潜行"
+    ],
+    "note": "测试风险判断型问法是否能打到潜行机制条目。"
+  },
+  {
+    "id": "starlit_cove_well",
+    "category": "dlc",
+    "query": "我要怎么下这个井",
+    "expected_any": [
+      "星光海湾",
+      "井",
+      "关灯"
+    ],
+    "note": "测试高频 DLC 卡点的场景级召回。"
+  },
+  {
+    "id": "tower_lights",
+    "category": "dlc",
+    "query": "这两盏灯怎么熄灭",
+    "expected_any": [
+      "两盏灯",
+      "岛屿高塔",
+      "密室"
+    ],
+    "note": "测试高塔机关的专门词条。"
+  },
+  {
+    "id": "river_lowlands_region",
+    "category": "dlc",
+    "query": "河流低地是什么地方",
+    "expected_any": [
+      "河流低地",
+      "现实区域",
+      "异星客"
+    ],
+    "note": "测试 DLC 现实区域条目是否能被直接召回。"
+  },
+  {
+    "id": "endless_canyon_region",
+    "category": "dlc",
+    "query": "无尽峡谷是什么地方",
+    "expected_any": [
+      "无尽峡谷",
+      "梦境区域"
+    ],
+    "note": "测试 DLC 梦境区域条目是否能被直接召回。"
+  },
+  {
+    "id": "shrouded_woodland_region",
+    "category": "dlc",
+    "query": "林地区域是什么地方",
+    "expected_any": [
+      "林地区域",
+      "梦境区域"
+    ],
+    "note": "测试 DLC 梦境森林区域条目是否能被直接召回。"
+  },
+  {
+    "id": "hornfels_identity",
+    "category": "character",
+    "query": "霍恩费尔斯是谁",
+    "expected_any": [
+      "霍恩费尔斯",
+      "导师",
+      "村长"
+    ],
+    "note": "测试起飞前导师角色的身份召回。"
+  },
+  {
+    "id": "hal_identity",
+    "category": "character",
+    "query": "哈尔是谁",
+    "expected_any": [
+      "哈尔",
+      "博物馆",
+      "翻译器"
+    ],
+    "note": "测试研究者角色的身份召回。"
+  },
+  {
+    "id": "gabbro_identity",
+    "category": "character",
+    "query": "加布罗是谁",
+    "expected_any": [
+      "加布罗",
+      "深巨星",
+      "时间循环"
+    ],
+    "note": "测试深巨星旅行者的身份召回。"
+  },
+  {
+    "id": "riebeck_identity",
+    "category": "character",
+    "query": "瑞拜克是谁",
+    "expected_any": [
+      "瑞拜克",
+      "碎空星",
+      "考古"
+    ],
+    "note": "测试遗迹学者角色的身份召回。"
+  },
+  {
+    "id": "chert_identity",
+    "category": "character",
+    "query": "切特是谁",
+    "expected_any": [
+      "切特",
+      "余烬双星",
+      "天文学"
+    ],
+    "note": "测试天文学旅行者角色的身份召回。"
+  },
+  {
+    "id": "feldspar_identity",
+    "category": "character",
+    "query": "费尔德斯巴是谁",
+    "expected_any": [
+      "费尔德斯巴",
+      "黑棘星",
+      "冒险"
+    ],
+    "note": "测试传奇前辈角色的身份召回。"
+  },
+  {
+    "id": "solanum_identity",
+    "category": "character",
+    "query": "索拉纳姆是谁",
+    "expected_any": [
+      "索拉纳姆",
+      "量子月",
+      "挪麦"
+    ],
+    "note": "测试量子线关键角色的身份召回。"
+  },
+  {
+    "id": "prisoner_identity",
+    "category": "dlc",
+    "query": "幽禁者是谁",
+    "expected_any": [
+      "幽禁者",
+      "DLC",
+      "反叛者"
+    ],
+    "note": "测试 DLC 关键角色的身份召回。"
+  },
+  {
+    "id": "reels_usage",
+    "category": "dlc",
+    "query": "幻灯片有什么用",
+    "expected_any": [
+      "幻灯片",
+      "投影屋",
+      "线索"
+    ],
+    "note": "测试 DLC 叙事线索载体的机制召回。"
+  },
+  {
+    "id": "archives_meaning",
+    "category": "dlc",
+    "query": "档案室是什么",
+    "expected_any": [
+      "档案室",
+      "密室",
+      "真相"
+    ],
+    "note": "测试 DLC 档案室 / 隐藏真相条目召回。"
+  },
+  {
+    "id": "lights_off_route",
+    "category": "dlc",
+    "query": "熄灯后怎么走",
+    "expected_any": [
+      "熄灯后",
+      "路线变化",
+      "黑暗路径"
+    ],
+    "note": "测试 DLC 熄灯后路线变化机制。"
+  },
+  {
+    "id": "dead_dream_entry",
+    "category": "dlc",
+    "query": "为什么死了还能在梦里",
+    "expected_any": [
+      "死亡入梦",
+      "警钟失效",
+      "梦境"
+    ],
+    "note": "测试 DLC 深层梦境规则问法。"
+  },
+  {
+    "id": "artifact_drop_view",
+    "category": "dlc",
+    "query": "放下文物会怎样",
+    "expected_any": [
+      "放下文物",
+      "观察方式",
+      "隐藏结构"
+    ],
+    "note": "测试 DLC 放下文物后的观察机制。"
+  },
+  {
+    "id": "sun_station_truth",
+    "category": "mainline",
+    "query": "太阳站是干什么的",
+    "expected_any": [
+      "太阳站",
+      "挪麦",
+      "不是引爆太阳"
+    ],
+    "note": "测试主线真相解释条目。"
+  },
+  {
+    "id": "quantum_sixth_location",
+    "category": "mainline",
+    "query": "量子月第六个位置怎么去",
+    "expected_any": [
+      "第六位置",
+      "北极祭坛",
+      "量子月"
+    ],
+    "note": "测试量子月深层规则条目。"
+  },
+  {
+    "id": "vessel_route",
+    "category": "mainline",
+    "query": "Vessel 怎么去",
+    "expected_any": [
+      "Vessel",
+      "黑棘星",
+      "逃生舱"
+    ],
+    "note": "测试黑棘星 / Vessel 路线桥接条目。"
+  },
+  {
+    "id": "signalscope_network",
+    "category": "mainline",
+    "query": "信号望远镜有什么用",
+    "expected_any": [
+      "信号望远镜",
+      "旅行者",
+      "乐器"
+    ],
+    "note": "测试信号望远镜与旅行者网络条目。"
+  },
+  {
+    "id": "memory_statue",
+    "category": "technology",
+    "query": "回忆雕像有什么用",
+    "expected_any": [
+      "回忆雕像",
+      "科技"
+    ],
+    "note": "技术装置型问句。"
+  },
+  {
+    "id": "golden_statue",
+    "category": "custom",
+    "query": "黄金哈斯人雕像",
+    "expected_any": [
+      "黄金哈斯人雕像"
+    ],
+    "note": "你的自定义彩蛋词条。"
+  },
+  {
+    "id": "slate_identity",
+    "category": "character",
+    "query": "这是斯雷特，他是谁",
+    "expected_any": [
+      "斯雷特",
+      "工程师",
+      "营地"
+    ],
+    "note": "测试 NPC 身份问句的直达召回。"
+  },
+  {
+    "id": "black_hole_forge_bridge",
+    "category": "mainline",
+    "query": "黑洞熔炉是干什么的",
+    "expected_any": [
+      "黑洞熔炉",
+      "线索桥接",
+      "碎空星"
+    ],
+    "note": "测试主线桥接条目能否覆盖黑洞熔炉用途追问。"
+  },
+  {
+    "id": "high_energy_lab_bridge",
+    "category": "mainline",
+    "query": "高能实验室有什么用",
+    "expected_any": [
+      "高能实验室",
+      "跃迁实验",
+      "线索桥接"
+    ],
+    "note": "测试主线桥接条目能否覆盖高能实验室用途追问。"
+  },
+  {
+    "id": "atp_faq",
+    "category": "mainline",
+    "query": "我只差灰烬双星计划 现在该怎么办",
+    "expected_any": [
+      "灰烬双星计划",
+      "常见误区",
+      "非剧透排障"
+    ],
+    "note": "测试主线后段常见卡关问法能否召回 ATP FAQ 条目。"
+  },
+  {
+    "id": "dream_region_disambiguation",
+    "category": "dlc",
+    "query": "我在梦里这个地方到底是星光海湾还是林地区域",
+    "expected_any": [
+      "梦境区域辨识",
+      "星光海湾",
+      "林地区域"
+    ],
+    "note": "测试 DLC 梦境区域混淆时能否召回区域辨识条目。"
+  }
+]

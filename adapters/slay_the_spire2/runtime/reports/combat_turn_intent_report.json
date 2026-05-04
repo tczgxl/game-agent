@@ -1,0 +1,2010 @@
+{
+  "schema_version": "combat_turn_intent_report_v1",
+  "input_dataset": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_rl_samples.jsonl",
+  "summary": {
+    "rows": 1054,
+    "unique_encounter_signatures": 63,
+    "unique_encounter_turn_slices": 224,
+    "avg_turn_reward": 0.090992,
+    "min_turn_reward": -0.566292,
+    "max_turn_reward": 1.5,
+    "intent_counts": {
+      "output_mid_loss": 431,
+      "output_zero_loss": 243,
+      "transition_setup": 222,
+      "output_low_loss": 121,
+      "cycle_setup": 32,
+      "output_all_in": 5
+    },
+    "action_counts": {
+      "play_card": 725,
+      "end_turn": 323,
+      "unknown": 6
+    },
+    "training_signal_source_counts": {
+      "transition_dataset": 701,
+      "derived_proxy": 353
+    },
+    "min_slice_cases": 8,
+    "top_slices": 24,
+    "sample_recommendation_priority_counts": {
+      "low": 7,
+      "high": 2
+    }
+  },
+  "lowest_reward_slices": [
+    {
+      "strategy_id": "captured_state__turn4__output_mid_loss",
+      "encounter_signature": "captured_state",
+      "turn": 4,
+      "cases": 43,
+      "avg_turn_reward": -0.259028,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.0,
+      "zero_loss_rate": 0.0,
+      "intent_counts": {
+        "output_mid_loss": 43
+      },
+      "action_counts": {
+        "play_card": 42,
+        "end_turn": 1
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "captured_state__turn5__output_mid_loss",
+      "encounter_signature": "captured_state",
+      "turn": 5,
+      "cases": 20,
+      "avg_turn_reward": -0.253821,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.0,
+      "zero_loss_rate": 0.0,
+      "intent_counts": {
+        "output_mid_loss": 20
+      },
+      "action_counts": {
+        "play_card": 17,
+        "end_turn": 3
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "captured_state_captured_state__turn4__output_mid_loss",
+      "encounter_signature": "captured_state__captured_state",
+      "turn": 4,
+      "cases": 10,
+      "avg_turn_reward": -0.2505,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.1,
+      "zero_loss_rate": 0.0,
+      "intent_counts": {
+        "output_mid_loss": 9,
+        "output_low_loss": 1
+      },
+      "action_counts": {
+        "play_card": 7,
+        "end_turn": 3
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "captured_state_captured_state__turn2__output_mid_loss",
+      "encounter_signature": "captured_state__captured_state",
+      "turn": 2,
+      "cases": 41,
+      "avg_turn_reward": -0.230044,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.0,
+      "zero_loss_rate": 0.0,
+      "intent_counts": {
+        "output_mid_loss": 41
+      },
+      "action_counts": {
+        "play_card": 40,
+        "end_turn": 1
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "captured_state_captured_state__turn3__output_mid_loss",
+      "encounter_signature": "captured_state__captured_state",
+      "turn": 3,
+      "cases": 26,
+      "avg_turn_reward": -0.197939,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.0,
+      "zero_loss_rate": 0.0,
+      "intent_counts": {
+        "output_mid_loss": 26
+      },
+      "action_counts": {
+        "play_card": 25,
+        "unknown": 1
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "captured_state__turn6__output_mid_loss",
+      "encounter_signature": "captured_state",
+      "turn": 6,
+      "cases": 12,
+      "avg_turn_reward": -0.185,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.0,
+      "zero_loss_rate": 0.0,
+      "intent_counts": {
+        "output_mid_loss": 12
+      },
+      "action_counts": {
+        "play_card": 10,
+        "end_turn": 1,
+        "unknown": 1
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "captured_state_captured_state__turn1__output_mid_loss",
+      "encounter_signature": "captured_state__captured_state",
+      "turn": 1,
+      "cases": 34,
+      "avg_turn_reward": -0.174492,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.0,
+      "zero_loss_rate": 0.0,
+      "intent_counts": {
+        "output_mid_loss": 34
+      },
+      "action_counts": {
+        "play_card": 34
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "captured_state__turn3__output_mid_loss",
+      "encounter_signature": "captured_state",
+      "turn": 3,
+      "cases": 39,
+      "avg_turn_reward": -0.172597,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.051282,
+      "zero_loss_rate": 0.051282,
+      "intent_counts": {
+        "output_mid_loss": 37,
+        "output_zero_loss": 2
+      },
+      "action_counts": {
+        "play_card": 36,
+        "end_turn": 3
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "captured_state__turn2__output_mid_loss",
+      "encounter_signature": "captured_state",
+      "turn": 2,
+      "cases": 44,
+      "avg_turn_reward": -0.16724,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.0,
+      "zero_loss_rate": 0.0,
+      "intent_counts": {
+        "output_mid_loss": 44
+      },
+      "action_counts": {
+        "play_card": 41,
+        "end_turn": 2,
+        "unknown": 1
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "captured_state__turn1__output_mid_loss",
+      "encounter_signature": "captured_state",
+      "turn": 1,
+      "cases": 17,
+      "avg_turn_reward": -0.142475,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.058824,
+      "zero_loss_rate": 0.0,
+      "intent_counts": {
+        "output_mid_loss": 16,
+        "output_low_loss": 1
+      },
+      "action_counts": {
+        "play_card": 15,
+        "unknown": 1,
+        "end_turn": 1
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "unknown__turn4__output_mid_loss",
+      "encounter_signature": "多尼斯异鸟",
+      "turn": 4,
+      "cases": 9,
+      "avg_turn_reward": 0.019054,
+      "avg_expected_hp_loss_target": 0.7,
+      "zero_or_low_loss_rate": 0.222222,
+      "zero_loss_rate": 0.111111,
+      "intent_counts": {
+        "output_mid_loss": 4,
+        "transition_setup": 3,
+        "output_low_loss": 1,
+        "output_zero_loss": 1
+      },
+      "action_counts": {
+        "end_turn": 9
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "unknown__turn3__transition_setup",
+      "encounter_signature": "多尼斯异鸟",
+      "turn": 3,
+      "cases": 12,
+      "avg_turn_reward": 0.057666,
+      "avg_expected_hp_loss_target": 0.7,
+      "zero_or_low_loss_rate": 0.25,
+      "zero_loss_rate": 0.083333,
+      "intent_counts": {
+        "transition_setup": 5,
+        "output_mid_loss": 3,
+        "output_low_loss": 2,
+        "cycle_setup": 1,
+        "output_zero_loss": 1
+      },
+      "action_counts": {
+        "end_turn": 12
+      },
+      "dominant_intent": "transition_setup"
+    },
+    {
+      "strategy_id": "unknown__turn2__output_mid_loss",
+      "encounter_signature": "多尼斯异鸟",
+      "turn": 2,
+      "cases": 12,
+      "avg_turn_reward": 0.059578,
+      "avg_expected_hp_loss_target": 0.7,
+      "zero_or_low_loss_rate": 0.25,
+      "zero_loss_rate": 0.25,
+      "intent_counts": {
+        "output_mid_loss": 5,
+        "transition_setup": 4,
+        "output_zero_loss": 3
+      },
+      "action_counts": {
+        "end_turn": 11,
+        "play_card": 1
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "unknown__turn1__output_zero_loss",
+      "encounter_signature": "小啃兽",
+      "turn": 1,
+      "cases": 20,
+      "avg_turn_reward": 0.07195,
+      "avg_expected_hp_loss_target": 0.0625,
+      "zero_or_low_loss_rate": 0.5,
+      "zero_loss_rate": 0.35,
+      "intent_counts": {
+        "output_zero_loss": 7,
+        "transition_setup": 6,
+        "output_mid_loss": 4,
+        "output_low_loss": 3
+      },
+      "action_counts": {
+        "play_card": 14,
+        "end_turn": 6
+      },
+      "dominant_intent": "output_zero_loss"
+    },
+    {
+      "strategy_id": "unknown__turn1__output_zero_loss",
+      "encounter_signature": "缩小甲虫",
+      "turn": 1,
+      "cases": 8,
+      "avg_turn_reward": 0.111132,
+      "avg_expected_hp_loss_target": 0.1125,
+      "zero_or_low_loss_rate": 0.875,
+      "zero_loss_rate": 0.875,
+      "intent_counts": {
+        "output_zero_loss": 7,
+        "transition_setup": 1
+      },
+      "action_counts": {
+        "play_card": 6,
+        "end_turn": 2
+      },
+      "dominant_intent": "output_zero_loss"
+    },
+    {
+      "strategy_id": "unknown__turn1__output_mid_loss",
+      "encounter_signature": "毛绒伏地虫",
+      "turn": 1,
+      "cases": 13,
+      "avg_turn_reward": 0.117964,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.384615,
+      "zero_loss_rate": 0.153846,
+      "intent_counts": {
+        "output_mid_loss": 5,
+        "output_low_loss": 3,
+        "transition_setup": 2,
+        "output_zero_loss": 2,
+        "cycle_setup": 1
+      },
+      "action_counts": {
+        "play_card": 10,
+        "end_turn": 3
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "unknown__turn1__transition_setup",
+      "encounter_signature": "直飞产卵虫",
+      "turn": 1,
+      "cases": 8,
+      "avg_turn_reward": 0.12521,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.375,
+      "zero_loss_rate": 0.125,
+      "intent_counts": {
+        "transition_setup": 4,
+        "output_low_loss": 2,
+        "cycle_setup": 1,
+        "output_zero_loss": 1
+      },
+      "action_counts": {
+        "play_card": 8
+      },
+      "dominant_intent": "transition_setup"
+    },
+    {
+      "strategy_id": "unknown__turn2__output_low_loss",
+      "encounter_signature": "缩小甲虫",
+      "turn": 2,
+      "cases": 8,
+      "avg_turn_reward": 0.165991,
+      "avg_expected_hp_loss_target": 0.1125,
+      "zero_or_low_loss_rate": 0.625,
+      "zero_loss_rate": 0.25,
+      "intent_counts": {
+        "output_low_loss": 3,
+        "output_mid_loss": 2,
+        "output_zero_loss": 2,
+        "transition_setup": 1
+      },
+      "action_counts": {
+        "play_card": 6,
+        "end_turn": 2
+      },
+      "dominant_intent": "output_low_loss"
+    },
+    {
+      "strategy_id": "unknown__turn2__output_zero_loss",
+      "encounter_signature": "小啃兽",
+      "turn": 2,
+      "cases": 18,
+      "avg_turn_reward": 0.175374,
+      "avg_expected_hp_loss_target": 0.0625,
+      "zero_or_low_loss_rate": 0.722222,
+      "zero_loss_rate": 0.388889,
+      "intent_counts": {
+        "output_zero_loss": 7,
+        "output_low_loss": 6,
+        "transition_setup": 5
+      },
+      "action_counts": {
+        "play_card": 14,
+        "end_turn": 4
+      },
+      "dominant_intent": "output_zero_loss"
+    },
+    {
+      "strategy_id": "unknown__turn4__transition_setup",
+      "encounter_signature": "小啃兽",
+      "turn": 4,
+      "cases": 10,
+      "avg_turn_reward": 0.209208,
+      "avg_expected_hp_loss_target": 0.0625,
+      "zero_or_low_loss_rate": 0.5,
+      "zero_loss_rate": 0.2,
+      "intent_counts": {
+        "transition_setup": 5,
+        "output_low_loss": 3,
+        "output_zero_loss": 2
+      },
+      "action_counts": {
+        "end_turn": 9,
+        "play_card": 1
+      },
+      "dominant_intent": "transition_setup"
+    },
+    {
+      "strategy_id": "unknown__turn2__output_zero_loss",
+      "encounter_signature": "毛绒伏地虫",
+      "turn": 2,
+      "cases": 13,
+      "avg_turn_reward": 0.212016,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.769231,
+      "zero_loss_rate": 0.692308,
+      "intent_counts": {
+        "output_zero_loss": 9,
+        "transition_setup": 3,
+        "output_low_loss": 1
+      },
+      "action_counts": {
+        "play_card": 11,
+        "end_turn": 2
+      },
+      "dominant_intent": "output_zero_loss"
+    },
+    {
+      "strategy_id": "unknown__turn3__transition_setup",
+      "encounter_signature": "缩小甲虫",
+      "turn": 3,
+      "cases": 8,
+      "avg_turn_reward": 0.214416,
+      "avg_expected_hp_loss_target": 0.1125,
+      "zero_or_low_loss_rate": 0.5,
+      "zero_loss_rate": 0.25,
+      "intent_counts": {
+        "transition_setup": 3,
+        "output_low_loss": 2,
+        "output_zero_loss": 2,
+        "output_mid_loss": 1
+      },
+      "action_counts": {
+        "play_card": 7,
+        "end_turn": 1
+      },
+      "dominant_intent": "transition_setup"
+    },
+    {
+      "strategy_id": "unknown__turn1__output_mid_loss",
+      "encounter_signature": "噬尸蛞蝓__噬尸蛞蝓",
+      "turn": 1,
+      "cases": 8,
+      "avg_turn_reward": 0.224205,
+      "avg_expected_hp_loss_target": 0.6375,
+      "zero_or_low_loss_rate": 0.375,
+      "zero_loss_rate": 0.375,
+      "intent_counts": {
+        "output_mid_loss": 4,
+        "output_zero_loss": 3,
+        "transition_setup": 1
+      },
+      "action_counts": {
+        "play_card": 5,
+        "end_turn": 3
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "unknown__turn3__output_zero_loss",
+      "encounter_signature": "小啃兽",
+      "turn": 3,
+      "cases": 15,
+      "avg_turn_reward": 0.228641,
+      "avg_expected_hp_loss_target": 0.0625,
+      "zero_or_low_loss_rate": 0.733333,
+      "zero_loss_rate": 0.733333,
+      "intent_counts": {
+        "output_zero_loss": 11,
+        "transition_setup": 4
+      },
+      "action_counts": {
+        "play_card": 12,
+        "end_turn": 3
+      },
+      "dominant_intent": "output_zero_loss"
+    }
+  ],
+  "highest_reward_slices": [
+    {
+      "strategy_id": "unknown__turn3__cycle_setup",
+      "encounter_signature": "啃咬机",
+      "turn": 3,
+      "cases": 8,
+      "avg_turn_reward": 0.460465,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.375,
+      "zero_loss_rate": 0.25,
+      "intent_counts": {
+        "cycle_setup": 3,
+        "output_zero_loss": 2,
+        "transition_setup": 2,
+        "output_low_loss": 1
+      },
+      "action_counts": {
+        "play_card": 8
+      },
+      "dominant_intent": "cycle_setup"
+    },
+    {
+      "strategy_id": "unknown__turn2__output_mid_loss",
+      "encounter_signature": "unknown",
+      "turn": 2,
+      "cases": 11,
+      "avg_turn_reward": 0.3888,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.090909,
+      "zero_loss_rate": 0.0,
+      "intent_counts": {
+        "output_mid_loss": 8,
+        "output_all_in": 2,
+        "output_low_loss": 1
+      },
+      "action_counts": {
+        "play_card": 11
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "unknown__turn4__transition_setup",
+      "encounter_signature": "毛绒伏地虫",
+      "turn": 4,
+      "cases": 9,
+      "avg_turn_reward": 0.322856,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.666667,
+      "zero_loss_rate": 0.333333,
+      "intent_counts": {
+        "transition_setup": 3,
+        "output_zero_loss": 3,
+        "output_low_loss": 3
+      },
+      "action_counts": {
+        "play_card": 8,
+        "end_turn": 1
+      },
+      "dominant_intent": "transition_setup"
+    },
+    {
+      "strategy_id": "unknown__turn3__output_zero_loss",
+      "encounter_signature": "毛绒伏地虫",
+      "turn": 3,
+      "cases": 12,
+      "avg_turn_reward": 0.270792,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.583333,
+      "zero_loss_rate": 0.5,
+      "intent_counts": {
+        "output_zero_loss": 6,
+        "transition_setup": 4,
+        "output_mid_loss": 1,
+        "output_low_loss": 1
+      },
+      "action_counts": {
+        "play_card": 10,
+        "end_turn": 2
+      },
+      "dominant_intent": "output_zero_loss"
+    },
+    {
+      "strategy_id": "unknown__turn3__output_zero_loss",
+      "encounter_signature": "小啃兽",
+      "turn": 3,
+      "cases": 15,
+      "avg_turn_reward": 0.228641,
+      "avg_expected_hp_loss_target": 0.0625,
+      "zero_or_low_loss_rate": 0.733333,
+      "zero_loss_rate": 0.733333,
+      "intent_counts": {
+        "output_zero_loss": 11,
+        "transition_setup": 4
+      },
+      "action_counts": {
+        "play_card": 12,
+        "end_turn": 3
+      },
+      "dominant_intent": "output_zero_loss"
+    },
+    {
+      "strategy_id": "unknown__turn1__output_mid_loss",
+      "encounter_signature": "噬尸蛞蝓__噬尸蛞蝓",
+      "turn": 1,
+      "cases": 8,
+      "avg_turn_reward": 0.224205,
+      "avg_expected_hp_loss_target": 0.6375,
+      "zero_or_low_loss_rate": 0.375,
+      "zero_loss_rate": 0.375,
+      "intent_counts": {
+        "output_mid_loss": 4,
+        "output_zero_loss": 3,
+        "transition_setup": 1
+      },
+      "action_counts": {
+        "play_card": 5,
+        "end_turn": 3
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "unknown__turn3__transition_setup",
+      "encounter_signature": "缩小甲虫",
+      "turn": 3,
+      "cases": 8,
+      "avg_turn_reward": 0.214416,
+      "avg_expected_hp_loss_target": 0.1125,
+      "zero_or_low_loss_rate": 0.5,
+      "zero_loss_rate": 0.25,
+      "intent_counts": {
+        "transition_setup": 3,
+        "output_low_loss": 2,
+        "output_zero_loss": 2,
+        "output_mid_loss": 1
+      },
+      "action_counts": {
+        "play_card": 7,
+        "end_turn": 1
+      },
+      "dominant_intent": "transition_setup"
+    },
+    {
+      "strategy_id": "unknown__turn2__output_zero_loss",
+      "encounter_signature": "毛绒伏地虫",
+      "turn": 2,
+      "cases": 13,
+      "avg_turn_reward": 0.212016,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.769231,
+      "zero_loss_rate": 0.692308,
+      "intent_counts": {
+        "output_zero_loss": 9,
+        "transition_setup": 3,
+        "output_low_loss": 1
+      },
+      "action_counts": {
+        "play_card": 11,
+        "end_turn": 2
+      },
+      "dominant_intent": "output_zero_loss"
+    },
+    {
+      "strategy_id": "unknown__turn4__transition_setup",
+      "encounter_signature": "小啃兽",
+      "turn": 4,
+      "cases": 10,
+      "avg_turn_reward": 0.209208,
+      "avg_expected_hp_loss_target": 0.0625,
+      "zero_or_low_loss_rate": 0.5,
+      "zero_loss_rate": 0.2,
+      "intent_counts": {
+        "transition_setup": 5,
+        "output_low_loss": 3,
+        "output_zero_loss": 2
+      },
+      "action_counts": {
+        "end_turn": 9,
+        "play_card": 1
+      },
+      "dominant_intent": "transition_setup"
+    },
+    {
+      "strategy_id": "unknown__turn2__output_zero_loss",
+      "encounter_signature": "小啃兽",
+      "turn": 2,
+      "cases": 18,
+      "avg_turn_reward": 0.175374,
+      "avg_expected_hp_loss_target": 0.0625,
+      "zero_or_low_loss_rate": 0.722222,
+      "zero_loss_rate": 0.388889,
+      "intent_counts": {
+        "output_zero_loss": 7,
+        "output_low_loss": 6,
+        "transition_setup": 5
+      },
+      "action_counts": {
+        "play_card": 14,
+        "end_turn": 4
+      },
+      "dominant_intent": "output_zero_loss"
+    },
+    {
+      "strategy_id": "unknown__turn2__output_low_loss",
+      "encounter_signature": "缩小甲虫",
+      "turn": 2,
+      "cases": 8,
+      "avg_turn_reward": 0.165991,
+      "avg_expected_hp_loss_target": 0.1125,
+      "zero_or_low_loss_rate": 0.625,
+      "zero_loss_rate": 0.25,
+      "intent_counts": {
+        "output_low_loss": 3,
+        "output_mid_loss": 2,
+        "output_zero_loss": 2,
+        "transition_setup": 1
+      },
+      "action_counts": {
+        "play_card": 6,
+        "end_turn": 2
+      },
+      "dominant_intent": "output_low_loss"
+    },
+    {
+      "strategy_id": "unknown__turn1__transition_setup",
+      "encounter_signature": "直飞产卵虫",
+      "turn": 1,
+      "cases": 8,
+      "avg_turn_reward": 0.12521,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.375,
+      "zero_loss_rate": 0.125,
+      "intent_counts": {
+        "transition_setup": 4,
+        "output_low_loss": 2,
+        "cycle_setup": 1,
+        "output_zero_loss": 1
+      },
+      "action_counts": {
+        "play_card": 8
+      },
+      "dominant_intent": "transition_setup"
+    },
+    {
+      "strategy_id": "unknown__turn1__output_mid_loss",
+      "encounter_signature": "毛绒伏地虫",
+      "turn": 1,
+      "cases": 13,
+      "avg_turn_reward": 0.117964,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.384615,
+      "zero_loss_rate": 0.153846,
+      "intent_counts": {
+        "output_mid_loss": 5,
+        "output_low_loss": 3,
+        "transition_setup": 2,
+        "output_zero_loss": 2,
+        "cycle_setup": 1
+      },
+      "action_counts": {
+        "play_card": 10,
+        "end_turn": 3
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "unknown__turn1__output_zero_loss",
+      "encounter_signature": "缩小甲虫",
+      "turn": 1,
+      "cases": 8,
+      "avg_turn_reward": 0.111132,
+      "avg_expected_hp_loss_target": 0.1125,
+      "zero_or_low_loss_rate": 0.875,
+      "zero_loss_rate": 0.875,
+      "intent_counts": {
+        "output_zero_loss": 7,
+        "transition_setup": 1
+      },
+      "action_counts": {
+        "play_card": 6,
+        "end_turn": 2
+      },
+      "dominant_intent": "output_zero_loss"
+    },
+    {
+      "strategy_id": "unknown__turn1__output_zero_loss",
+      "encounter_signature": "小啃兽",
+      "turn": 1,
+      "cases": 20,
+      "avg_turn_reward": 0.07195,
+      "avg_expected_hp_loss_target": 0.0625,
+      "zero_or_low_loss_rate": 0.5,
+      "zero_loss_rate": 0.35,
+      "intent_counts": {
+        "output_zero_loss": 7,
+        "transition_setup": 6,
+        "output_mid_loss": 4,
+        "output_low_loss": 3
+      },
+      "action_counts": {
+        "play_card": 14,
+        "end_turn": 6
+      },
+      "dominant_intent": "output_zero_loss"
+    },
+    {
+      "strategy_id": "unknown__turn2__output_mid_loss",
+      "encounter_signature": "多尼斯异鸟",
+      "turn": 2,
+      "cases": 12,
+      "avg_turn_reward": 0.059578,
+      "avg_expected_hp_loss_target": 0.7,
+      "zero_or_low_loss_rate": 0.25,
+      "zero_loss_rate": 0.25,
+      "intent_counts": {
+        "output_mid_loss": 5,
+        "transition_setup": 4,
+        "output_zero_loss": 3
+      },
+      "action_counts": {
+        "end_turn": 11,
+        "play_card": 1
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "unknown__turn3__transition_setup",
+      "encounter_signature": "多尼斯异鸟",
+      "turn": 3,
+      "cases": 12,
+      "avg_turn_reward": 0.057666,
+      "avg_expected_hp_loss_target": 0.7,
+      "zero_or_low_loss_rate": 0.25,
+      "zero_loss_rate": 0.083333,
+      "intent_counts": {
+        "transition_setup": 5,
+        "output_mid_loss": 3,
+        "output_low_loss": 2,
+        "cycle_setup": 1,
+        "output_zero_loss": 1
+      },
+      "action_counts": {
+        "end_turn": 12
+      },
+      "dominant_intent": "transition_setup"
+    },
+    {
+      "strategy_id": "unknown__turn4__output_mid_loss",
+      "encounter_signature": "多尼斯异鸟",
+      "turn": 4,
+      "cases": 9,
+      "avg_turn_reward": 0.019054,
+      "avg_expected_hp_loss_target": 0.7,
+      "zero_or_low_loss_rate": 0.222222,
+      "zero_loss_rate": 0.111111,
+      "intent_counts": {
+        "output_mid_loss": 4,
+        "transition_setup": 3,
+        "output_low_loss": 1,
+        "output_zero_loss": 1
+      },
+      "action_counts": {
+        "end_turn": 9
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "captured_state__turn1__output_mid_loss",
+      "encounter_signature": "captured_state",
+      "turn": 1,
+      "cases": 17,
+      "avg_turn_reward": -0.142475,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.058824,
+      "zero_loss_rate": 0.0,
+      "intent_counts": {
+        "output_mid_loss": 16,
+        "output_low_loss": 1
+      },
+      "action_counts": {
+        "play_card": 15,
+        "unknown": 1,
+        "end_turn": 1
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "captured_state__turn2__output_mid_loss",
+      "encounter_signature": "captured_state",
+      "turn": 2,
+      "cases": 44,
+      "avg_turn_reward": -0.16724,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.0,
+      "zero_loss_rate": 0.0,
+      "intent_counts": {
+        "output_mid_loss": 44
+      },
+      "action_counts": {
+        "play_card": 41,
+        "end_turn": 2,
+        "unknown": 1
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "captured_state__turn3__output_mid_loss",
+      "encounter_signature": "captured_state",
+      "turn": 3,
+      "cases": 39,
+      "avg_turn_reward": -0.172597,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.051282,
+      "zero_loss_rate": 0.051282,
+      "intent_counts": {
+        "output_mid_loss": 37,
+        "output_zero_loss": 2
+      },
+      "action_counts": {
+        "play_card": 36,
+        "end_turn": 3
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "captured_state_captured_state__turn1__output_mid_loss",
+      "encounter_signature": "captured_state__captured_state",
+      "turn": 1,
+      "cases": 34,
+      "avg_turn_reward": -0.174492,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.0,
+      "zero_loss_rate": 0.0,
+      "intent_counts": {
+        "output_mid_loss": 34
+      },
+      "action_counts": {
+        "play_card": 34
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "captured_state__turn6__output_mid_loss",
+      "encounter_signature": "captured_state",
+      "turn": 6,
+      "cases": 12,
+      "avg_turn_reward": -0.185,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.0,
+      "zero_loss_rate": 0.0,
+      "intent_counts": {
+        "output_mid_loss": 12
+      },
+      "action_counts": {
+        "play_card": 10,
+        "end_turn": 1,
+        "unknown": 1
+      },
+      "dominant_intent": "output_mid_loss"
+    },
+    {
+      "strategy_id": "captured_state_captured_state__turn3__output_mid_loss",
+      "encounter_signature": "captured_state__captured_state",
+      "turn": 3,
+      "cases": 26,
+      "avg_turn_reward": -0.197939,
+      "avg_expected_hp_loss_target": null,
+      "zero_or_low_loss_rate": 0.0,
+      "zero_loss_rate": 0.0,
+      "intent_counts": {
+        "output_mid_loss": 26
+      },
+      "action_counts": {
+        "play_card": 25,
+        "unknown": 1
+      },
+      "dominant_intent": "output_mid_loss"
+    }
+  ],
+  "sample_collection_recommendations": [
+    {
+      "encounter_signature": "captured_state",
+      "priority": "high",
+      "focus_turn": 4,
+      "target_intent": "output_mid_loss",
+      "recommended_additional_samples": 20,
+      "worst_slice_strategy_id": "captured_state__turn4__output_mid_loss",
+      "worst_slice_cases": 43,
+      "worst_slice_avg_turn_reward": -0.259028,
+      "worst_slice_zero_or_low_loss_rate": 0.0,
+      "best_slice_strategy_id": "captured_state__turn1__output_mid_loss",
+      "best_slice_avg_turn_reward": -0.142475,
+      "reward_gap_vs_best_slice": 0.116553
+    },
+    {
+      "encounter_signature": "captured_state__captured_state",
+      "priority": "high",
+      "focus_turn": 4,
+      "target_intent": "output_mid_loss",
+      "recommended_additional_samples": 25,
+      "worst_slice_strategy_id": "captured_state_captured_state__turn4__output_mid_loss",
+      "worst_slice_cases": 10,
+      "worst_slice_avg_turn_reward": -0.2505,
+      "worst_slice_zero_or_low_loss_rate": 0.1,
+      "best_slice_strategy_id": "captured_state_captured_state__turn1__output_mid_loss",
+      "best_slice_avg_turn_reward": -0.174492,
+      "reward_gap_vs_best_slice": 0.076008
+    },
+    {
+      "encounter_signature": "多尼斯异鸟",
+      "priority": "low",
+      "focus_turn": 4,
+      "target_intent": "output_mid_loss",
+      "recommended_additional_samples": 18,
+      "worst_slice_strategy_id": "unknown__turn4__output_mid_loss",
+      "worst_slice_cases": 9,
+      "worst_slice_avg_turn_reward": 0.019054,
+      "worst_slice_zero_or_low_loss_rate": 0.222222,
+      "best_slice_strategy_id": "unknown__turn2__output_mid_loss",
+      "best_slice_avg_turn_reward": 0.059578,
+      "reward_gap_vs_best_slice": 0.040524
+    },
+    {
+      "encounter_signature": "小啃兽",
+      "priority": "low",
+      "focus_turn": 1,
+      "target_intent": "output_zero_loss",
+      "recommended_additional_samples": 11,
+      "worst_slice_strategy_id": "unknown__turn1__output_zero_loss",
+      "worst_slice_cases": 20,
+      "worst_slice_avg_turn_reward": 0.07195,
+      "worst_slice_zero_or_low_loss_rate": 0.5,
+      "best_slice_strategy_id": "unknown__turn3__output_zero_loss",
+      "best_slice_avg_turn_reward": 0.228641,
+      "reward_gap_vs_best_slice": 0.156691
+    },
+    {
+      "encounter_signature": "缩小甲虫",
+      "priority": "low",
+      "focus_turn": 1,
+      "target_intent": "transition_setup",
+      "recommended_additional_samples": 17,
+      "worst_slice_strategy_id": "unknown__turn1__output_zero_loss",
+      "worst_slice_cases": 8,
+      "worst_slice_avg_turn_reward": 0.111132,
+      "worst_slice_zero_or_low_loss_rate": 0.875,
+      "best_slice_strategy_id": "unknown__turn3__transition_setup",
+      "best_slice_avg_turn_reward": 0.214416,
+      "reward_gap_vs_best_slice": 0.103284
+    },
+    {
+      "encounter_signature": "毛绒伏地虫",
+      "priority": "low",
+      "focus_turn": 1,
+      "target_intent": "transition_setup",
+      "recommended_additional_samples": 13,
+      "worst_slice_strategy_id": "unknown__turn1__output_mid_loss",
+      "worst_slice_cases": 13,
+      "worst_slice_avg_turn_reward": 0.117964,
+      "worst_slice_zero_or_low_loss_rate": 0.384615,
+      "best_slice_strategy_id": "unknown__turn4__transition_setup",
+      "best_slice_avg_turn_reward": 0.322856,
+      "reward_gap_vs_best_slice": 0.204892
+    },
+    {
+      "encounter_signature": "直飞产卵虫",
+      "priority": "low",
+      "focus_turn": 1,
+      "target_intent": "transition_setup",
+      "recommended_additional_samples": 16,
+      "worst_slice_strategy_id": "unknown__turn1__transition_setup",
+      "worst_slice_cases": 8,
+      "worst_slice_avg_turn_reward": 0.12521,
+      "worst_slice_zero_or_low_loss_rate": 0.375,
+      "best_slice_strategy_id": "unknown__turn1__transition_setup",
+      "best_slice_avg_turn_reward": 0.12521,
+      "reward_gap_vs_best_slice": 0.0
+    },
+    {
+      "encounter_signature": "噬尸蛞蝓__噬尸蛞蝓",
+      "priority": "low",
+      "focus_turn": 1,
+      "target_intent": "output_mid_loss",
+      "recommended_additional_samples": 13,
+      "worst_slice_strategy_id": "unknown__turn1__output_mid_loss",
+      "worst_slice_cases": 8,
+      "worst_slice_avg_turn_reward": 0.224205,
+      "worst_slice_zero_or_low_loss_rate": 0.375,
+      "best_slice_strategy_id": "unknown__turn1__output_mid_loss",
+      "best_slice_avg_turn_reward": 0.224205,
+      "reward_gap_vs_best_slice": 0.0
+    },
+    {
+      "encounter_signature": "啃咬机",
+      "priority": "low",
+      "focus_turn": 3,
+      "target_intent": "cycle_setup",
+      "recommended_additional_samples": 8,
+      "worst_slice_strategy_id": "unknown__turn3__cycle_setup",
+      "worst_slice_cases": 8,
+      "worst_slice_avg_turn_reward": 0.460465,
+      "worst_slice_zero_or_low_loss_rate": 0.375,
+      "best_slice_strategy_id": "unknown__turn3__cycle_setup",
+      "best_slice_avg_turn_reward": 0.460465,
+      "reward_gap_vs_best_slice": 0.0
+    }
+  ],
+  "encounter_summary": [
+    {
+      "encounter_signature": "captured_state",
+      "cases": 182,
+      "avg_turn_reward": -0.197289,
+      "intent_counts": {
+        "output_mid_loss": 179,
+        "output_zero_loss": 2,
+        "output_low_loss": 1
+      },
+      "action_counts": {
+        "play_card": 168,
+        "end_turn": 11,
+        "unknown": 3
+      }
+    },
+    {
+      "encounter_signature": "captured_state__captured_state",
+      "cases": 118,
+      "avg_turn_reward": -0.205983,
+      "intent_counts": {
+        "output_mid_loss": 116,
+        "output_zero_loss": 1,
+        "output_low_loss": 1
+      },
+      "action_counts": {
+        "play_card": 112,
+        "end_turn": 5,
+        "unknown": 1
+      }
+    },
+    {
+      "encounter_signature": "小啃兽",
+      "cases": 74,
+      "avg_turn_reward": 0.223052,
+      "intent_counts": {
+        "output_zero_loss": 35,
+        "transition_setup": 22,
+        "output_low_loss": 13,
+        "output_mid_loss": 4
+      },
+      "action_counts": {
+        "play_card": 51,
+        "end_turn": 23
+      }
+    },
+    {
+      "encounter_signature": "毛绒伏地虫",
+      "cases": 50,
+      "avg_turn_reward": 0.231216,
+      "intent_counts": {
+        "output_zero_loss": 21,
+        "transition_setup": 14,
+        "output_low_loss": 8,
+        "output_mid_loss": 6,
+        "cycle_setup": 1
+      },
+      "action_counts": {
+        "play_card": 42,
+        "end_turn": 8
+      }
+    },
+    {
+      "encounter_signature": "多尼斯异鸟",
+      "cases": 47,
+      "avg_turn_reward": 0.062629,
+      "intent_counts": {
+        "transition_setup": 18,
+        "output_mid_loss": 17,
+        "output_zero_loss": 7,
+        "output_low_loss": 3,
+        "cycle_setup": 2
+      },
+      "action_counts": {
+        "end_turn": 45,
+        "play_card": 2
+      }
+    },
+    {
+      "encounter_signature": "缩小甲虫",
+      "cases": 34,
+      "avg_turn_reward": 0.282665,
+      "intent_counts": {
+        "output_zero_loss": 17,
+        "output_low_loss": 8,
+        "transition_setup": 6,
+        "output_mid_loss": 3
+      },
+      "action_counts": {
+        "play_card": 28,
+        "end_turn": 6
+      }
+    },
+    {
+      "encounter_signature": "海洋混混",
+      "cases": 25,
+      "avg_turn_reward": 0.123862,
+      "intent_counts": {
+        "transition_setup": 11,
+        "output_zero_loss": 8,
+        "output_low_loss": 5,
+        "output_mid_loss": 1
+      },
+      "action_counts": {
+        "play_card": 18,
+        "end_turn": 7
+      }
+    },
+    {
+      "encounter_signature": "噬尸蛞蝓",
+      "cases": 23,
+      "avg_turn_reward": 0.194012,
+      "intent_counts": {
+        "output_zero_loss": 9,
+        "transition_setup": 8,
+        "output_mid_loss": 3,
+        "output_low_loss": 2,
+        "output_all_in": 1
+      },
+      "action_counts": {
+        "play_card": 14,
+        "end_turn": 9
+      }
+    },
+    {
+      "encounter_signature": "噬尸蛞蝓__噬尸蛞蝓",
+      "cases": 23,
+      "avg_turn_reward": 0.249987,
+      "intent_counts": {
+        "output_zero_loss": 9,
+        "output_mid_loss": 6,
+        "transition_setup": 4,
+        "output_low_loss": 3,
+        "cycle_setup": 1
+      },
+      "action_counts": {
+        "play_card": 14,
+        "end_turn": 9
+      }
+    },
+    {
+      "encounter_signature": "unknown",
+      "cases": 22,
+      "avg_turn_reward": 0.371896,
+      "intent_counts": {
+        "output_mid_loss": 15,
+        "output_all_in": 4,
+        "output_low_loss": 2,
+        "output_zero_loss": 1
+      },
+      "action_counts": {
+        "play_card": 21,
+        "end_turn": 1
+      }
+    },
+    {
+      "encounter_signature": "乐加维林族母",
+      "cases": 21,
+      "avg_turn_reward": 0.127181,
+      "intent_counts": {
+        "transition_setup": 10,
+        "output_low_loss": 5,
+        "output_zero_loss": 3,
+        "output_mid_loss": 2,
+        "cycle_setup": 1
+      },
+      "action_counts": {
+        "play_card": 12,
+        "end_turn": 9
+      }
+    },
+    {
+      "encounter_signature": "树叶史莱姆（小）__树枝史莱姆（中）",
+      "cases": 21,
+      "avg_turn_reward": 0.247239,
+      "intent_counts": {
+        "output_zero_loss": 7,
+        "output_low_loss": 7,
+        "transition_setup": 5,
+        "output_mid_loss": 2
+      },
+      "action_counts": {
+        "play_card": 14,
+        "end_turn": 7
+      }
+    },
+    {
+      "encounter_signature": "鬼祟珊瑚群",
+      "cases": 20,
+      "avg_turn_reward": 0.151646,
+      "intent_counts": {
+        "transition_setup": 10,
+        "output_low_loss": 4,
+        "output_zero_loss": 4,
+        "output_mid_loss": 2
+      },
+      "action_counts": {
+        "end_turn": 12,
+        "play_card": 8
+      }
+    },
+    {
+      "encounter_signature": "captured_state__captured_state__captured_state",
+      "cases": 19,
+      "avg_turn_reward": -0.305905,
+      "intent_counts": {
+        "output_mid_loss": 19
+      },
+      "action_counts": {
+        "play_card": 17,
+        "unknown": 2
+      }
+    },
+    {
+      "encounter_signature": "地道虫",
+      "cases": 18,
+      "avg_turn_reward": 0.235936,
+      "intent_counts": {
+        "output_zero_loss": 7,
+        "transition_setup": 6,
+        "output_low_loss": 4,
+        "cycle_setup": 1
+      },
+      "action_counts": {
+        "end_turn": 12,
+        "play_card": 6
+      }
+    },
+    {
+      "encounter_signature": "仪式兽",
+      "cases": 17,
+      "avg_turn_reward": 0.196041,
+      "intent_counts": {
+        "output_low_loss": 6,
+        "transition_setup": 5,
+        "output_zero_loss": 4,
+        "output_mid_loss": 1,
+        "cycle_setup": 1
+      },
+      "action_counts": {
+        "end_turn": 12,
+        "play_card": 5
+      }
+    },
+    {
+      "encounter_signature": "寄生惧魔__胧光怪",
+      "cases": 17,
+      "avg_turn_reward": 0.229855,
+      "intent_counts": {
+        "transition_setup": 5,
+        "output_low_loss": 4,
+        "output_zero_loss": 4,
+        "output_mid_loss": 3,
+        "cycle_setup": 1
+      },
+      "action_counts": {
+        "end_turn": 11,
+        "play_card": 6
+      }
+    },
+    {
+      "encounter_signature": "火箭__碾碎爪",
+      "cases": 15,
+      "avg_turn_reward": 0.230636,
+      "intent_counts": {
+        "transition_setup": 6,
+        "output_mid_loss": 3,
+        "cycle_setup": 3,
+        "output_zero_loss": 2,
+        "output_low_loss": 1
+      },
+      "action_counts": {
+        "end_turn": 11,
+        "play_card": 4
+      }
+    },
+    {
+      "encounter_signature": "蟾蜍蝌蚪__蟾蜍蝌蚪",
+      "cases": 15,
+      "avg_turn_reward": 0.330045,
+      "intent_counts": {
+        "output_zero_loss": 5,
+        "transition_setup": 4,
+        "output_low_loss": 3,
+        "output_mid_loss": 2,
+        "cycle_setup": 1
+      },
+      "action_counts": {
+        "play_card": 11,
+        "end_turn": 4
+      }
+    },
+    {
+      "encounter_signature": "树叶史莱姆（中）",
+      "cases": 13,
+      "avg_turn_reward": 0.370224,
+      "intent_counts": {
+        "output_zero_loss": 8,
+        "transition_setup": 4,
+        "output_low_loss": 1
+      },
+      "action_counts": {
+        "play_card": 9,
+        "end_turn": 4
+      }
+    },
+    {
+      "encounter_signature": "钙化邪教徒",
+      "cases": 13,
+      "avg_turn_reward": 0.119941,
+      "intent_counts": {
+        "output_zero_loss": 6,
+        "transition_setup": 5,
+        "output_low_loss": 2
+      },
+      "action_counts": {
+        "end_turn": 7,
+        "play_card": 6
+      }
+    },
+    {
+      "encounter_signature": "captured_state__captured_state__captured_state__captured_state",
+      "cases": 12,
+      "avg_turn_reward": -0.166375,
+      "intent_counts": {
+        "output_mid_loss": 12
+      },
+      "action_counts": {
+        "play_card": 12
+      }
+    },
+    {
+      "encounter_signature": "地道虫__盛碗虫（丝）",
+      "cases": 12,
+      "avg_turn_reward": 0.242542,
+      "intent_counts": {
+        "transition_setup": 5,
+        "output_low_loss": 4,
+        "cycle_setup": 2,
+        "output_zero_loss": 1
+      },
+      "action_counts": {
+        "end_turn": 8,
+        "play_card": 4
+      }
+    },
+    {
+      "encounter_signature": "拳击构装体",
+      "cases": 12,
+      "avg_turn_reward": 0.190863,
+      "intent_counts": {
+        "transition_setup": 4,
+        "output_mid_loss": 3,
+        "output_zero_loss": 2,
+        "output_low_loss": 2,
+        "cycle_setup": 1
+      },
+      "action_counts": {
+        "play_card": 6,
+        "end_turn": 6
+      }
+    },
+    {
+      "encounter_signature": "树叶史莱姆（中）__树叶史莱姆（小）",
+      "cases": 12,
+      "avg_turn_reward": 0.262792,
+      "intent_counts": {
+        "output_zero_loss": 7,
+        "transition_setup": 3,
+        "output_low_loss": 2
+      },
+      "action_counts": {
+        "play_card": 9,
+        "end_turn": 3
+      }
+    },
+    {
+      "encounter_signature": "藤蔓蹒跚者",
+      "cases": 12,
+      "avg_turn_reward": 0.132837,
+      "intent_counts": {
+        "transition_setup": 8,
+        "output_zero_loss": 3,
+        "output_low_loss": 1
+      },
+      "action_counts": {
+        "play_card": 9,
+        "end_turn": 3
+      }
+    },
+    {
+      "encounter_signature": "拳击构装体__立柱构造体__立柱构造体",
+      "cases": 11,
+      "avg_turn_reward": 0.082405,
+      "intent_counts": {
+        "transition_setup": 5,
+        "output_mid_loss": 3,
+        "cycle_setup": 2,
+        "output_zero_loss": 1
+      },
+      "action_counts": {
+        "end_turn": 11
+      }
+    },
+    {
+      "encounter_signature": "毛绒伏地虫__缩小甲虫",
+      "cases": 11,
+      "avg_turn_reward": 0.108194,
+      "intent_counts": {
+        "transition_setup": 6,
+        "output_low_loss": 2,
+        "output_mid_loss": 2,
+        "output_zero_loss": 1
+      },
+      "action_counts": {
+        "play_card": 7,
+        "end_turn": 4
+      }
+    },
+    {
+      "encounter_signature": "飞蝇菌子",
+      "cases": 11,
+      "avg_turn_reward": 0.215738,
+      "intent_counts": {
+        "output_zero_loss": 5,
+        "transition_setup": 3,
+        "output_mid_loss": 1,
+        "output_low_loss": 1,
+        "cycle_setup": 1
+      },
+      "action_counts": {
+        "play_card": 8,
+        "end_turn": 3
+      }
+    },
+    {
+      "encounter_signature": "偷窃草蜢",
+      "cases": 10,
+      "avg_turn_reward": 0.305639,
+      "intent_counts": {
+        "output_low_loss": 3,
+        "output_zero_loss": 3,
+        "transition_setup": 2,
+        "cycle_setup": 1,
+        "output_mid_loss": 1
+      },
+      "action_counts": {
+        "end_turn": 6,
+        "play_card": 4
+      }
+    },
+    {
+      "encounter_signature": "利齿之眼__雾菇",
+      "cases": 10,
+      "avg_turn_reward": 0.198878,
+      "intent_counts": {
+        "transition_setup": 5,
+        "output_zero_loss": 4,
+        "output_low_loss": 1
+      },
+      "action_counts": {
+        "play_card": 6,
+        "end_turn": 4
+      }
+    },
+    {
+      "encounter_signature": "化石追踪者",
+      "cases": 10,
+      "avg_turn_reward": 0.238526,
+      "intent_counts": {
+        "output_zero_loss": 4,
+        "output_mid_loss": 4,
+        "cycle_setup": 1,
+        "transition_setup": 1
+      },
+      "action_counts": {
+        "end_turn": 6,
+        "play_card": 4
+      }
+    },
+    {
+      "encounter_signature": "异蛙寄生虫",
+      "cases": 9,
+      "avg_turn_reward": 0.223941,
+      "intent_counts": {
+        "output_zero_loss": 6,
+        "output_mid_loss": 2,
+        "transition_setup": 1
+      },
+      "action_counts": {
+        "play_card": 5,
+        "end_turn": 4
+      }
+    },
+    {
+      "encounter_signature": "啃咬机",
+      "cases": 8,
+      "avg_turn_reward": 0.460465,
+      "intent_counts": {
+        "cycle_setup": 3,
+        "output_zero_loss": 2,
+        "transition_setup": 2,
+        "output_low_loss": 1
+      },
+      "action_counts": {
+        "play_card": 8
+      }
+    },
+    {
+      "encounter_signature": "直飞产卵虫",
+      "cases": 8,
+      "avg_turn_reward": 0.12521,
+      "intent_counts": {
+        "transition_setup": 4,
+        "output_low_loss": 2,
+        "cycle_setup": 1,
+        "output_zero_loss": 1
+      },
+      "action_counts": {
+        "play_card": 8
+      }
+    },
+    {
+      "encounter_signature": "立柱构造体",
+      "cases": 8,
+      "avg_turn_reward": 0.357217,
+      "intent_counts": {
+        "output_zero_loss": 4,
+        "output_low_loss": 2,
+        "transition_setup": 2
+      },
+      "action_counts": {
+        "play_card": 7,
+        "end_turn": 1
+      }
+    },
+    {
+      "encounter_signature": "啃咬机__啃咬机",
+      "cases": 7,
+      "avg_turn_reward": 0.254526,
+      "intent_counts": {
+        "output_mid_loss": 2,
+        "output_low_loss": 2,
+        "transition_setup": 2,
+        "output_zero_loss": 1
+      },
+      "action_counts": {
+        "end_turn": 6,
+        "play_card": 1
+      }
+    },
+    {
+      "encounter_signature": "活体盾__高塔炮手",
+      "cases": 7,
+      "avg_turn_reward": 0.097238,
+      "intent_counts": {
+        "output_mid_loss": 2,
+        "transition_setup": 2,
+        "output_zero_loss": 2,
+        "cycle_setup": 1
+      },
+      "action_counts": {
+        "end_turn": 7
+      }
+    },
+    {
+      "encounter_signature": "淤泥旋螺",
+      "cases": 7,
+      "avg_turn_reward": 0.251393,
+      "intent_counts": {
+        "output_zero_loss": 2,
+        "output_low_loss": 2,
+        "transition_setup": 2,
+        "output_mid_loss": 1
+      },
+      "action_counts": {
+        "play_card": 6,
+        "end_turn": 1
+      }
+    },
+    {
+      "encounter_signature": "虱虫之祖",
+      "cases": 7,
+      "avg_turn_reward": 0.200418,
+      "intent_counts": {
+        "output_zero_loss": 3,
+        "output_mid_loss": 2,
+        "transition_setup": 1,
+        "output_low_loss": 1
+      },
+      "action_counts": {
+        "end_turn": 4,
+        "play_card": 3
+      }
+    },
+    {
+      "encounter_signature": "扭动虫__扭动虫__扭动虫__扭动虫",
+      "cases": 6,
+      "avg_turn_reward": 0.200442,
+      "intent_counts": {
+        "output_zero_loss": 3,
+        "output_mid_loss": 1,
+        "output_low_loss": 1,
+        "transition_setup": 1
+      },
+      "action_counts": {
+        "play_card": 5,
+        "end_turn": 1
+      }
+    },
+    {
+      "encounter_signature": "旧日雕像",
+      "cases": 6,
+      "avg_turn_reward": 0.157226,
+      "intent_counts": {
+        "output_zero_loss": 2,
+        "output_mid_loss": 1,
+        "output_low_loss": 1,
+        "cycle_setup": 1,
+        "transition_setup": 1
+      },
+      "action_counts": {
+        "play_card": 5,
+        "end_turn": 1
+      }
+    },
+    {
+      "encounter_signature": "树枝史莱姆（中）__飞蝇菌子",
+      "cases": 6,
+      "avg_turn_reward": 0.311819,
+      "intent_counts": {
+        "output_low_loss": 2,
+        "output_zero_loss": 2,
+        "transition_setup": 1,
+        "output_mid_loss": 1
+      },
+      "action_counts": {
+        "end_turn": 3,
+        "play_card": 3
+      }
+    },
+    {
+      "encounter_signature": "蟾蜍蝌蚪",
+      "cases": 6,
+      "avg_turn_reward": 0.281799,
+      "intent_counts": {
+        "output_zero_loss": 3,
+        "transition_setup": 2,
+        "output_mid_loss": 1
+      },
+      "action_counts": {
+        "play_card": 5,
+        "end_turn": 1
+      }
+    },
+    {
+      "encounter_signature": "闪光贾克斯果__飞蝇菌子",
+      "cases": 6,
+      "avg_turn_reward": 0.352594,
+      "intent_counts": {
+        "output_zero_loss": 3,
+        "transition_setup": 2,
+        "output_mid_loss": 1
+      },
+      "action_counts": {
+        "play_card": 4,
+        "end_turn": 2
+      }
+    },
+    {
+      "encounter_signature": "直飞产卵虫__结实的卵__结实的卵__结实的卵",
+      "cases": 5,
+      "avg_turn_reward": 0.539844,
+      "intent_counts": {
+        "transition_setup": 2,
+        "cycle_setup": 2,
+        "output_mid_loss": 1
+      },
+      "action_counts": {
+        "end_turn": 4,
+        "play_card": 1
+      }
+    },
+    {
+      "encounter_signature": "外骨骼虫__外骨骼虫__外骨骼虫",
+      "cases": 4,
+      "avg_turn_reward": 0.317933,
+      "intent_counts": {
+        "transition_setup": 1,
+        "output_low_loss": 1,
+        "cycle_setup": 1,
+        "output_mid_loss": 1
+      },
+      "action_counts": {
+        "play_card": 2,
+        "end_turn": 2
+      }
+    },
+    {
+      "encounter_signature": "树叶史莱姆（小）__树枝史莱姆（中）__树枝史莱姆（小）",
+      "cases": 4,
+      "avg_turn_reward": 0.424304,
+      "intent_counts": {
+        "output_zero_loss": 3,
+        "output_mid_loss": 1
+      },
+      "action_counts": {
+        "play_card": 4
+      }
+    },
+    {
+      "encounter_signature": "树枝史莱姆（中）",
+      "cases": 4,
+      "avg_turn_reward": 0.05,
+      "intent_counts": {
+        "output_zero_loss": 2,
+        "transition_setup": 2
+      },
+      "action_counts": {
+        "end_turn": 2,
+        "play_card": 2
+      }
+    },
+    {
+      "encounter_signature": "潮湿邪教徒__钙化邪教徒",
+      "cases": 4,
+      "avg_turn_reward": 0.377285,
+      "intent_counts": {
+        "output_mid_loss": 2,
+        "cycle_setup": 1,
+        "output_zero_loss": 1
+      },
+      "action_counts": {
+        "play_card": 2,
+        "end_turn": 2
+      }
+    },
+    {
+      "encounter_signature": "火箭",
+      "cases": 4,
+      "avg_turn_reward": 0.25174,
+      "intent_counts": {
+        "output_low_loss": 2,
+        "cycle_setup": 1,
+        "transition_setup": 1
+      },
+      "action_counts": {
+        "end_turn": 3,
+        "play_card": 1
+      }
+    },
+    {
+      "encounter_signature": "盛碗虫（卵）__盛碗虫（石）",
+      "cases": 4,
+      "avg_turn_reward": 0.231637,
+      "intent_counts": {
+        "output_low_loss": 2,
+        "transition_setup": 1,
+        "output_zero_loss": 1
+      },
+      "action_counts": {
+        "end_turn": 3,
+        "play_card": 1
+      }
+    },
+    {
+      "encounter_signature": "盛碗虫（石）",
+      "cases": 4,
+      "avg_turn_reward": 0.355536,
+      "intent_counts": {
+        "output_zero_loss": 3,
+        "cycle_setup": 1
+      },
+      "action_counts": {
+        "play_card": 2,
+        "end_turn": 2
+      }
+    },
+    {
+      "encounter_signature": "胧光怪",
+      "cases": 4,
+      "avg_turn_reward": 0.092987,
+      "intent_counts": {
+        "transition_setup": 3,
+        "output_low_loss": 1
+      },
+      "action_counts": {
+        "play_card": 3,
+        "end_turn": 1
+      }
+    },
+    {
+      "encounter_signature": "树叶史莱姆（中）__树叶史莱姆（小）__树枝史莱姆（小）",
+      "cases": 3,
+      "avg_turn_reward": 0.848246,
+      "intent_counts": {
+        "output_zero_loss": 3
+      },
+      "action_counts": {
+        "play_card": 3
+      }
+    },
+    {
+      "encounter_signature": "雾菇",
+      "cases": 3,
+      "avg_turn_reward": 0.215435,
+      "intent_counts": {
+        "output_zero_loss": 2,
+        "output_low_loss": 1
+      },
+      "action_counts": {
+        "play_card": 2,
+        "end_turn": 1
+      }
+    },
+    {
+      "encounter_signature": "咬人卷轴__咬人卷轴",
+      "cases": 2,
+      "avg_turn_reward": 0.125,
+      "intent_counts": {
+        "output_mid_loss": 1,
+        "transition_setup": 1
+      },
+      "action_counts": {
+        "end_turn": 2
+      }
+    },
+    {
+      "encounter_signature": "幼虫__幼虫__幼虫__直飞产卵虫",
+      "cases": 2,
+      "avg_turn_reward": 0.640261,
+      "intent_counts": {
+        "output_low_loss": 1,
+        "transition_setup": 1
+      },
+      "action_counts": {
+        "end_turn": 1,
+        "play_card": 1
+      }
+    },
+    {
+      "encounter_signature": "扭动虫__扭动虫__扭动虫",
+      "cases": 2,
+      "avg_turn_reward": 0.295902,
+      "intent_counts": {
+        "output_zero_loss": 1,
+        "transition_setup": 1
+      },
+      "action_counts": {
+        "play_card": 1,
+        "end_turn": 1
+      }
+    },
+    {
+      "encounter_signature": "外骨骼虫",
+      "cases": 1,
+      "avg_turn_reward": 0.1,
+      "intent_counts": {
+        "transition_setup": 1
+      },
+      "action_counts": {
+        "play_card": 1
+      }
+    },
+    {
+      "encounter_signature": "外骨骼虫__外骨骼虫",
+      "cases": 1,
+      "avg_turn_reward": 1.5,
+      "intent_counts": {
+        "output_mid_loss": 1
+      },
+      "action_counts": {
+        "play_card": 1
+      }
+    },
+    {
+      "encounter_signature": "潮湿邪教徒",
+      "cases": 1,
+      "avg_turn_reward": 0.866667,
+      "intent_counts": {
+        "output_zero_loss": 1
+      },
+      "action_counts": {
+        "end_turn": 1
+      }
+    },
+    {
+      "encounter_signature": "蟾蜍蝌蚪__钙化邪教徒",
+      "cases": 1,
+      "avg_turn_reward": 0.91,
+      "intent_counts": {
+        "output_zero_loss": 1
+      },
+      "action_counts": {
+        "play_card": 1
+      }
+    }
+  ]
+}

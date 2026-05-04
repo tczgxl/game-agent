@@ -1,0 +1,162 @@
+{
+  "started_at": "2026-04-16T01:11:10",
+  "run_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260416_010812\\live_training_runs\\run_0002_20260416_011110",
+  "capture_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured\\live_training_runs\\run_0002_20260416_011110",
+  "session_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260416_010812\\live_training_runs\\run_0002_20260416_011110\\transition_sessions",
+  "transition_output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0002_20260416_011110\\combat_transition_dataset.jsonl",
+  "teacher_label_output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0002_20260416_011110\\combat_teacher_labels.jsonl",
+  "dataset_output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_rl_samples.jsonl",
+  "policy_output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\live_training_runs\\run_0002_20260416_011110\\combat_linear_ranker_policy_candidate.json",
+  "candidate_policy_output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\live_training_runs\\run_0002_20260416_011110\\combat_linear_ranker_policy_candidate.json",
+  "runtime_policy_output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\promoted_policy\\combat_linear_ranker_policy.json",
+  "eval_report_output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\live_training_runs\\run_0002_20260416_011110\\candidate_eval_report.json",
+  "high_disagreement_output_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\queue\\combat_high_disagreement_review_queue",
+  "outcome_dashboard_output_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\live_training_runs\\run_0002_20260416_011110\\combat_outcome_dashboard",
+  "combat_mode": "hybrid",
+  "autoplay_policy_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\promoted_policy\\combat_policy_router.py",
+  "dry_run": false,
+  "skip_postprocess": false,
+  "skip_train": true,
+  "skip_eval": false,
+  "skip_smoke_validation": false,
+  "skip_promote": false,
+  "promoted": false,
+  "overall_status": "blocked",
+  "commands": {
+    "coach": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\live_combat_coach.py --auto-capture --poll-seconds 0.8 --capture-dir C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured\\live_training_runs\\run_0002_20260416_011110 --only-combat --capture-tag auto_climb_loop --capture-tag auto_loop_20260416_010812 --capture-tag autoplay_training_loop",
+    "autoplay": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\run_live_autoplayer.py --combat-mode hybrid --poll-seconds 0.6 --post-action-timeout 2.0 --repeat-guard-seconds 1.2 --combat-policy-min-confidence 0.65 --combat-teacher-max-candidates 6 --combat-teacher-min-preview-confidence 0.72 --combat-teacher-max-uncertainty 0.4 --ignore-unsupported --combat-policy C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\promoted_policy\\combat_policy_router.py",
+    "record_transitions": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\record_combat_transitions.py --state-dir C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured\\live_training_runs\\run_0002_20260416_011110 --output-dir C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260416_010812\\live_training_runs\\run_0002_20260416_011110\\transition_sessions",
+    "export_transition_dataset": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\export_combat_transition_dataset.py --session C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260416_010812\\live_training_runs\\run_0002_20260416_011110\\transition_sessions --output C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0002_20260416_011110\\combat_transition_dataset.jsonl --combat-only",
+    "render_outcome_dashboard": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\render_combat_outcome_dashboard.py --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0002_20260416_011110\\combat_transition_dataset.jsonl --output-dir C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\live_training_runs\\run_0002_20260416_011110\\combat_outcome_dashboard --title \"STS2 Live Run Outcome Dashboard - run_0002_20260416_011110\"",
+    "export_teacher_labels": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\export_combat_teacher_labels.py --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0002_20260416_011110\\combat_transition_dataset.jsonl --output C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0002_20260416_011110\\combat_teacher_labels.jsonl --min-confidence 0.6",
+    "export_rl_samples": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\export_combat_rl_samples.py --output C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_rl_samples.jsonl --drop-rows-without-candidates --drop-rows-without-teacher-candidate --include-smoke --merge-existing-output --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured\\live_training_runs\\run_0002_20260416_011110 --include-latest-label-queue --teacher-labels C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_live_capture_encounter_labels_training.jsonl"
+  },
+  "autoplay_return_code": 0,
+  "stages": {
+    "live_loop": {
+      "status": "succeeded",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\run_live_autoplayer.py --combat-mode hybrid --poll-seconds 0.6 --post-action-timeout 2.0 --repeat-guard-seconds 1.2 --combat-policy-min-confidence 0.65 --combat-teacher-max-candidates 6 --combat-teacher-min-preview-confidence 0.72 --combat-teacher-max-uncertainty 0.4 --ignore-unsupported --combat-policy C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\promoted_policy\\combat_policy_router.py",
+      "return_code": 0
+    },
+    "capture_scan": {
+      "status": "succeeded",
+      "capture_file_count": 55
+    },
+    "record_transitions": {
+      "status": "succeeded",
+      "title": "Replay Captures Into Transition Sessions",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\record_combat_transitions.py --state-dir C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured\\live_training_runs\\run_0002_20260416_011110 --output-dir C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260416_010812\\live_training_runs\\run_0002_20260416_011110\\transition_sessions"
+    },
+    "export_transition_dataset": {
+      "status": "succeeded",
+      "title": "Export Transition Dataset",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\export_combat_transition_dataset.py --session C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260416_010812\\live_training_runs\\run_0002_20260416_011110\\transition_sessions --output C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0002_20260416_011110\\combat_transition_dataset.jsonl --combat-only",
+      "rows_written": 54,
+      "encounter_count": 11,
+      "complete_encounter_count": 1
+    },
+    "render_outcome_dashboard": {
+      "status": "succeeded",
+      "title": "Render Combat Outcome Dashboard",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\render_combat_outcome_dashboard.py --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0002_20260416_011110\\combat_transition_dataset.jsonl --output-dir C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\live_training_runs\\run_0002_20260416_011110\\combat_outcome_dashboard --title \"STS2 Live Run Outcome Dashboard - run_0002_20260416_011110\"",
+      "sample_count": 11,
+      "summary_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\live_training_runs\\run_0002_20260416_011110\\combat_outcome_dashboard\\latest.json"
+    },
+    "export_teacher_labels": {
+      "status": "succeeded",
+      "title": "Export Teacher Labels",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\export_combat_teacher_labels.py --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0002_20260416_011110\\combat_transition_dataset.jsonl --output C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0002_20260416_011110\\combat_teacher_labels.jsonl --min-confidence 0.6",
+      "teacher_labels_written": 52,
+      "teacher_match_rate": 0.5
+    },
+    "export_rl_samples": {
+      "status": "succeeded",
+      "title": "Export RL Samples",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\export_combat_rl_samples.py --output C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_rl_samples.jsonl --drop-rows-without-candidates --drop-rows-without-teacher-candidate --include-smoke --merge-existing-output --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured\\live_training_runs\\run_0002_20260416_011110 --include-latest-label-queue --teacher-labels C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_live_capture_encounter_labels_training.jsonl",
+      "rl_sample_rows": 100,
+      "play_card_rows": 91
+    },
+    "dataset_gate": {
+      "status": "blocked",
+      "reason": "exported RL dataset rows below minimum floor (100 < 128)",
+      "row_count": 100,
+      "play_card_count": 91
+    }
+  },
+  "capture_file_count": 55,
+  "transition_summary": {
+    "rows_written": 54,
+    "action_counts": {
+      "play_card": 33,
+      "end_turn": 19,
+      "unknown": 2
+    },
+    "encounter_count": 11,
+    "complete_encounter_count": 1,
+    "complete_encounters": [
+      {
+        "result": "defeat",
+        "encounter_signature": "多尼斯异鸟",
+        "normalized_hp_loss": 0.7,
+        "start_hp": 56,
+        "final_hp": 0,
+        "steps": 13
+      }
+    ]
+  },
+  "outcome_dashboard": {
+    "output_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\live_training_runs\\run_0002_20260416_011110\\combat_outcome_dashboard",
+    "summary_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\live_training_runs\\run_0002_20260416_011110\\combat_outcome_dashboard\\latest.json",
+    "svg_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\live_training_runs\\run_0002_20260416_011110\\combat_outcome_dashboard\\latest.svg",
+    "html_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\live_training_runs\\run_0002_20260416_011110\\combat_outcome_dashboard\\index.html",
+    "sample_count": 11,
+    "win_rate": 0.0,
+    "loss_rate": 0.090909,
+    "truncated_rate": 0.909091
+  },
+  "teacher_summary": {
+    "teacher_labels_written": 52,
+    "teacher_match_count": 26,
+    "teacher_match_rate": 0.5,
+    "decision_tag_counts": {
+      "play_card": 33,
+      "engine_setup": 33,
+      "turn_commit": 19,
+      "clean_end_turn": 5,
+      "accept_damage_end_turn": 14,
+      "draw_cycle": 3
+    }
+  },
+  "rl_summary": {
+    "rl_sample_rows": 100,
+    "teacher_source_counts": {
+      "local_teacher": 98,
+      "teacher_label_asset": 2
+    },
+    "teacher_action_counts": {
+      "play_card": 91,
+      "end_turn": 9
+    },
+    "target_source_counts": {
+      "none": 99,
+      "encounter_outcome": 1
+    },
+    "encounter_outcome_rows": 2,
+    "reviewed_encounter_rows": 2
+  },
+  "dataset_gate": {
+    "status": "blocked",
+    "reason": "exported RL dataset rows below minimum floor (100 < 128)",
+    "errors": [
+      "exported RL dataset rows below minimum floor (100 < 128)"
+    ],
+    "row_count": 100,
+    "play_card_count": 91,
+    "min_samples": 128,
+    "min_play_card_samples": 64,
+    "allow_small_dataset": false
+  },
+  "blocked_stage": "dataset_gate",
+  "blocked_reason": "exported RL dataset rows below minimum floor (100 < 128)",
+  "finished_at": "2026-04-16T01:13:59"
+}

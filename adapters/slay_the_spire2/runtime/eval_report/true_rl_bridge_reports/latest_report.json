@@ -1,0 +1,38 @@
+﻿{
+  "summary": {
+    "fixtures_scanned": 20,
+    "combat_fixtures": 1,
+    "step_policy_ready": 1,
+    "lookahead_ready": 0,
+    "avg_candidate_count": 2.0,
+    "gap_counts": {
+      "pile_tracking_not_exact": 1
+    }
+  },
+  "rows": [
+    {
+      "fixture_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured\\live_coach\\live_combat_floorx_turn4_20260416_022132.json",
+      "turn": 4,
+      "floor": null,
+      "character_id": "IRONCLAD",
+      "encounter_signature": "",
+      "training_stage": "step_policy_ready",
+      "step_policy_ready": true,
+      "lookahead_ready": false,
+      "blocking_issues": [],
+      "warnings": [
+        "pile_tracking_not_exact"
+      ],
+      "candidate_count": 2,
+      "enemy_count": 1,
+      "hand_count": 3,
+      "deck_count": 21,
+      "draw_pile_known_count": 13,
+      "discard_pile_known_count": 6,
+      "exhaust_pile_known_count": 0,
+      "pile_source": "combat_pile_memory_tracker",
+      "pile_exact": false,
+      "pile_history_depth": 5
+    }
+  ]
+}

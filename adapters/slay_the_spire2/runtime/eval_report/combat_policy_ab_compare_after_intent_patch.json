@@ -1,0 +1,182 @@
+{
+  "compared_at": "2026-04-19T13:29:55.021249+00:00",
+  "labels": {
+    "a": "old_promoted",
+    "b": "new_candidate"
+  },
+  "rows": {
+    "dataset_rows": 843,
+    "evaluated_a": 843,
+    "evaluated_b": 843
+  },
+  "headline_metrics": [
+    {
+      "metric": "accuracy",
+      "old_promoted": 0.384342,
+      "new_candidate": 0.790036,
+      "delta_b_minus_a": 0.40569399999999994
+    },
+    {
+      "metric": "pairwise_accuracy",
+      "old_promoted": 0.581829,
+      "new_candidate": 0.825211,
+      "delta_b_minus_a": 0.243382
+    },
+    {
+      "metric": "top3_accuracy",
+      "old_promoted": 0.701068,
+      "new_candidate": 0.928826,
+      "delta_b_minus_a": 0.22775800000000002
+    },
+    {
+      "metric": "avg_regret_weighted_error",
+      "old_promoted": 2.732206,
+      "new_candidate": 2.202883,
+      "delta_b_minus_a": -0.5293230000000002
+    }
+  ],
+  "focus_intent_metrics": [
+    {
+      "key": "output_mid_loss",
+      "old_promoted": {
+        "accuracy": 0.310667,
+        "total": 750,
+        "correct": 233
+      },
+      "new_candidate": {
+        "accuracy": 0.768,
+        "total": 750,
+        "correct": 576
+      },
+      "delta_b_minus_a": 0.457333
+    },
+    {
+      "key": "transition_setup",
+      "old_promoted": {
+        "accuracy": null,
+        "total": 0,
+        "correct": 0
+      },
+      "new_candidate": {
+        "accuracy": null,
+        "total": 0,
+        "correct": 0
+      },
+      "delta_b_minus_a": null
+    },
+    {
+      "key": "cycle_setup",
+      "old_promoted": {
+        "accuracy": null,
+        "total": 0,
+        "correct": 0
+      },
+      "new_candidate": {
+        "accuracy": null,
+        "total": 0,
+        "correct": 0
+      },
+      "delta_b_minus_a": null
+    },
+    {
+      "key": "output_zero_loss",
+      "old_promoted": {
+        "accuracy": 0.962963,
+        "total": 54,
+        "correct": 52
+      },
+      "new_candidate": {
+        "accuracy": 0.962963,
+        "total": 54,
+        "correct": 52
+      },
+      "delta_b_minus_a": 0.0
+    }
+  ],
+  "focus_tag_metrics": [
+    {
+      "key": "live_coach",
+      "old_promoted": {
+        "accuracy": 0.42681,
+        "total": 649,
+        "correct": 277
+      },
+      "new_candidate": {
+        "accuracy": 0.850539,
+        "total": 649,
+        "correct": 552
+      },
+      "delta_b_minus_a": 0.423729
+    },
+    {
+      "key": "piles_present",
+      "old_promoted": {
+        "accuracy": 0.442105,
+        "total": 95,
+        "correct": 42
+      },
+      "new_candidate": {
+        "accuracy": 0.789474,
+        "total": 95,
+        "correct": 75
+      },
+      "delta_b_minus_a": 0.347369
+    },
+    {
+      "key": "pressure_none",
+      "old_promoted": {
+        "accuracy": 0.391608,
+        "total": 143,
+        "correct": 56
+      },
+      "new_candidate": {
+        "accuracy": 0.79021,
+        "total": 143,
+        "correct": 113
+      },
+      "delta_b_minus_a": 0.39860199999999996
+    },
+    {
+      "key": "pressure_high",
+      "old_promoted": {
+        "accuracy": 0.428571,
+        "total": 245,
+        "correct": 105
+      },
+      "new_candidate": {
+        "accuracy": 0.877551,
+        "total": 245,
+        "correct": 215
+      },
+      "delta_b_minus_a": 0.44898
+    },
+    {
+      "key": "multi_enemy",
+      "old_promoted": {
+        "accuracy": 0.356021,
+        "total": 191,
+        "correct": 68
+      },
+      "new_candidate": {
+        "accuracy": 0.790576,
+        "total": 191,
+        "correct": 151
+      },
+      "delta_b_minus_a": 0.43455499999999997
+    },
+    {
+      "key": "single_enemy",
+      "old_promoted": {
+        "accuracy": 0.454348,
+        "total": 460,
+        "correct": 209
+      },
+      "new_candidate": {
+        "accuracy": 0.876087,
+        "total": 460,
+        "correct": 403
+      },
+      "delta_b_minus_a": 0.421739
+    }
+  ]
+}

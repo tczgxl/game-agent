@@ -1,0 +1,87 @@
+{
+  "generated_at": "2026-04-16T01:16:18",
+  "title": "STS2 Live Run Outcome Dashboard - run_0003_20260416_011410",
+  "input_files": [
+    "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0003_20260416_011410\\combat_transition_dataset.jsonl"
+  ],
+  "source_database": null,
+  "overall": {
+    "samples": 2,
+    "encounters": 1,
+    "win": 0,
+    "loss": 1,
+    "truncated": 1,
+    "win_rate": 0.0,
+    "loss_rate": 0.5,
+    "truncated_rate": 0.5,
+    "encounter_rows": [
+      {
+        "name": "噬尸蛞蝓 + 噬尸蛞蝓",
+        "samples": 2,
+        "win": 0,
+        "loss": 1,
+        "truncated": 1,
+        "win_rate": 0.0,
+        "loss_rate": 0.5,
+        "truncated_rate": 0.5
+      }
+    ]
+  },
+  "tiers": {
+    "weak": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    },
+    "normal": {
+      "samples": 2,
+      "encounters": 1,
+      "win": 0,
+      "loss": 1,
+      "truncated": 1,
+      "win_rate": 0.0,
+      "loss_rate": 0.5,
+      "truncated_rate": 0.5,
+      "encounter_rows": [
+        {
+          "name": "噬尸蛞蝓 + 噬尸蛞蝓",
+          "samples": 2,
+          "win": 0,
+          "loss": 1,
+          "truncated": 1,
+          "win_rate": 0.0,
+          "loss_rate": 0.5,
+          "truncated_rate": 0.5
+        }
+      ]
+    },
+    "elite": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    },
+    "boss": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    }
+  }
+}

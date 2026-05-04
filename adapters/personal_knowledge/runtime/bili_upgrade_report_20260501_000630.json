@@ -1,0 +1,105 @@
+{
+  "status": "ok",
+  "bridge_base_url": "http://127.0.0.1:8790",
+  "topics": [
+    "personal knowledge management",
+    "enterprise knowledge base",
+    "RAG knowledge base",
+    "RAG workflow"
+  ],
+  "search_log": [
+    {
+      "topic": "personal knowledge management",
+      "status": "ok",
+      "raw_count": 6,
+      "accepted_count": 2
+    },
+    {
+      "topic": "enterprise knowledge base",
+      "status": "ok",
+      "raw_count": 6,
+      "accepted_count": 2
+    },
+    {
+      "topic": "RAG knowledge base",
+      "status": "ok",
+      "raw_count": 6,
+      "accepted_count": 2
+    },
+    {
+      "topic": "RAG workflow",
+      "status": "ok",
+      "raw_count": 6,
+      "accepted_count": 2
+    }
+  ],
+  "saved_count": 5,
+  "skipped_count": 1,
+  "saved_items": [
+    {
+      "topic": "personal knowledge management",
+      "url": "https://www.bilibili.com/video/BV1Zf4y1n7w1",
+      "title": "Personal Knowledge Management with InfraNodus",
+      "author": "黑_叶",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\applied_life\\career\\20260501_000628_BiliKB-Personal-Knowledge-Management-with-InfraN.md",
+      "top_label": "应用与生活",
+      "subtopic_label": "职业与成长",
+      "char_count": 18751
+    },
+    {
+      "topic": "personal knowledge management",
+      "url": "https://www.bilibili.com/video/BV1ZmDLBAEcW",
+      "title": "Building a Personal Knowledge Management (PKM) system",
+      "author": "数能生智",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\social_science\\management\\20260501_000628_BiliKB-Building-a-Personal-Knowledge-Management-.md",
+      "top_label": "社会科学",
+      "subtopic_label": "管理学",
+      "char_count": 1392
+    },
+    {
+      "topic": "enterprise knowledge base",
+      "url": "https://www.bilibili.com/video/BV1uC411p7XD",
+      "title": "用Amazon Bedrock 创建知识库 Knowledge Base | Amazon Bed Rock Knowledge Base",
+      "author": "牛不知道",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\social_science\\management\\20260501_000629_BiliKB-用Amazon-Bedrock-创建知识库-Knowledge-Base-Amaz.md",
+      "top_label": "社会科学",
+      "subtopic_label": "管理学",
+      "char_count": 2297
+    },
+    {
+      "topic": "RAG knowledge base",
+      "url": "https://www.bilibili.com/video/BV1AmSSBMErT",
+      "title": "放弃RAG吧 ！LLM知识库新范式 | Karpathy的新思路",
+      "author": "为什么叫QQ",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\social_science\\management\\20260501_000629_BiliKB-放弃RAG吧-LLM知识库新范式-Karpathy的新思路.md",
+      "top_label": "社会科学",
+      "subtopic_label": "管理学",
+      "char_count": 3251
+    },
+    {
+      "topic": "RAG knowledge base",
+      "url": "https://www.bilibili.com/video/BV1RBBhB3ENw",
+      "title": "【吴恩达】2026年公认最好的【RAG知识图谱】教程！大模型入门到进阶，一套全解决！Knowledge Graphs for RAG",
+      "author": "吴恩达深度学习",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\social_science\\management\\20260501_000630_BiliKB-吴恩达-2026年公认最好的-RAG知识图谱-教程-大模型入门到进阶-一套全解决-.md",
+      "top_label": "社会科学",
+      "subtopic_label": "管理学",
+      "char_count": 2150
+    }
+  ],
+  "skipped_items": [
+    {
+      "topic": "enterprise knowledge base",
+      "url": "https://www.bilibili.com/video/BV1yvrqBEEtu",
+      "title": "藏文人工智能与藏文未来人类知识库Tibetan Language AI and Tibetan Future Human Knowledge Base",
+      "status": "insufficient_transcript",
+      "subtitle_status": "missing"
+    }
+  ],
+  "generated_at": "2026-05-01 00:06:30"
+}

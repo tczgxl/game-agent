@@ -1,0 +1,929 @@
+{
+  "generated_at": "2026-04-21T20:49:39",
+  "title": "STS2 Combat Outcome Dashboard",
+  "input_files": [
+    "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_transition_dataset.jsonl"
+  ],
+  "source_database": null,
+  "overall": {
+    "samples": 176,
+    "encounters": 43,
+    "win": 4,
+    "loss": 8,
+    "truncated": 164,
+    "win_rate": 0.022727,
+    "loss_rate": 0.045455,
+    "truncated_rate": 0.931818,
+    "encounter_rows": [
+      {
+        "name": "毛绒伏地虫",
+        "samples": 13,
+        "win": 0,
+        "loss": 0,
+        "truncated": 13,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "多尼斯异鸟",
+        "samples": 10,
+        "win": 0,
+        "loss": 1,
+        "truncated": 9,
+        "win_rate": 0.0,
+        "loss_rate": 0.1,
+        "truncated_rate": 0.9
+      },
+      {
+        "name": "噬尸蛞蝓 + 噬尸蛞蝓",
+        "samples": 8,
+        "win": 0,
+        "loss": 1,
+        "truncated": 7,
+        "win_rate": 0.0,
+        "loss_rate": 0.125,
+        "truncated_rate": 0.875
+      },
+      {
+        "name": "直飞产卵虫",
+        "samples": 8,
+        "win": 0,
+        "loss": 0,
+        "truncated": 8,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "蟾蜍蝌蚪 + 蟾蜍蝌蚪",
+        "samples": 7,
+        "win": 0,
+        "loss": 0,
+        "truncated": 7,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "海洋混混",
+        "samples": 6,
+        "win": 0,
+        "loss": 0,
+        "truncated": 6,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "火箭 + 碾碎爪",
+        "samples": 6,
+        "win": 0,
+        "loss": 0,
+        "truncated": 6,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "树叶史莱姆（小） + 树枝史莱姆（中） + 树枝史莱姆（小）",
+        "samples": 5,
+        "win": 0,
+        "loss": 0,
+        "truncated": 5,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "旧日雕像",
+        "samples": 4,
+        "win": 0,
+        "loss": 0,
+        "truncated": 4,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "毛绒伏地虫 + 缩小甲虫",
+        "samples": 4,
+        "win": 0,
+        "loss": 1,
+        "truncated": 3,
+        "win_rate": 0.0,
+        "loss_rate": 0.25,
+        "truncated_rate": 0.75
+      },
+      {
+        "name": "胧光怪",
+        "samples": 4,
+        "win": 0,
+        "loss": 0,
+        "truncated": 4,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "藤蔓蹒跚者",
+        "samples": 4,
+        "win": 0,
+        "loss": 0,
+        "truncated": 4,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "闪光贾克斯果 + 飞蝇菌子",
+        "samples": 4,
+        "win": 0,
+        "loss": 0,
+        "truncated": 4,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "鬼祟珊瑚群",
+        "samples": 4,
+        "win": 0,
+        "loss": 0,
+        "truncated": 4,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "乐加维林族母",
+        "samples": 3,
+        "win": 0,
+        "loss": 0,
+        "truncated": 3,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "仪式兽",
+        "samples": 3,
+        "win": 0,
+        "loss": 0,
+        "truncated": 3,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "啃咬机 + 啃咬机",
+        "samples": 3,
+        "win": 0,
+        "loss": 0,
+        "truncated": 3,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "地道虫",
+        "samples": 3,
+        "win": 0,
+        "loss": 0,
+        "truncated": 3,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "地道虫 + 盛碗虫（丝）",
+        "samples": 3,
+        "win": 0,
+        "loss": 0,
+        "truncated": 3,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "拳击构装体",
+        "samples": 3,
+        "win": 0,
+        "loss": 0,
+        "truncated": 3,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "树叶史莱姆（小） + 树枝史莱姆（中）",
+        "samples": 3,
+        "win": 0,
+        "loss": 0,
+        "truncated": 3,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "树枝史莱姆（中） + 飞蝇菌子",
+        "samples": 3,
+        "win": 0,
+        "loss": 0,
+        "truncated": 3,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "盛碗虫（卵） + 盛碗虫（石）",
+        "samples": 3,
+        "win": 0,
+        "loss": 0,
+        "truncated": 3,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "雾菇",
+        "samples": 3,
+        "win": 0,
+        "loss": 0,
+        "truncated": 3,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "偷窃草蜢",
+        "samples": 2,
+        "win": 0,
+        "loss": 0,
+        "truncated": 2,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "化石追踪者",
+        "samples": 2,
+        "win": 0,
+        "loss": 1,
+        "truncated": 1,
+        "win_rate": 0.0,
+        "loss_rate": 0.5,
+        "truncated_rate": 0.5
+      },
+      {
+        "name": "外骨骼虫 + 外骨骼虫 + 外骨骼虫",
+        "samples": 2,
+        "win": 0,
+        "loss": 0,
+        "truncated": 2,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "异蛙寄生虫",
+        "samples": 2,
+        "win": 0,
+        "loss": 1,
+        "truncated": 1,
+        "win_rate": 0.0,
+        "loss_rate": 0.5,
+        "truncated_rate": 0.5
+      },
+      {
+        "name": "扭动虫 + 扭动虫 + 扭动虫 + 扭动虫",
+        "samples": 2,
+        "win": 0,
+        "loss": 0,
+        "truncated": 2,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "拳击构装体 + 立柱构造体 + 立柱构造体",
+        "samples": 2,
+        "win": 0,
+        "loss": 1,
+        "truncated": 1,
+        "win_rate": 0.0,
+        "loss_rate": 0.5,
+        "truncated_rate": 0.5
+      },
+      {
+        "name": "树叶史莱姆（中） + 树叶史莱姆（小）",
+        "samples": 2,
+        "win": 0,
+        "loss": 0,
+        "truncated": 2,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "淤泥旋螺",
+        "samples": 2,
+        "win": 0,
+        "loss": 0,
+        "truncated": 2,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "立柱构造体",
+        "samples": 2,
+        "win": 0,
+        "loss": 0,
+        "truncated": 2,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "虱虫之祖",
+        "samples": 2,
+        "win": 0,
+        "loss": 1,
+        "truncated": 1,
+        "win_rate": 0.0,
+        "loss_rate": 0.5,
+        "truncated_rate": 0.5
+      },
+      {
+        "name": "钙化邪教徒",
+        "samples": 2,
+        "win": 0,
+        "loss": 0,
+        "truncated": 2,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "噬尸蛞蝓",
+        "samples": 1,
+        "win": 0,
+        "loss": 0,
+        "truncated": 1,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "扭动虫 + 扭动虫 + 扭动虫",
+        "samples": 1,
+        "win": 0,
+        "loss": 0,
+        "truncated": 1,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "活体盾 + 高塔炮手",
+        "samples": 1,
+        "win": 0,
+        "loss": 0,
+        "truncated": 1,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "潮湿邪教徒 + 钙化邪教徒",
+        "samples": 1,
+        "win": 0,
+        "loss": 1,
+        "truncated": 0,
+        "win_rate": 0.0,
+        "loss_rate": 1.0,
+        "truncated_rate": 0.0
+      },
+      {
+        "name": "蟾蜍蝌蚪 + 钙化邪教徒",
+        "samples": 1,
+        "win": 0,
+        "loss": 0,
+        "truncated": 1,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "小啃兽",
+        "samples": 21,
+        "win": 1,
+        "loss": 0,
+        "truncated": 20,
+        "win_rate": 0.047619,
+        "loss_rate": 0.0,
+        "truncated_rate": 0.952381
+      },
+      {
+        "name": "缩小甲虫",
+        "samples": 8,
+        "win": 1,
+        "loss": 0,
+        "truncated": 7,
+        "win_rate": 0.125,
+        "loss_rate": 0.0,
+        "truncated_rate": 0.875
+      },
+      {
+        "name": "树叶史莱姆（中） + 树叶史莱姆（小） + 树枝史莱姆（小）",
+        "samples": 3,
+        "win": 2,
+        "loss": 0,
+        "truncated": 1,
+        "win_rate": 0.666667,
+        "loss_rate": 0.0,
+        "truncated_rate": 0.333333
+      }
+    ]
+  },
+  "tiers": {
+    "weak": {
+      "samples": 27,
+      "encounters": 9,
+      "win": 2,
+      "loss": 1,
+      "truncated": 24,
+      "win_rate": 0.074074,
+      "loss_rate": 0.037037,
+      "truncated_rate": 0.888889,
+      "encounter_rows": [
+        {
+          "name": "蟾蜍蝌蚪 + 蟾蜍蝌蚪",
+          "samples": 7,
+          "win": 0,
+          "loss": 0,
+          "truncated": 7,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "树叶史莱姆（小） + 树枝史莱姆（中） + 树枝史莱姆（小）",
+          "samples": 5,
+          "win": 0,
+          "loss": 0,
+          "truncated": 5,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "树叶史莱姆（小） + 树枝史莱姆（中）",
+          "samples": 3,
+          "win": 0,
+          "loss": 0,
+          "truncated": 3,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "树枝史莱姆（中） + 飞蝇菌子",
+          "samples": 3,
+          "win": 0,
+          "loss": 0,
+          "truncated": 3,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "树叶史莱姆（中） + 树叶史莱姆（小）",
+          "samples": 2,
+          "win": 0,
+          "loss": 0,
+          "truncated": 2,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "钙化邪教徒",
+          "samples": 2,
+          "win": 0,
+          "loss": 0,
+          "truncated": 2,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "潮湿邪教徒 + 钙化邪教徒",
+          "samples": 1,
+          "win": 0,
+          "loss": 1,
+          "truncated": 0,
+          "win_rate": 0.0,
+          "loss_rate": 1.0,
+          "truncated_rate": 0.0
+        },
+        {
+          "name": "蟾蜍蝌蚪 + 钙化邪教徒",
+          "samples": 1,
+          "win": 0,
+          "loss": 0,
+          "truncated": 1,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "树叶史莱姆（中） + 树叶史莱姆（小） + 树枝史莱姆（小）",
+          "samples": 3,
+          "win": 2,
+          "loss": 0,
+          "truncated": 1,
+          "win_rate": 0.666667,
+          "loss_rate": 0.0,
+          "truncated_rate": 0.333333
+        }
+      ]
+    },
+    "normal": {
+      "samples": 146,
+      "encounters": 33,
+      "win": 2,
+      "loss": 7,
+      "truncated": 137,
+      "win_rate": 0.013699,
+      "loss_rate": 0.047945,
+      "truncated_rate": 0.938356,
+      "encounter_rows": [
+        {
+          "name": "毛绒伏地虫",
+          "samples": 13,
+          "win": 0,
+          "loss": 0,
+          "truncated": 13,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "多尼斯异鸟",
+          "samples": 10,
+          "win": 0,
+          "loss": 1,
+          "truncated": 9,
+          "win_rate": 0.0,
+          "loss_rate": 0.1,
+          "truncated_rate": 0.9
+        },
+        {
+          "name": "噬尸蛞蝓 + 噬尸蛞蝓",
+          "samples": 8,
+          "win": 0,
+          "loss": 1,
+          "truncated": 7,
+          "win_rate": 0.0,
+          "loss_rate": 0.125,
+          "truncated_rate": 0.875
+        },
+        {
+          "name": "直飞产卵虫",
+          "samples": 8,
+          "win": 0,
+          "loss": 0,
+          "truncated": 8,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "海洋混混",
+          "samples": 6,
+          "win": 0,
+          "loss": 0,
+          "truncated": 6,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "火箭 + 碾碎爪",
+          "samples": 6,
+          "win": 0,
+          "loss": 0,
+          "truncated": 6,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "旧日雕像",
+          "samples": 4,
+          "win": 0,
+          "loss": 0,
+          "truncated": 4,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "毛绒伏地虫 + 缩小甲虫",
+          "samples": 4,
+          "win": 0,
+          "loss": 1,
+          "truncated": 3,
+          "win_rate": 0.0,
+          "loss_rate": 0.25,
+          "truncated_rate": 0.75
+        },
+        {
+          "name": "胧光怪",
+          "samples": 4,
+          "win": 0,
+          "loss": 0,
+          "truncated": 4,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "藤蔓蹒跚者",
+          "samples": 4,
+          "win": 0,
+          "loss": 0,
+          "truncated": 4,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "闪光贾克斯果 + 飞蝇菌子",
+          "samples": 4,
+          "win": 0,
+          "loss": 0,
+          "truncated": 4,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "鬼祟珊瑚群",
+          "samples": 4,
+          "win": 0,
+          "loss": 0,
+          "truncated": 4,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "仪式兽",
+          "samples": 3,
+          "win": 0,
+          "loss": 0,
+          "truncated": 3,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "啃咬机 + 啃咬机",
+          "samples": 3,
+          "win": 0,
+          "loss": 0,
+          "truncated": 3,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "地道虫",
+          "samples": 3,
+          "win": 0,
+          "loss": 0,
+          "truncated": 3,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "地道虫 + 盛碗虫（丝）",
+          "samples": 3,
+          "win": 0,
+          "loss": 0,
+          "truncated": 3,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "拳击构装体",
+          "samples": 3,
+          "win": 0,
+          "loss": 0,
+          "truncated": 3,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "盛碗虫（卵） + 盛碗虫（石）",
+          "samples": 3,
+          "win": 0,
+          "loss": 0,
+          "truncated": 3,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "雾菇",
+          "samples": 3,
+          "win": 0,
+          "loss": 0,
+          "truncated": 3,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "偷窃草蜢",
+          "samples": 2,
+          "win": 0,
+          "loss": 0,
+          "truncated": 2,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "化石追踪者",
+          "samples": 2,
+          "win": 0,
+          "loss": 1,
+          "truncated": 1,
+          "win_rate": 0.0,
+          "loss_rate": 0.5,
+          "truncated_rate": 0.5
+        },
+        {
+          "name": "外骨骼虫 + 外骨骼虫 + 外骨骼虫",
+          "samples": 2,
+          "win": 0,
+          "loss": 0,
+          "truncated": 2,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "异蛙寄生虫",
+          "samples": 2,
+          "win": 0,
+          "loss": 1,
+          "truncated": 1,
+          "win_rate": 0.0,
+          "loss_rate": 0.5,
+          "truncated_rate": 0.5
+        },
+        {
+          "name": "扭动虫 + 扭动虫 + 扭动虫 + 扭动虫",
+          "samples": 2,
+          "win": 0,
+          "loss": 0,
+          "truncated": 2,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "拳击构装体 + 立柱构造体 + 立柱构造体",
+          "samples": 2,
+          "win": 0,
+          "loss": 1,
+          "truncated": 1,
+          "win_rate": 0.0,
+          "loss_rate": 0.5,
+          "truncated_rate": 0.5
+        },
+        {
+          "name": "淤泥旋螺",
+          "samples": 2,
+          "win": 0,
+          "loss": 0,
+          "truncated": 2,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "立柱构造体",
+          "samples": 2,
+          "win": 0,
+          "loss": 0,
+          "truncated": 2,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "虱虫之祖",
+          "samples": 2,
+          "win": 0,
+          "loss": 1,
+          "truncated": 1,
+          "win_rate": 0.0,
+          "loss_rate": 0.5,
+          "truncated_rate": 0.5
+        },
+        {
+          "name": "噬尸蛞蝓",
+          "samples": 1,
+          "win": 0,
+          "loss": 0,
+          "truncated": 1,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "扭动虫 + 扭动虫 + 扭动虫",
+          "samples": 1,
+          "win": 0,
+          "loss": 0,
+          "truncated": 1,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "活体盾 + 高塔炮手",
+          "samples": 1,
+          "win": 0,
+          "loss": 0,
+          "truncated": 1,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "小啃兽",
+          "samples": 21,
+          "win": 1,
+          "loss": 0,
+          "truncated": 20,
+          "win_rate": 0.047619,
+          "loss_rate": 0.0,
+          "truncated_rate": 0.952381
+        },
+        {
+          "name": "缩小甲虫",
+          "samples": 8,
+          "win": 1,
+          "loss": 0,
+          "truncated": 7,
+          "win_rate": 0.125,
+          "loss_rate": 0.0,
+          "truncated_rate": 0.875
+        }
+      ]
+    },
+    "elite": {
+      "samples": 3,
+      "encounters": 1,
+      "win": 0,
+      "loss": 0,
+      "truncated": 3,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 1.0,
+      "encounter_rows": [
+        {
+          "name": "乐加维林族母",
+          "samples": 3,
+          "win": 0,
+          "loss": 0,
+          "truncated": 3,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        }
+      ]
+    },
+    "boss": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    }
+  }
+}

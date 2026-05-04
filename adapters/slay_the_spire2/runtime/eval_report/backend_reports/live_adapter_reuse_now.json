@@ -1,0 +1,443 @@
+{
+  "backend_info": {
+    "backend_name": "godot_upstream",
+    "backend_mode": "native_full_run",
+    "base_url": "http://127.0.0.1:15526",
+    "backend_label": "godot_upstream:native_full_run",
+    "transport_kind": "godot_upstream_direct_http",
+    "state_path": "/api/v2/full_run_env/state",
+    "step_path": "/api/v2/full_run_env/step"
+  },
+  "connectivity": {
+    "base_url": "http://127.0.0.1:15526",
+    "scheme": "http",
+    "host": "127.0.0.1",
+    "port": 15526,
+    "reachable": true
+  },
+  "status": "ok",
+  "screen": "MENU",
+  "available_actions": [
+    "select_character"
+  ],
+  "available_action_details": [
+    {
+      "name": "select_character",
+      "requires_target": false,
+      "requires_index": true,
+      "option_indices": [
+        0,
+        1,
+        2
+      ],
+      "card_indices": [],
+      "target_indices": [],
+      "raw_actions": [
+        "select_character"
+      ]
+    }
+  ],
+  "diagnostics": [
+    [
+      "ok",
+      "STS2 adapter health ready: http://127.0.0.1:15526/health (status=ready) | backend=godot_upstream:native_full_run"
+    ]
+  ],
+  "scene_state": {
+    "phase": "UNKNOWN",
+    "screen": "MENU",
+    "floor": null,
+    "character_id": "",
+    "character_name": "",
+    "available_actions": [
+      {
+        "action_name": "select_character",
+        "label": "",
+        "enabled": true,
+        "card_index": null,
+        "option_index": null,
+        "target_index": null,
+        "source_phase": "UNKNOWN",
+        "metadata": {}
+      }
+    ],
+    "pending_choice": {
+      "prompt": "Select Character",
+      "options": [
+        {
+          "option_id": "IRONCLAD",
+          "label": "铁甲战士",
+          "enabled": true,
+          "index": 0,
+          "card": null,
+          "metadata": {
+            "character_id": "IRONCLAD"
+          }
+        },
+        {
+          "option_id": "SILENT",
+          "label": "静默猎手",
+          "enabled": true,
+          "index": 1,
+          "card": null,
+          "metadata": {
+            "character_id": "SILENT"
+          }
+        },
+        {
+          "option_id": "REGENT",
+          "label": "储君",
+          "enabled": true,
+          "index": 2,
+          "card": null,
+          "metadata": {
+            "character_id": "REGENT"
+          }
+        },
+        {
+          "option_id": "NECROBINDER",
+          "label": "亡灵契约师",
+          "enabled": false,
+          "index": 3,
+          "card": null,
+          "metadata": {
+            "character_id": "NECROBINDER"
+          }
+        },
+        {
+          "option_id": "DEFECT",
+          "label": "故障机器人",
+          "enabled": false,
+          "index": 4,
+          "card": null,
+          "metadata": {
+            "character_id": "DEFECT"
+          }
+        }
+      ],
+      "allow_skip": false,
+      "min_count": 1,
+      "max_count": 1,
+      "resolver_action": "select_character",
+      "source_phase": "UNKNOWN"
+    },
+    "deck_summary": {
+      "total_cards": 0,
+      "unique_cards": 0,
+      "counts": {}
+    },
+    "metadata": {
+      "screen": "MENU",
+      "floor": null,
+      "character_id": "",
+      "character_name": "",
+      "deck_size": 0
+    }
+  },
+  "probe": {
+    "name": "collect_adapter_diagnostics",
+    "args": {},
+    "quality": "ok",
+    "result_summary": {
+      "type": "list",
+      "preview": "[('ok', 'STS2 adapter health ready: http://127.0.0.1:15526/health (status=ready) | backend=godot_upstream:native_full_run')]"
+    },
+    "result": [
+      [
+        "ok",
+        "STS2 adapter health ready: http://127.0.0.1:15526/health (status=ready) | backend=godot_upstream:native_full_run"
+      ]
+    ]
+  },
+  "state": {
+    "screen": "MENU",
+    "terminal": false,
+    "run_outcome": "",
+    "state_type": "menu",
+    "floor": null,
+    "turn": null,
+    "run": {
+      "character_id": "",
+      "character_name": "",
+      "seed": "",
+      "ascension_level": null,
+      "ascension": null,
+      "act": null,
+      "floor": null,
+      "room_type": "",
+      "room_model_id": "",
+      "boss_id": "",
+      "boss_name": "",
+      "next_boss": "",
+      "next_boss_id": "",
+      "next_boss_name": "",
+      "next_boss_archetype": "",
+      "current_hp": null,
+      "max_hp": null,
+      "gold": null,
+      "energy": null,
+      "max_energy": null,
+      "block": null,
+      "draw_pile_count": null,
+      "discard_pile_count": null,
+      "exhaust_pile_count": null,
+      "play_pile_count": null,
+      "open_potion_slots": null,
+      "deck": [],
+      "relics": [],
+      "potions": []
+    },
+    "player": {
+      "character": "",
+      "current_hp": null,
+      "hp": null,
+      "max_hp": null,
+      "gold": null,
+      "energy": null,
+      "max_energy": null,
+      "block": null,
+      "draw_pile_count": null,
+      "discard_pile_count": null,
+      "exhaust_pile_count": null,
+      "play_pile_count": null,
+      "open_potion_slots": null,
+      "deck": [],
+      "relics": [],
+      "potions": [],
+      "powers": [],
+      "status": []
+    },
+    "available_actions": [
+      "select_character"
+    ],
+    "available_action_details": [
+      {
+        "name": "select_character",
+        "requires_target": false,
+        "requires_index": true,
+        "option_indices": [
+          0,
+          1,
+          2
+        ],
+        "card_indices": [],
+        "target_indices": [],
+        "raw_actions": [
+          "select_character"
+        ]
+      }
+    ],
+    "backend_source": "godot_upstream",
+    "backend_contract_version": "godot_upstream_compat_v1",
+    "upstream": {
+      "state_type": "menu",
+      "terminal": false,
+      "run_outcome": "",
+      "backend_kind": "spectator",
+      "coverage_tier": "visible",
+      "is_pure_simulator": false
+    },
+    "menu": {
+      "is_main_menu_visible": true,
+      "has_run_save": false,
+      "can_open_singleplayer": true,
+      "singleplayer_submenu_visible": false,
+      "character_select_visible": false,
+      "selected_character": "",
+      "selected_character_name": "",
+      "selected_character_index": null,
+      "ascension": 0,
+      "max_ascension": 0,
+      "can_start": false,
+      "available_actions": [
+        "select_character"
+      ],
+      "available_characters": [
+        {
+          "index": 0,
+          "character_id": "IRONCLAD",
+          "id": "IRONCLAD",
+          "name": "铁甲战士",
+          "label": "铁甲战士",
+          "is_locked": false,
+          "is_random": false,
+          "is_selected": false,
+          "is_enabled": true
+        },
+        {
+          "index": 1,
+          "character_id": "SILENT",
+          "id": "SILENT",
+          "name": "静默猎手",
+          "label": "静默猎手",
+          "is_locked": false,
+          "is_random": false,
+          "is_selected": false,
+          "is_enabled": true
+        },
+        {
+          "index": 2,
+          "character_id": "REGENT",
+          "id": "REGENT",
+          "name": "储君",
+          "label": "储君",
+          "is_locked": false,
+          "is_random": false,
+          "is_selected": false,
+          "is_enabled": true
+        },
+        {
+          "index": 3,
+          "character_id": "NECROBINDER",
+          "id": "NECROBINDER",
+          "name": "亡灵契约师",
+          "label": "亡灵契约师",
+          "is_locked": true,
+          "is_random": false,
+          "is_selected": false,
+          "is_enabled": false
+        },
+        {
+          "index": 4,
+          "character_id": "DEFECT",
+          "id": "DEFECT",
+          "name": "故障机器人",
+          "label": "故障机器人",
+          "is_locked": true,
+          "is_random": false,
+          "is_selected": false,
+          "is_enabled": false
+        }
+      ],
+      "ascension_options": [
+        {
+          "index": 0,
+          "label": "Ascension 0",
+          "ascension": 0,
+          "is_selected": true,
+          "is_enabled": true
+        }
+      ]
+    },
+    "character_select": {
+      "prompt": "Select Character",
+      "selected_character_id": "",
+      "selected_character_name": "",
+      "selected_index": null,
+      "characters": [
+        {
+          "index": 0,
+          "character_id": "IRONCLAD",
+          "id": "IRONCLAD",
+          "name": "铁甲战士",
+          "label": "铁甲战士",
+          "is_locked": false,
+          "is_random": false,
+          "is_selected": false,
+          "is_enabled": true
+        },
+        {
+          "index": 1,
+          "character_id": "SILENT",
+          "id": "SILENT",
+          "name": "静默猎手",
+          "label": "静默猎手",
+          "is_locked": false,
+          "is_random": false,
+          "is_selected": false,
+          "is_enabled": true
+        },
+        {
+          "index": 2,
+          "character_id": "REGENT",
+          "id": "REGENT",
+          "name": "储君",
+          "label": "储君",
+          "is_locked": false,
+          "is_random": false,
+          "is_selected": false,
+          "is_enabled": true
+        },
+        {
+          "index": 3,
+          "character_id": "NECROBINDER",
+          "id": "NECROBINDER",
+          "name": "亡灵契约师",
+          "label": "亡灵契约师",
+          "is_locked": true,
+          "is_random": false,
+          "is_selected": false,
+          "is_enabled": false
+        },
+        {
+          "index": 4,
+          "character_id": "DEFECT",
+          "id": "DEFECT",
+          "name": "故障机器人",
+          "label": "故障机器人",
+          "is_locked": true,
+          "is_random": false,
+          "is_selected": false,
+          "is_enabled": false
+        }
+      ],
+      "available_characters": [
+        {
+          "index": 0,
+          "character_id": "IRONCLAD",
+          "id": "IRONCLAD",
+          "name": "铁甲战士",
+          "label": "铁甲战士",
+          "is_locked": false,
+          "is_random": false,
+          "is_selected": false,
+          "is_enabled": true
+        },
+        {
+          "index": 1,
+          "character_id": "SILENT",
+          "id": "SILENT",
+          "name": "静默猎手",
+          "label": "静默猎手",
+          "is_locked": false,
+          "is_random": false,
+          "is_selected": false,
+          "is_enabled": true
+        },
+        {
+          "index": 2,
+          "character_id": "REGENT",
+          "id": "REGENT",
+          "name": "储君",
+          "label": "储君",
+          "is_locked": false,
+          "is_random": false,
+          "is_selected": false,
+          "is_enabled": true
+        },
+        {
+          "index": 3,
+          "character_id": "NECROBINDER",
+          "id": "NECROBINDER",
+          "name": "亡灵契约师",
+          "label": "亡灵契约师",
+          "is_locked": true,
+          "is_random": false,
+          "is_selected": false,
+          "is_enabled": false
+        },
+        {
+          "index": 4,
+          "character_id": "DEFECT",
+          "id": "DEFECT",
+          "name": "故障机器人",
+          "label": "故障机器人",
+          "is_locked": true,
+          "is_random": false,
+          "is_selected": false,
+          "is_enabled": false
+        }
+      ]
+    }
+  }
+}

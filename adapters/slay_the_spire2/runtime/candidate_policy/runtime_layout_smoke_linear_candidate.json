@@ -1,0 +1,362 @@
+{
+  "type": "linear_candidate_ranker",
+  "name": "combat_linear_ranker_v2",
+  "bias": -0.7306718,
+  "candidate_weights": {
+    "is_end_turn": -0.95374238,
+    "is_play_card": 0.95374238,
+    "card_cost": 0.65388245,
+    "projected_damage": 0.06987591,
+    "projected_block_delta": 0.32466354,
+    "projected_self_damage": -1.66863332,
+    "projected_unblocked_after": -0.04862695,
+    "gap_reduction": 0.29328257,
+    "gap_remaining_ratio": -0.34786651,
+    "post_gap_leq_one": -0.54623316,
+    "post_gap_zero": -0.49553382,
+    "projected_kill_count": 0.99800103,
+    "projected_prevented_damage": 0.15526531,
+    "remaining_energy": 0.06599177,
+    "local_confidence": -1.76978632,
+    "targets_all_enemies": 0.98371464,
+    "requires_target": 1.60877139,
+    "is_attack": 0.66151885,
+    "is_skill": 0.00903912,
+    "is_power": 3.22877999,
+    "target_current_hp": -0.0042978,
+    "target_remaining_hp_after": -0.00467743,
+    "target_damage_ratio": 2.45214121,
+    "target_intent_damage": -0.05532379,
+    "target_is_attacker": 0.00854482,
+    "projected_split_triggered": 3.93513473,
+    "skill_tax_attack": 3.38376675,
+    "skill_tax_skill": -2.85657037
+  },
+  "observation_weights": {},
+  "metadata": {
+    "trained_from": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\runtime_layout_smoke_dataset.jsonl",
+    "trained_at": "2026-04-15T16:50:41.322744+00:00",
+    "sample_count": 22,
+    "train_accuracy": 0.863636,
+    "avg_loss": 0.202105,
+    "dataset_summary": {
+      "raw_row_count": 22,
+      "usable_sample_count": 22,
+      "skipped_row_count": 0,
+      "usable_ratio": 1.0,
+      "unique_scenario_count": 22,
+      "teacher_action_counts": {
+        "play_card": 21,
+        "end_turn": 1
+      },
+      "fixture_type_counts": {
+        "smoke_scenario": 22
+      },
+      "teacher_source_counts": {
+        "local_teacher": 22
+      },
+      "hp_loss_bucket_counts": {
+        "unknown": 22
+      },
+      "weighted_fixture_type_counts": {
+        "smoke_scenario": 528.0
+      },
+      "weighted_teacher_source_counts": {
+        "local_teacher": 528.0
+      },
+      "total_sample_weight": 528.0,
+      "encounter_outcome_rows": 0,
+      "focus_encounter_rows": 0,
+      "candidate_count_min": 1,
+      "candidate_count_max": 6,
+      "candidate_count_avg": 3.273,
+      "health": {
+        "status": "override",
+        "errors": [
+          "usable training rows below minimum floor (22 < 128)",
+          "play_card supervision rows below minimum floor (21 < 64)"
+        ],
+        "warnings": [],
+        "min_samples": 128,
+        "min_play_card_samples": 64,
+        "allow_small_dataset": true
+      }
+    },
+    "training_config": {
+      "epochs": 400,
+      "lr": 0.05,
+      "l2": 0.0001,
+      "log_every": 50,
+      "smoke_weight": 24.0,
+      "teacher_label_weight": 16.0,
+      "local_teacher_weight": 0.25,
+      "manual_label_weight": 12.0,
+      "focus_encounters": [],
+      "focus_encounter_weight": 3.0,
+      "low_hp_loss_threshold": 0.12,
+      "low_hp_loss_weight": 2.0,
+      "high_hp_loss_threshold": 0.3,
+      "high_hp_loss_weight": 0.6,
+      "min_samples": 128,
+      "min_play_card_samples": 64,
+      "allow_small_dataset": true
+    },
+    "top_features": [
+      {
+        "feature": "candidate.projected_split_triggered",
+        "weight": 3.935135
+      },
+      {
+        "feature": "candidate.skill_tax_attack",
+        "weight": 3.383767
+      },
+      {
+        "feature": "candidate.is_power",
+        "weight": 3.22878
+      },
+      {
+        "feature": "candidate.skill_tax_skill",
+        "weight": -2.85657
+      },
+      {
+        "feature": "candidate.target_damage_ratio",
+        "weight": 2.452141
+      },
+      {
+        "feature": "candidate.local_confidence",
+        "weight": -1.769786
+      },
+      {
+        "feature": "candidate.projected_self_damage",
+        "weight": -1.668633
+      },
+      {
+        "feature": "candidate.requires_target",
+        "weight": 1.608771
+      },
+      {
+        "feature": "candidate.projected_kill_count",
+        "weight": 0.998001
+      },
+      {
+        "feature": "candidate.targets_all_enemies",
+        "weight": 0.983715
+      },
+      {
+        "feature": "candidate.is_end_turn",
+        "weight": -0.953742
+      },
+      {
+        "feature": "candidate.is_play_card",
+        "weight": 0.953742
+      }
+    ],
+    "mistakes": [
+      {
+        "scenario_name": "combat_safe_summary_prefers_defend_first",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "Strike",
+        "predicted_label": "Bash"
+      },
+      {
+        "scenario_name": "combat_skips_risky_pain_card_and_keeps_single_step",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|4|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_multi_target_safe_attack_picks_highest_visible_threat",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "Bash",
+        "predicted_label": "Bash"
+      }
+    ],
+    "refresh_summary": {
+      "started_at": "2026-04-15T16:50:38.719391+00:00",
+      "completed_at": "2026-04-15T16:50:41.367355+00:00",
+      "policy_kind": "linear",
+      "dataset_profile": "smoke",
+      "scope": {
+        "include_smoke": true,
+        "include_captured": false
+      },
+      "dataset": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\runtime_layout_smoke_dataset.jsonl",
+      "dataset_row_count": 22,
+      "transition_dataset": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_transition_dataset.jsonl",
+      "outcome_dashboard_output_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_outcome_dashboard",
+      "teacher_labels": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_teacher_labels.jsonl",
+      "teacher_label_rows_available": 0,
+      "teacher_label_rows_merged": 0,
+      "encounter_queue_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\queue\\combat_live_capture_encounter_queue\\latest_queue.json",
+      "encounter_label_output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_live_capture_encounter_labels.jsonl",
+      "encounter_label_rows_refreshed": 0,
+      "encounter_teacher_label_rows_available": 0,
+      "encounter_teacher_label_rows_merged": 0,
+      "high_disagreement_reviewed_labels": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_high_disagreement_review_labels.jsonl",
+      "high_disagreement_reviewed_label_rows_available": 0,
+      "high_disagreement_reviewed_label_rows_merged": 0,
+      "teacher_labels_enabled_for_training": false,
+      "teacher_training_tags_allowed": [],
+      "candidate_policy": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\runtime_layout_smoke_linear_candidate.json",
+      "runtime_policy_target": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\promoted_policy\\combat_linear_ranker_policy.json",
+      "smoke_validated": false,
+      "promoted": false,
+      "policy_min_samples": 128,
+      "policy_min_play_card_samples": 64,
+      "allow_small_policy_dataset": true,
+      "teacher_label_weight": 16.0,
+      "local_teacher_weight": 0.25,
+      "manual_label_weight": 12.0,
+      "focus_encounters": [],
+      "focus_encounter_weight": 3.0,
+      "low_hp_loss_threshold": 0.12,
+      "low_hp_loss_weight": 2.0,
+      "high_hp_loss_threshold": 0.3,
+      "high_hp_loss_weight": 0.6,
+      "skip_live_capture_encounter_labels": false,
+      "skip_high_disagreement_reviewed_labels": false,
+      "stages": {
+        "audit_captured_fixtures": {
+          "status": "skipped",
+          "reason": "--skip-captured-audit"
+        },
+        "refresh_teacher_assets": {
+          "status": "skipped",
+          "reason": "--rebuild-sessions-from-captured not requested"
+        },
+        "export_transition_dataset": {
+          "status": "skipped",
+          "reason": "--skip-transition-export"
+        },
+        "export_teacher_labels": {
+          "status": "skipped",
+          "reason": "--skip-teacher-export"
+        },
+        "render_outcome_dashboard": {
+          "status": "skipped",
+          "reason": "--skip-outcome-dashboard"
+        },
+        "export_encounter_teacher_labels": {
+          "status": "skipped",
+          "reason": "--skip-live-capture-encounter-refresh"
+        },
+        "filter_encounter_teacher_labels": {
+          "status": "skipped",
+          "reason": "--skip-live-capture-encounter-refresh"
+        },
+        "filter_teacher_labels_for_training": {
+          "status": "skipped",
+          "reason": "No teacher-label inputs were present for generic training gating."
+        },
+        "export_combat_dataset": {
+          "status": "succeeded",
+          "title": "Export Combat Dataset",
+          "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\export_combat_rl_samples.py --output C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\runtime_layout_smoke_dataset.jsonl --include-smoke --drop-rows-without-candidates --drop-rows-without-teacher-candidate",
+          "rows_written": 22,
+          "output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\runtime_layout_smoke_dataset.jsonl"
+        },
+        "audit_combat_dataset": {
+          "status": "succeeded",
+          "title": "Audit Combat Dataset",
+          "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\audit_combat_rl_dataset.py --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\runtime_layout_smoke_dataset.jsonl"
+        },
+        "train_combat_policy": {
+          "status": "succeeded",
+          "title": "Train Combat Policy",
+          "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\train_combat_linear_ranker.py --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\runtime_layout_smoke_dataset.jsonl --output C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\runtime_layout_smoke_linear_candidate.json --min-samples 128 --min-play-card-samples 64 --teacher-label-weight 16.0 --local-teacher-weight 0.25 --manual-label-weight 12.0 --focus-encounter-weight 3.0 --low-hp-loss-threshold 0.12 --low-hp-loss-weight 2.0 --high-hp-loss-threshold 0.3 --high-hp-loss-weight 0.6 --allow-small-dataset",
+          "dataset_health": "override",
+          "sample_count": 22
+        },
+        "evaluate_combat_policy": {
+          "status": "skipped",
+          "reason": "--skip-eval"
+        },
+        "smoke_baseline": {
+          "status": "skipped",
+          "reason": "--skip-smoke"
+        },
+        "smoke_rl_enabled": {
+          "status": "skipped",
+          "reason": "--skip-smoke"
+        },
+        "smoke_forced_rl": {
+          "status": "skipped",
+          "reason": "--skip-smoke"
+        },
+        "promotion_gate": {
+          "status": "blocked",
+          "reasons": [
+            "usable training rows below minimum floor (22 < 128); play_card supervision rows below minimum floor (21 < 64)",
+            "offline eval report is missing or was skipped",
+            "smoke validation did not run, so promotion is blocked"
+          ]
+        },
+        "promote_policy": {
+          "status": "skipped",
+          "reason": "--promote-policy not requested"
+        }
+      },
+      "promotion_gate": {
+        "status": "blocked",
+        "reasons": [
+          "usable training rows below minimum floor (22 < 128); play_card supervision rows below minimum floor (21 < 64)",
+          "offline eval report is missing or was skipped",
+          "smoke validation did not run, so promotion is blocked"
+        ],
+        "trainer_dataset_health": "override",
+        "min_eval_rows": 128,
+        "min_accuracy": 0.55,
+        "min_pairwise_accuracy": 0.65,
+        "smoke_validated": false
+      },
+      "refresh_summary_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\runtime_layout_smoke_linear_candidate_refresh_summary.json",
+      "trainer_dataset_summary": {
+        "raw_row_count": 22,
+        "usable_sample_count": 22,
+        "skipped_row_count": 0,
+        "usable_ratio": 1.0,
+        "unique_scenario_count": 22,
+        "teacher_action_counts": {
+          "play_card": 21,
+          "end_turn": 1
+        },
+        "fixture_type_counts": {
+          "smoke_scenario": 22
+        },
+        "teacher_source_counts": {
+          "local_teacher": 22
+        },
+        "hp_loss_bucket_counts": {
+          "unknown": 22
+        },
+        "weighted_fixture_type_counts": {
+          "smoke_scenario": 528.0
+        },
+        "weighted_teacher_source_counts": {
+          "local_teacher": 528.0
+        },
+        "total_sample_weight": 528.0,
+        "encounter_outcome_rows": 0,
+        "focus_encounter_rows": 0,
+        "candidate_count_min": 1,
+        "candidate_count_max": 6,
+        "candidate_count_avg": 3.273,
+        "health": {
+          "status": "override",
+          "errors": [
+            "usable training rows below minimum floor (22 < 128)",
+            "play_card supervision rows below minimum floor (21 < 64)"
+          ],
+          "warnings": [],
+          "min_samples": 128,
+          "min_play_card_samples": 64,
+          "allow_small_dataset": true
+        }
+      },
+      "status": "completed"
+    }
+  }
+}

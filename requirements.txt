@@ -1,0 +1,10 @@
+openai
+requests
+websockets
+mss
+Pillow
+sounddevice
+vosk
+numpy
+edge-tts
+pygame

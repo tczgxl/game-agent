@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-04-17T02:04:13",
+  "title": "STS2 Auto Climb Outcome Dashboard - auto_loop_20260417_020149",
+  "input_files": [
+    "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260417_020149\\live_training_runs\\run_0001_20260417_020149\\artifacts\\combat_rl_samples.jsonl"
+  ],
+  "source_database": null,
+  "overall": {
+    "samples": 0,
+    "encounters": 0,
+    "win": 0,
+    "loss": 0,
+    "truncated": 0,
+    "win_rate": 0.0,
+    "loss_rate": 0.0,
+    "truncated_rate": 0.0,
+    "encounter_rows": []
+  },
+  "tiers": {
+    "weak": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    },
+    "normal": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    },
+    "elite": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    },
+    "boss": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    }
+  }
+}

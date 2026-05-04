@@ -1,0 +1,1754 @@
+[
+  {
+    "request_id": "req-1777275780707",
+    "timestamp": "2026-04-27 15:43:00",
+    "request_path": "llm",
+    "scene_meta": {
+      "screen": "EVENT",
+      "hp": 64,
+      "max_hp": 80,
+      "gold": 99,
+      "deck_size": 11,
+      "relic_count": 1
+    },
+    "payload_meta": {
+      "message_count": 2,
+      "tool_count": 9,
+      "tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff",
+        "append_event_knowledge",
+        "complete_event_handoff",
+        "query_event_decision"
+      ],
+      "system_chars": 4601,
+      "user_chars": 2,
+      "vision_enabled": false,
+      "image_attached": false,
+      "vision_error": ""
+    },
+    "exact_payload_sent_to_ai": {
+      "model": "deepseek-v4-flash",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Runtime rules:\n- You are embedded in a game companion runtime.\n- Base your advice on current context first.\n- If a tool exists for a specific game fact, prefer the tool over gue..."
+        },
+        {
+          "role": "user",
+          "content": "事件"
+        }
+      ],
+      "tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff",
+        "append_event_knowledge",
+        "complete_event_handoff",
+        "query_event_decision"
+      ]
+    },
+    "runtime_metrics": {
+      "fast_path": false,
+      "response_path": "second_pass_after_tool_calls",
+      "tool_execution_mode": "llm_tool_calls",
+      "second_pass_reason": "llm_tool_calls",
+      "used_second_pass": true,
+      "first_model_ms": 2275.2,
+      "tool_total_ms": 2.7,
+      "second_model_ms": 2802.7,
+      "total_ms": 5161.6,
+      "first_finish_reason": "tool_calls",
+      "second_finish_reason": "stop",
+      "second_refusal": "选**铅制镇纸**。当前金币99离商店节点还有距离，但路线不排斥商店，拿一张无色牌补牌组比药水栏位或诅咒换金币更稳定——贪婪会污染牌组，而药水是消耗品。",
+      "model_empty_reply": false,
+      "prompt_tokens": 3982,
+      "completion_tokens": 253,
+      "total_tokens": 4235,
+      "reasoning_tokens": 129,
+      "usage_source": "chat_completions",
+      "first_prompt_tokens": 2234,
+      "first_completion_tokens": 87,
+      "first_total_tokens": 2321,
+      "first_reasoning_tokens": 19,
+      "first_usage_source": "chat_completions",
+      "second_prompt_tokens": 1748,
+      "second_completion_tokens": 166,
+      "second_total_tokens": 1914,
+      "second_reasoning_tokens": 110,
+      "second_usage_source": "chat_completions",
+      "selected_tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff"
+      ],
+      "successful_tool_names": [
+        "get_shared_scene_snapshot",
+        "query_event_decision"
+      ],
+      "tool_calls": [
+        "get_shared_scene_snapshot",
+        "query_event_decision"
+      ],
+      "scene_meta": {
+        "screen": "EVENT",
+        "hp": 64,
+        "max_hp": 80,
+        "gold": 99,
+        "deck_size": 11,
+        "relic_count": 1
+      },
+      "tool_timings": [
+        {
+          "name": "get_shared_scene_snapshot",
+          "ms": 0.9,
+          "status": "ok"
+        },
+        {
+          "name": "query_event_decision",
+          "ms": 1.8,
+          "status": "ok"
+        }
+      ],
+      "tool_results": [
+        {
+          "name": "get_shared_scene_snapshot",
+          "status": "ok",
+          "args_preview": "{}",
+          "output_preview": "{\"scene_kind\": \"event\", \"title\": \"涅奥\", \"summary\": \"\", \"focus\": \"涅奥\", \"available_actions\": [{\"name\": \"choose_event_opt..."
+        },
+        {
+          "name": "query_event_decision",
+          "status": "ok",
+          "args_preview": "{\"event_name\": \"涅奥\"}",
+          "output_preview": "最佳事件选项：铅制镇纸 （序号 0，置信度 0.90）。理由：金币可以转化成后续商店收益。 当前路线并不排斥商店，所以金币的后续价值不低。"
+        }
+      ],
+      "shared_scene_snapshot": {
+        "scene_kind": "event",
+        "title": "涅奥",
+        "focus": "涅奥",
+        "available_actions": [
+          {
+            "name": "choose_event_option",
+            "label": "choose event option"
+          }
+        ],
+        "choice_groups": [
+          {
+            "title": "涅奥",
+            "kind": "event",
+            "option_count": 3
+          }
+        ],
+        "summary_text": "涅奥 | focus=涅奥 | actions=1 | choices=3 | entities=0"
+      },
+      "local_scene_prior": {
+        "screen": "EVENT",
+        "confidence": 0.9,
+        "prompt_hint_threshold": 0.95,
+        "is_high_confidence": false,
+        "action_call": "execute_action(command=\"choose_event_option\", option_index=0)",
+        "reply_lock": {
+          "decision_kind": "event_choice",
+          "recommended_label": "铅制镇纸",
+          "confidence": 0.9,
+          "reason_summary": "金币可以转化成后续商店收益。；当前路线并不排斥商店，所以金币的后续价值不低。",
+          "action_name": "choose_event_option",
+          "option_index": 0,
+          "source": "visible_event_heuristic"
+        }
+      }
+    },
+    "consistency_case": {
+      "recorded": true,
+      "screen": "EVENT",
+      "request_id": "req-1777275780707",
+      "case_id": "case-1777275785805",
+      "log_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\consistency_cases.json",
+      "severity": "high",
+      "summary": "EVENT high 冲突：工具选择与画面不匹配",
+      "conflict_count": 1,
+      "conflict_kinds": [
+        "screen_tool_mismatch"
+      ],
+      "conflict_titles": [
+        "工具选择与画面不匹配"
+      ],
+      "conflict_summaries": [
+        "EVENT 画面选择了不匹配的工具：get_shared_scene_snapshot, get_phase_snapshot, get_structured_scene_state, get_..."
+      ],
+      "suggested_followup": [
+        "检查工具筛选逻辑和当前 screen 对应关系。"
+      ]
+    },
+    "consistency_case_recorded": true,
+    "consistency_case_summary": "EVENT high 冲突：工具选择与画面不匹配",
+    "assistant_reply": "选**铅制镇纸**。当前金币99离商店节点还有距离，但路线不排斥商店，拿一张无色牌补牌组比药水栏位或诅咒换金币更稳定——贪婪会污染牌组，而药水是消耗品。",
+    "assistant_reply_preview": "选**铅制镇纸**。当前金币99离商店节点还有距离，但路线不排斥商店，拿一张无色牌补牌组比药水栏位或诅咒换金币更稳定——贪婪会污染牌组，而药水是消耗品。",
+    "assistant_reply_chars": 76
+  },
+  {
+    "request_id": "req-1777275939360",
+    "timestamp": "2026-04-27 15:45:39",
+    "request_path": "fast_path",
+    "scene_meta": {
+      "screen": "CARD_SELECTION",
+      "hp": 64,
+      "max_hp": 80,
+      "gold": 99,
+      "deck_size": 11,
+      "relic_count": 2
+    },
+    "payload_meta": {
+      "message_count": 0,
+      "tool_count": 0,
+      "tool_names": [],
+      "system_chars": 0,
+      "user_chars": 4,
+      "vision_enabled": false,
+      "image_attached": false,
+      "vision_error": ""
+    },
+    "fast_path_meta": {
+      "screen": "CARD_SELECTION",
+      "decision_type": "pick_card",
+      "confidence": 0.95,
+      "source": "local_card_rules",
+      "action_name": "select_deck_card",
+      "option_index": 0,
+      "card_index": null,
+      "target_index": null,
+      "debug_summary": {
+        "decision_kind": "card_pick",
+        "recommended": "深谋远虑",
+        "final_score": 20.11,
+        "confidence": 0.99,
+        "top_gap": 9.1,
+        "reason": "当前卡组的过牌和运转还不够稳，这张能直接补顺滑度。 STS2 离线资料识别为 0费，Uncommon，Skill，目标:Self；行为表显示它会抽2张牌。 先按 STS2 事实层做保守评估，不补不存在的效果。 它补的是当前阶段最缺的过牌和稳定性。",
+        "top_options": [
+          {
+            "label": "深谋远虑",
+            "score": 20.11
+          },
+          {
+            "label": "拳斗",
+            "score": 11.01
+          }
+        ],
+        "score_axes": [
+          {
+            "label": "主轴Top",
+            "value": "深谋远虑"
+          },
+          {
+            "label": "端口Top",
+            "value": "深谋远虑"
+          },
+          {
+            "label": "威胁Top",
+            "value": "深谋远虑"
+          },
+          {
+            "label": "三轴一致",
+            "value": "是"
+          }
+        ],
+        "rerank_process": [
+          {
+            "label": "主轴同向",
+            "value": 2.2
+          },
+          {
+            "label": "阶段角色匹配",
+            "value": 2.5
+          },
+          {
+            "label": "局面修正",
+            "value": 1.0
+          }
+        ]
+      },
+      "user_text_chars": 4
+    },
+    "runtime_metrics": {
+      "fast_path": true,
+      "response_path": "fast_path",
+      "tool_execution_mode": "none",
+      "used_second_pass": false,
+      "first_model_ms": 0.0,
+      "tool_total_ms": 0.0,
+      "second_model_ms": 0.0,
+      "total_ms": 105.2,
+      "scene_meta": {
+        "screen": "CARD_SELECTION",
+        "hp": 64,
+        "max_hp": 80,
+        "gold": 99,
+        "deck_size": 11,
+        "relic_count": 2
+      },
+      "shared_scene_snapshot": {
+        "scene_kind": "card_selection",
+        "title": "选择一张牌",
+        "summary": "选择一张牌",
+        "focus": "2 visible card options",
+        "available_actions": [
+          {
+            "name": "select_deck_card",
+            "label": "select deck card"
+          }
+        ],
+        "choice_groups": [
+          {
+            "title": "选择一张牌",
+            "kind": "card_selection",
+            "option_count": 2
+          }
+        ],
+        "summary_text": "选择一张牌 | focus=2 visible card options | summary=选择一张牌 | actions=1 | choices=2 | entities=2"
+      },
+      "local_scene_prior": {
+        "screen": "CARD_SELECTION",
+        "confidence": 0.95,
+        "prompt_hint_threshold": 0.92,
+        "is_high_confidence": true,
+        "action_call": "execute_action(command=\"select_deck_card\", option_index=0)",
+        "reply_lock": {
+          "decision_kind": "pick_card",
+          "recommended_label": "深谋远虑",
+          "confidence": 0.95,
+          "reason_summary": "它和当前【中速稳健】是同向补强，拿完后主轴会更顺。；主轴、端口、威胁三层都同时支持它，这次本地排序很硬。",
+          "action_name": "select_deck_card",
+          "option_index": 0,
+          "source": "local_card_rules"
+        },
+        "debug_summary": {
+          "decision_kind": "card_pick",
+          "recommended": "深谋远虑",
+          "final_score": 20.11,
+          "confidence": 0.99,
+          "top_gap": 9.1,
+          "reason": "当前卡组的过牌和运转还不够稳，这张能直接补顺滑度。 STS2 离线资料识别为 0费，Uncommon，Skill，目标:Self；行为表显示它会抽2张牌。 先按 STS2 事实层做保守评估，不补不存在的效果。 它补的是当前阶段最缺的过牌和稳定性。",
+          "top_options": [
+            {
+              "label": "深谋远虑",
+              "score": 20.11
+            },
+            {
+              "label": "拳斗",
+              "score": 11.01
+            }
+          ],
+          "score_axes": [
+            {
+              "label": "主轴Top",
+              "value": "深谋远虑"
+            },
+            {
+              "label": "端口Top",
+              "value": "深谋远虑"
+            },
+            {
+              "label": "威胁Top",
+              "value": "深谋远虑"
+            },
+            {
+              "label": "三轴一致",
+              "value": "是"
+            }
+          ],
+          "rerank_process": [
+            {
+              "label": "主轴同向",
+              "value": 2.2
+            },
+            {
+              "label": "阶段角色匹配",
+              "value": 2.5
+            },
+            {
+              "label": "局面修正",
+              "value": 1.0
+            }
+          ]
+        }
+      }
+    },
+    "consistency_case": {
+      "recorded": false,
+      "checked": true,
+      "screen": "CARD_SELECTION",
+      "request_id": "req-1777275939360",
+      "conflict_count": 0,
+      "summary": "CARD_SELECTION 无冲突"
+    },
+    "consistency_case_recorded": false,
+    "consistency_case_summary": "CARD_SELECTION 无冲突",
+    "assistant_reply": "推荐：深谋远虑。\n理由：它和当前【中速稳健】是同向补强，拿完后主轴会更顺。 主轴、端口、威胁三层都同时支持它，这次本地排序很硬。\n操作：手动时直接点【深谋远虑】。",
+    "assistant_reply_preview": "推荐：深谋远虑。\n理由：它和当前【中速稳健】是同向补强，拿完后主轴会更顺。 主轴、端口、威胁三层都同时支持它，这次本地排序很硬。\n操作：手动时直接点【深谋远虑】。",
+    "assistant_reply_chars": 81
+  },
+  {
+    "request_id": "req-1777276044060",
+    "timestamp": "2026-04-27 15:47:24",
+    "request_path": "fast_path",
+    "scene_meta": {
+      "screen": "MAP",
+      "hp": 64,
+      "max_hp": 80,
+      "gold": 99,
+      "deck_size": 12,
+      "relic_count": 2
+    },
+    "payload_meta": {
+      "message_count": 0,
+      "tool_count": 0,
+      "tool_names": [],
+      "system_chars": 0,
+      "user_chars": 2,
+      "vision_enabled": false,
+      "image_attached": false,
+      "vision_error": ""
+    },
+    "fast_path_meta": {
+      "screen": "MAP",
+      "decision_type": "map_route",
+      "confidence": 0.9,
+      "source": "route_priority_fast_path_gap_override",
+      "action_name": "choose_map_node",
+      "option_index": 1,
+      "card_index": null,
+      "target_index": null,
+      "debug_summary": {
+        "decision_kind": "route_planning",
+        "recommended": "右侧普通战斗",
+        "final_score": 116.71,
+        "confidence": 0.66,
+        "top_gap": 43.14,
+        "reason": "前期普通战斗虽然稳定，但发育收益通常不如问号房和篝火。 这条线能过眼前，但到 Boss 前的余量偏紧。 前期发育阶段不该把普通战斗当成默认最高收益节点。 当前更需要稳定奖励去补群怪解。 血量健康，精英收益更容易兑现。 路线里有宝箱，稳定上限还不错。",
+        "top_options": [
+          {
+            "label": "右侧普通战斗",
+            "score": 116.71
+          },
+          {
+            "label": "左侧普通战斗",
+            "score": 73.57
+          }
+        ]
+      },
+      "user_text_chars": 2
+    },
+    "runtime_metrics": {
+      "fast_path": true,
+      "response_path": "fast_path",
+      "tool_execution_mode": "none",
+      "used_second_pass": false,
+      "first_model_ms": 0.0,
+      "tool_total_ms": 0.0,
+      "second_model_ms": 0.0,
+      "total_ms": 156.7,
+      "scene_meta": {
+        "screen": "MAP",
+        "hp": 64,
+        "max_hp": 80,
+        "gold": 99,
+        "deck_size": 12,
+        "relic_count": 2
+      },
+      "shared_scene_snapshot": {
+        "scene_kind": "map",
+        "title": "Map Choice",
+        "summary": "Choose the next map node.",
+        "focus": "2 route candidates",
+        "available_actions": [
+          {
+            "name": "choose_map_node",
+            "label": "choose map node"
+          }
+        ],
+        "summary_text": "Map Choice | focus=2 route candidates | summary=Choose the next map node. | actions=1 | choices=0 | entities=2"
+      },
+      "local_scene_prior": {
+        "screen": "MAP",
+        "confidence": 0.9,
+        "prompt_hint_threshold": 0.9,
+        "is_high_confidence": true,
+        "action_call": "execute_action(command=\"choose_map_node\", option_index=1)",
+        "reply_lock": {
+          "decision_kind": "map_route",
+          "recommended_label": "右侧普通战斗",
+          "confidence": 0.9,
+          "reason_summary": "前期普通战斗虽然稳定，但发育收益通常不如问号房和篝火。 这条线能过眼前，但到 Boss 前的余量偏紧。 前期发育阶段不该把普通战斗当成默认最高收益节点。 当前更需要稳定奖励去补群怪解。 血量健康，精英收益更容易兑现。 路线里有宝箱，稳定上限还不错。；前期普通战斗虽然稳定，但发育收益通常不如问号房和篝火。 这条线能过眼前，但到 Boss 前的余量偏紧。 前期发育阶段不该把普通战斗当成默认最高收益节点。 当前更需要稳定奖励去补群怪解。 商店来得过早，除非金币很够，否则会压低短期节",
+          "action_name": "choose_map_node",
+          "option_index": 1,
+          "source": "route_priority_fast_path_gap_override"
+        },
+        "debug_summary": {
+          "decision_kind": "route_planning",
+          "recommended": "右侧普通战斗",
+          "final_score": 116.71,
+          "confidence": 0.66,
+          "top_gap": 43.14,
+          "reason": "前期普通战斗虽然稳定，但发育收益通常不如问号房和篝火。 这条线能过眼前，但到 Boss 前的余量偏紧。 前期发育阶段不该把普通战斗当成默认最高收益节点。 当前更需要稳定奖励去补群怪解。 血量健康，精英收益更容易兑现。 路线里有宝箱，稳定上限还不错。",
+          "top_options": [
+            {
+              "label": "右侧普通战斗",
+              "score": 116.71
+            },
+            {
+              "label": "左侧普通战斗",
+              "score": 73.57
+            }
+          ]
+        }
+      }
+    },
+    "consistency_case": {
+      "recorded": false,
+      "checked": true,
+      "screen": "MAP",
+      "request_id": "req-1777276044060",
+      "conflict_count": 0,
+      "summary": "MAP 无冲突"
+    },
+    "consistency_case_recorded": false,
+    "consistency_case_summary": "MAP 无冲突",
+    "assistant_reply": "推荐：右侧普通战斗\n理由：前期普通战斗虽然稳定，但发育收益通常不如问号房和篝火。 这条线能过眼前，但到 Boss 前的余量偏紧。 前期发育阶段不该把普通战斗当成默认最高收益节点。 当前更需要稳定奖励去补群怪解。 血量健康，精英收益更容易兑现。 路线里有宝箱，稳定上限还不错。\n备选：左侧普通战斗\n理由：前期普通战斗虽然稳定，但发育收益通常不如问号房和篝火...",
+    "assistant_reply_preview": "推荐：右侧普通战斗\n理由：前期普通战斗虽然稳定，但发育收益通常不如问号房和篝火。 这条线能过眼前，但到 Boss 前的余量偏紧。 前期发育阶段不该把普通战斗当成默认最高收益节点。 当前更需要稳定奖励去补群怪解。 血量健康，精英收益更容...",
+    "assistant_reply_chars": 284
+  },
+  {
+    "request_id": "req-1777276631479",
+    "timestamp": "2026-04-27 15:57:11",
+    "request_path": "llm",
+    "scene_meta": {
+      "screen": "CARD_SELECTION",
+      "hp": 55,
+      "max_hp": 80,
+      "gold": 149,
+      "deck_size": 19,
+      "relic_count": 4
+    },
+    "payload_meta": {
+      "message_count": 5,
+      "tool_count": 7,
+      "tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff",
+        "query_card_pick"
+      ],
+      "system_chars": 4564,
+      "user_chars": 4,
+      "vision_enabled": false,
+      "image_attached": false,
+      "vision_error": ""
+    },
+    "exact_payload_sent_to_ai": {
+      "model": "deepseek-v4-flash",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Runtime rules:\n- You are embedded in a game companion runtime.\n- Base your advice on current context first.\n- If a tool exists for a specific game fact, prefer the tool over gue..."
+        },
+        {
+          "role": "assistant",
+          "content": "推荐：深谋远虑。\n理由：它和当前【中速稳健】是同向补强，拿完后主轴会更顺。 主轴、端口、威胁三层都同时支持它，这次本地排序很硬。\n操作：手动时直接点【深谋远虑】。"
+        },
+        {
+          "role": "user",
+          "content": "路线"
+        },
+        {
+          "role": "assistant",
+          "content": "推荐：右侧普通战斗\n理由：前期普通战斗虽然稳定，但发育收益通常不如问号房和篝火。 这条线能过眼前，但到 Boss 前的余量偏紧。 前期发育阶段不该把普通战斗当成默认最高收益节点。 当前更需要稳定奖励去补群怪解。 血量健康，精英收益更容易兑现。 路线里有宝箱，稳定上限还不错。\n备选：左侧普通战斗\n理由：前期普通战斗虽然稳定，但发育收益通常不如问号房和篝火..."
+        },
+        {
+          "role": "user",
+          "content": "选牌"
+        }
+      ],
+      "tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff",
+        "query_card_pick"
+      ]
+    },
+    "runtime_metrics": {
+      "fast_path": false,
+      "response_path": "second_pass_after_forced_tools",
+      "tool_execution_mode": "forced_tool_plan",
+      "second_pass_reason": "forced_tool_plan_without_direct_reply",
+      "used_second_pass": true,
+      "first_model_ms": 0.0,
+      "tool_total_ms": 13.4,
+      "second_model_ms": 2578.7,
+      "total_ms": 2757.1,
+      "second_finish_reason": "stop",
+      "second_refusal": "推荐：闪电霹雳。\n\n理由：当前卡组缺稳定群伤，这张群体易伤+少量AOE正好补上缺口，配合你已有的痛击和剑柄打击，能大幅提升前期清怪效率。\n\n操作：点击【闪电霹雳】即可。",
+      "model_empty_reply": false,
+      "prompt_tokens": 2527,
+      "completion_tokens": 141,
+      "total_tokens": 2668,
+      "reasoning_tokens": 83,
+      "usage_source": "chat_completions",
+      "second_prompt_tokens": 2527,
+      "second_completion_tokens": 141,
+      "second_total_tokens": 2668,
+      "second_reasoning_tokens": 83,
+      "second_usage_source": "chat_completions",
+      "selected_tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff"
+      ],
+      "successful_tool_names": [
+        "query_card_pick"
+      ],
+      "tool_calls": [
+        "query_card_pick"
+      ],
+      "scene_meta": {
+        "screen": "CARD_SELECTION",
+        "hp": 55,
+        "max_hp": 80,
+        "gold": 149,
+        "deck_size": 19,
+        "relic_count": 4
+      },
+      "tool_timings": [
+        {
+          "name": "query_card_pick",
+          "ms": 13.4,
+          "status": "ok"
+        }
+      ],
+      "tool_results": [
+        {
+          "name": "query_card_pick",
+          "status": "ok",
+          "args_preview": "{}",
+          "output_preview": "{\"sys_msg\": \"【当前构筑判断】\\n阶段：前期发育\\n主轴：中速稳健\\n主轴说明：还没完全定型，靠高质量单卡、易伤和稳健防御过渡。\\n当前要务：优先精简牌库，尽早处理低质量基础牌；先补过牌、能量、稳定防御，再谈慢速终局\\n已..."
+        }
+      ],
+      "tool_debug_payloads": [
+        {
+          "tool_name": "query_card_pick",
+          "decision_kind": "card_pick",
+          "recommended": "闪电霹雳",
+          "final_score": 18.44,
+          "confidence": 0.61,
+          "top_gap": 0.46,
+          "reason": "当前卡组还缺稳定群伤，这条缺口优先级很高，这张正好在补 AOE。 群体易伤加少量群伤很适合铁甲前期提速，也能为后续的多段攻击和旋风斩铺路。 它补的是当前阶段最缺的群伤、易伤覆盖。",
+          "top_options": [
+            {
+              "label": "闪电霹雳",
+              "score": 18.44
+            },
+            {
+              "label": "突破",
+              "score": 17.98
+            },
+            {
+              "label": "头槌",
+              "score": 12.14
+            }
+          ],
+          "score_axes": [
+            {
+              "label": "主轴Top",
+              "value": "闪电霹雳"
+            },
+            {
+              "label": "端口Top",
+              "value": "突破"
+            },
+            {
+              "label": "威胁Top",
+              "value": "闪电霹雳"
+            }
+          ],
+          "rerank_process": [
+            {
+              "label": "主轴同向",
+              "value": 2.2
+            },
+            {
+              "label": "阶段角色匹配",
+              "value": 2.5
+            },
+            {
+              "label": "局面修正",
+              "value": 3.75
+            }
+          ]
+        }
+      ],
+      "shared_scene_snapshot": {
+        "scene_kind": "card_selection",
+        "title": "[center]对所有敌人造成4点伤害，给予1层[gold]易伤[/gold]。[/center]",
+        "summary": "[center]对所有敌人造成4点伤害，给予1层[gold]易伤[/gold]。[/center]",
+        "focus": "3 visible card options",
+        "available_actions": [
+          {
+            "name": "collect_rewards_and_proceed",
+            "label": "collect rewards and proceed"
+          },
+          {
+            "name": "choose_reward_card",
+            "label": "choose reward card"
+          },
+          {
+            "name": "skip_reward_cards",
+            "label": "skip reward cards"
+          },
+          {
+            "name": "select_deck_card",
+            "label": "select deck card"
+          }
+        ],
+        "choice_groups": [
+          {
+            "title": "[center]对所有敌人造成4点伤害，给予1层[gold]易伤[/gold]。[/center]",
+            "kind": "card_selection",
+            "option_count": 3
+          }
+        ],
+        "summary_text": "[center]对所有敌人造成4点伤害，给予1层[gold]易伤[/gold]。[/center] | focus=3 visible card options | summary=[center]对所有敌人造成4点伤害，给予1层[gold]易伤[/gold]。[/center] | actions=4 | choices=3 | entities=3"
+      }
+    },
+    "consistency_case": {
+      "recorded": true,
+      "screen": "CARD_SELECTION",
+      "request_id": "req-1777276631479",
+      "case_id": "case-1777276634119",
+      "log_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\consistency_cases.json",
+      "severity": "high",
+      "summary": "CARD_SELECTION high 冲突：工具选择与画面不匹配",
+      "conflict_count": 1,
+      "conflict_kinds": [
+        "screen_tool_mismatch"
+      ],
+      "conflict_titles": [
+        "工具选择与画面不匹配"
+      ],
+      "conflict_summaries": [
+        "CARD_SELECTION 画面选择了不匹配的工具：get_shared_scene_snapshot, get_phase_snapshot, get_structured_scene_st..."
+      ],
+      "suggested_followup": [
+        "检查工具筛选逻辑和当前 screen 对应关系。"
+      ]
+    },
+    "consistency_case_recorded": true,
+    "consistency_case_summary": "CARD_SELECTION high 冲突：工具选择与画面不匹配",
+    "assistant_reply": "推荐：闪电霹雳。\n\n理由：当前卡组缺稳定群伤，这张群体易伤+少量AOE正好补上缺口，配合你已有的痛击和剑柄打击，能大幅提升前期清怪效率。\n\n操作：点击【闪电霹雳】即可。",
+    "assistant_reply_preview": "推荐：闪电霹雳。\n\n理由：当前卡组缺稳定群伤，这张群体易伤+少量AOE正好补上缺口，配合你已有的痛击和剑柄打击，能大幅提升前期清怪效率。\n\n操作：点击【闪电霹雳】即可。",
+    "assistant_reply_chars": 84
+  },
+  {
+    "request_id": "req-1777276818490",
+    "timestamp": "2026-04-27 16:00:18",
+    "request_path": "llm",
+    "scene_meta": {
+      "screen": "CARD_SELECTION",
+      "hp": 43,
+      "max_hp": 80,
+      "gold": 182,
+      "deck_size": 21,
+      "relic_count": 5
+    },
+    "payload_meta": {
+      "message_count": 5,
+      "tool_count": 7,
+      "tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff",
+        "query_card_pick"
+      ],
+      "system_chars": 4971,
+      "user_chars": 4,
+      "vision_enabled": false,
+      "image_attached": false,
+      "vision_error": ""
+    },
+    "exact_payload_sent_to_ai": {
+      "model": "deepseek-v4-flash",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Runtime rules:\n- You are embedded in a game companion runtime.\n- Base your advice on current context first.\n- If a tool exists for a specific game fact, prefer the tool over gue..."
+        },
+        {
+          "role": "assistant",
+          "content": "推荐：右侧普通战斗\n理由：前期普通战斗虽然稳定，但发育收益通常不如问号房和篝火。 这条线能过眼前，但到 Boss 前的余量偏紧。 前期发育阶段不该把普通战斗当成默认最高收益节点。 当前更需要稳定奖励去补群怪解。 血量健康，精英收益更容易兑现。 路线里有宝箱，稳定上限还不错。\n备选：左侧普通战斗\n理由：前期普通战斗虽然稳定，但发育收益通常不如问号房和篝火..."
+        },
+        {
+          "role": "user",
+          "content": "选牌"
+        },
+        {
+          "role": "assistant",
+          "content": "推荐：闪电霹雳。\n\n理由：当前卡组缺稳定群伤，这张群体易伤+少量AOE正好补上缺口，配合你已有的痛击和剑柄打击，能大幅提升前期清怪效率。\n\n操作：点击【闪电霹雳】即可。"
+        },
+        {
+          "role": "user",
+          "content": "锻造"
+        }
+      ],
+      "tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff",
+        "query_card_pick"
+      ]
+    },
+    "runtime_metrics": {
+      "fast_path": false,
+      "response_path": "second_pass_after_tool_calls",
+      "tool_execution_mode": "llm_tool_calls",
+      "second_pass_reason": "llm_tool_calls",
+      "used_second_pass": true,
+      "first_model_ms": 4054.8,
+      "tool_total_ms": 20.3,
+      "second_model_ms": 4124.4,
+      "total_ms": 8335.6,
+      "first_finish_reason": "tool_calls",
+      "second_finish_reason": "stop",
+      "second_refusal": "推荐：升级 **战斗专注**。\n\n理由：战斗专注是你当前中速稳健牌组的关键过牌核心，升级后能多抽1张牌，大幅提升运转流畅度，比升级打击或防御的收益高得多。\n\n操作：选择第15张牌（战斗专注），点击升级即可。",
+      "model_empty_reply": false,
+      "prompt_tokens": 5121,
+      "completion_tokens": 406,
+      "total_tokens": 5527,
+      "reasoning_tokens": 292,
+      "usage_source": "chat_completions",
+      "first_prompt_tokens": 2420,
+      "first_completion_tokens": 203,
+      "first_total_tokens": 2623,
+      "first_reasoning_tokens": 154,
+      "first_usage_source": "chat_completions",
+      "second_prompt_tokens": 2701,
+      "second_completion_tokens": 203,
+      "second_total_tokens": 2904,
+      "second_reasoning_tokens": 138,
+      "second_usage_source": "chat_completions",
+      "selected_tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff"
+      ],
+      "successful_tool_names": [
+        "get_structured_scene_state",
+        "get_planner_context"
+      ],
+      "tool_calls": [
+        "get_structured_scene_state",
+        "get_planner_context"
+      ],
+      "scene_meta": {
+        "screen": "CARD_SELECTION",
+        "hp": 43,
+        "max_hp": 80,
+        "gold": 182,
+        "deck_size": 21,
+        "relic_count": 5
+      },
+      "tool_timings": [
+        {
+          "name": "get_structured_scene_state",
+          "ms": 2.7,
+          "status": "ok"
+        },
+        {
+          "name": "get_planner_context",
+          "ms": 17.6,
+          "status": "ok"
+        }
+      ],
+      "tool_results": [
+        {
+          "name": "get_structured_scene_state",
+          "status": "ok",
+          "args_preview": "{}",
+          "output_preview": "{\"phase\": \"CARD_SELECTION\", \"screen\": \"CARD_SELECTION\", \"floor\": null, \"character_id\": \"IRONCLAD\", \"character_name\": ..."
+        },
+        {
+          "name": "get_planner_context",
+          "status": "ok",
+          "args_preview": "{}",
+          "output_preview": "{\"profile\": \"full\", \"screen\": \"CARD_SELECTION\", \"state_revision\": \"2c10c1746cda\", \"scene_summary\": \"选择[blue]1[/blue]张..."
+        }
+      ],
+      "shared_scene_snapshot": {
+        "scene_kind": "card_selection",
+        "title": "选择[blue]1[/blue]张牌来[gold]升级[/gold]。",
+        "summary": "选择[blue]1[/blue]张牌来[gold]升级[/gold]。",
+        "focus": "15 visible card options",
+        "available_actions": [
+          {
+            "name": "select_deck_card",
+            "label": "select deck card"
+          },
+          {
+            "name": "discard_potion",
+            "label": "discard potion"
+          }
+        ],
+        "choice_groups": [
+          {
+            "title": "选择[blue]1[/blue]张牌来[gold]升级[/gold]。",
+            "kind": "card_selection",
+            "option_count": 12
+          }
+        ],
+        "summary_text": "选择[blue]1[/blue]张牌来[gold]升级[/gold]。 | focus=15 visible card options | summary=选择[blue]1[/blue]张牌来[gold]升级[/gold]。 | actions=2 | choices=12 | entities=8"
+      },
+      "local_scene_prior": {
+        "screen": "CARD_SELECTION",
+        "confidence": 0.9,
+        "prompt_hint_threshold": 0.92,
+        "is_high_confidence": false,
+        "action_call": "execute_action(command=\"select_deck_card\", option_index=14)",
+        "reply_lock": {
+          "decision_kind": "upgrade_card",
+          "recommended_label": "升级 战斗专注",
+          "confidence": 0.9,
+          "reason_summary": "升级后通常更顺手，常常值得篝火处理。 它也是当前【中速稳健】的关键升级位。；升级核心牌的即时收益通常最稳定。",
+          "action_name": "select_deck_card",
+          "option_index": 14,
+          "source": "local_upgrade_rules"
+        },
+        "debug_summary": {
+          "decision_kind": "card_upgrade",
+          "recommended": "战斗专注",
+          "final_score": 9.8,
+          "confidence": 0.74,
+          "top_gap": 1.0,
+          "reason": "升级后通常更顺手，常常值得篝火处理。 它也是当前【中速稳健】的关键升级位。",
+          "top_options": [
+            {
+              "label": "战斗专注",
+              "score": 9.8
+            },
+            {
+              "label": "全身撞击",
+              "score": 8.8
+            },
+            {
+              "label": "痛击",
+              "score": 8.5
+            }
+          ],
+          "rerank_process": [
+            {
+              "label": "主轴同向",
+              "value": 1.0
+            },
+            {
+              "label": "核心卡质量",
+              "value": 0.8
+            }
+          ]
+        }
+      }
+    },
+    "consistency_case": {
+      "recorded": true,
+      "screen": "CARD_SELECTION",
+      "request_id": "req-1777276818490",
+      "case_id": "case-1777276826740",
+      "log_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\consistency_cases.json",
+      "severity": "high",
+      "summary": "CARD_SELECTION high 冲突：工具选择与画面不匹配",
+      "conflict_count": 1,
+      "conflict_kinds": [
+        "screen_tool_mismatch"
+      ],
+      "conflict_titles": [
+        "工具选择与画面不匹配"
+      ],
+      "conflict_summaries": [
+        "CARD_SELECTION 画面选择了不匹配的工具：get_shared_scene_snapshot, get_phase_snapshot, get_structured_scene_st..."
+      ],
+      "suggested_followup": [
+        "检查工具筛选逻辑和当前 screen 对应关系。"
+      ]
+    },
+    "consistency_case_recorded": true,
+    "consistency_case_summary": "CARD_SELECTION high 冲突：工具选择与画面不匹配",
+    "assistant_reply": "推荐：升级 **战斗专注**。\n\n理由：战斗专注是你当前中速稳健牌组的关键过牌核心，升级后能多抽1张牌，大幅提升运转流畅度，比升级打击或防御的收益高得多。\n\n操作：选择第15张牌（战斗专注），点击升级即可。",
+    "assistant_reply_preview": "推荐：升级 **战斗专注**。\n\n理由：战斗专注是你当前中速稳健牌组的关键过牌核心，升级后能多抽1张牌，大幅提升运转流畅度，比升级打击或防御的收益高得多。\n\n操作：选择第15张牌（战斗专注），点击升级即可。",
+    "assistant_reply_chars": 103
+  },
+  {
+    "request_id": "req-1777277053328",
+    "timestamp": "2026-04-27 16:04:13",
+    "request_path": "llm",
+    "scene_meta": {
+      "screen": "CARD_SELECTION",
+      "hp": 52,
+      "max_hp": 80,
+      "gold": 266,
+      "deck_size": 22,
+      "relic_count": 6
+    },
+    "payload_meta": {
+      "message_count": 8,
+      "tool_count": 7,
+      "tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff",
+        "query_card_pick"
+      ],
+      "system_chars": 4535,
+      "user_chars": 4,
+      "vision_enabled": false,
+      "image_attached": false,
+      "vision_error": ""
+    },
+    "exact_payload_sent_to_ai": {
+      "model": "deepseek-v4-flash",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Runtime rules:\n- You are embedded in a game companion runtime.\n- Base your advice on current context first.\n- If a tool exists for a specific game fact, prefer the tool over gue..."
+        },
+        {
+          "role": "assistant",
+          "content": "推荐：闪电霹雳。\n\n理由：当前卡组缺稳定群伤，这张群体易伤+少量AOE正好补上缺口，配合你已有的痛击和剑柄打击，能大幅提升前期清怪效率。\n\n操作：点击【闪电霹雳】即可。"
+        },
+        {
+          "role": "user",
+          "content": "锻造"
+        },
+        {
+          "role": "assistant",
+          "content": ""
+        },
+        {
+          "role": "tool",
+          "content": "{\"phase\": \"CARD_SELECTION\", \"screen\": \"CARD_SELECTION\", \"floor\": null, \"character_id\": \"IRONCLAD\", \"character_name\": \"铁甲战士\", \"available_actions\": [{\"action_name\": \"select_deck_c..."
+        },
+        {
+          "role": "tool",
+          "content": "{\"profile\": \"full\", \"screen\": \"CARD_SELECTION\", \"state_revision\": \"2c10c1746cda\", \"scene_summary\": \"选择[blue]1[/blue]张牌来[gold]升级[/gold]。 | focus=15 visible card options | summary..."
+        },
+        {
+          "role": "assistant",
+          "content": "推荐：升级 **战斗专注**。\n\n理由：战斗专注是你当前中速稳健牌组的关键过牌核心，升级后能多抽1张牌，大幅提升运转流畅度，比升级打击或防御的收益高得多。\n\n操作：选择第15张牌（战斗专注），点击升级即可。"
+        },
+        {
+          "role": "user",
+          "content": "选牌"
+        }
+      ],
+      "tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff",
+        "query_card_pick"
+      ]
+    },
+    "runtime_metrics": {
+      "fast_path": false,
+      "response_path": "second_pass_after_forced_tools",
+      "tool_execution_mode": "forced_tool_plan",
+      "second_pass_reason": "forced_tool_plan_without_direct_reply",
+      "used_second_pass": true,
+      "first_model_ms": 0.0,
+      "tool_total_ms": 14.3,
+      "second_model_ms": 0.0,
+      "total_ms": 313.0,
+      "selected_tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff"
+      ],
+      "successful_tool_names": [
+        "query_card_pick"
+      ],
+      "tool_calls": [
+        "query_card_pick"
+      ],
+      "scene_meta": {
+        "screen": "CARD_SELECTION",
+        "hp": 52,
+        "max_hp": 80,
+        "gold": 266,
+        "deck_size": 22,
+        "relic_count": 6
+      },
+      "tool_timings": [
+        {
+          "name": "query_card_pick",
+          "ms": 14.3,
+          "status": "ok"
+        }
+      ],
+      "tool_results": [
+        {
+          "name": "query_card_pick",
+          "status": "ok",
+          "args_preview": "{}",
+          "output_preview": "{\"sys_msg\": \"已记录 case 规则：\\n- CARD_SELECTION high 冲突：工具选择与画面不匹配\\n- 检查工具筛选逻辑和当前 screen 对应关系。\\n\\n【当前构筑判断】\\n阶段：前期发育\\n主轴：中..."
+        }
+      ],
+      "tool_debug_payloads": [
+        {
+          "tool_name": "query_card_pick",
+          "decision_kind": "card_pick",
+          "recommended": "旋风斩",
+          "final_score": 12.34,
+          "confidence": 0.71,
+          "top_gap": 0.94,
+          "reason": "当前群伤密度仍偏低，多目标战斗里这张的补位价值依然存在。 力量和额外能量一到位就会非常强，兼顾清场和终结。 它补的是当前阶段最缺的群伤。",
+          "top_options": [
+            {
+              "label": "旋风斩",
+              "score": 12.34
+            },
+            {
+              "label": "燃烧",
+              "score": 11.4
+            },
+            {
+              "label": "余烬",
+              "score": 1.32
+            }
+          ],
+          "score_axes": [
+            {
+              "label": "主轴Top",
+              "value": "旋风斩"
+            },
+            {
+              "label": "端口Top",
+              "value": "燃烧"
+            },
+            {
+              "label": "威胁Top",
+              "value": "旋风斩"
+            }
+          ],
+          "rerank_process": [
+            {
+              "label": "阶段角色匹配",
+              "value": 0.6
+            },
+            {
+              "label": "局面修正",
+              "value": 0.62
+            },
+            {
+              "label": "端口补短",
+              "value": 0.25
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "request_id": "req-1777277314885",
+    "timestamp": "2026-04-27 16:08:34",
+    "request_path": "llm",
+    "scene_meta": {
+      "screen": "EVENT",
+      "hp": 64,
+      "max_hp": 80,
+      "gold": 99,
+      "deck_size": 11,
+      "relic_count": 1
+    },
+    "payload_meta": {
+      "message_count": 8,
+      "tool_count": 9,
+      "tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff",
+        "append_event_knowledge",
+        "complete_event_handoff",
+        "query_event_decision"
+      ],
+      "system_chars": 4407,
+      "user_chars": 6,
+      "vision_enabled": false,
+      "image_attached": false,
+      "vision_error": ""
+    },
+    "exact_payload_sent_to_ai": {
+      "model": "deepseek-v4-flash",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Runtime rules:\n- You are embedded in a game companion runtime.\n- Base your advice on current context first.\n- If a tool exists for a specific game fact, prefer the tool over gue..."
+        },
+        {
+          "role": "user",
+          "content": "锻造"
+        },
+        {
+          "role": "assistant",
+          "content": ""
+        },
+        {
+          "role": "tool",
+          "content": "{\"phase\": \"CARD_SELECTION\", \"screen\": \"CARD_SELECTION\", \"floor\": null, \"character_id\": \"IRONCLAD\", \"character_name\": \"铁甲战士\", \"available_actions\": [{\"action_name\": \"select_deck_c..."
+        },
+        {
+          "role": "tool",
+          "content": "{\"profile\": \"full\", \"screen\": \"CARD_SELECTION\", \"state_revision\": \"2c10c1746cda\", \"scene_summary\": \"选择[blue]1[/blue]张牌来[gold]升级[/gold]。 | focus=15 visible card options | summary..."
+        },
+        {
+          "role": "assistant",
+          "content": "推荐：升级 **战斗专注**。\n\n理由：战斗专注是你当前中速稳健牌组的关键过牌核心，升级后能多抽1张牌，大幅提升运转流畅度，比升级打击或防御的收益高得多。\n\n操作：选择第15张牌（战斗专注），点击升级即可。"
+        },
+        {
+          "role": "user",
+          "content": "选牌"
+        },
+        {
+          "role": "user",
+          "content": "事件"
+        }
+      ],
+      "tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff",
+        "append_event_knowledge",
+        "complete_event_handoff",
+        "query_event_decision"
+      ]
+    },
+    "runtime_metrics": {
+      "fast_path": false,
+      "response_path": "unresolved",
+      "tool_execution_mode": "none",
+      "used_second_pass": false,
+      "first_model_ms": 0.0,
+      "tool_total_ms": 0.0,
+      "second_model_ms": 0.0,
+      "total_ms": 264.4,
+      "selected_tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff"
+      ],
+      "scene_meta": {
+        "screen": "EVENT",
+        "hp": 64,
+        "max_hp": 80,
+        "gold": 99,
+        "deck_size": 11,
+        "relic_count": 1
+      },
+      "local_scene_prior": {
+        "screen": "EVENT",
+        "confidence": 0.9,
+        "prompt_hint_threshold": 0.95,
+        "is_high_confidence": false,
+        "action_call": "execute_action(command=\"choose_event_option\", option_index=0)",
+        "reply_lock": {
+          "decision_kind": "event_choice",
+          "recommended_label": "精准剪刀",
+          "confidence": 0.9,
+          "reason_summary": "直接精简牌库，前期收益很高。；当前【中速稳健】本来就很吃牌库精简。",
+          "action_name": "choose_event_option",
+          "option_index": 0,
+          "source": "visible_event_heuristic"
+        }
+      }
+    }
+  },
+  {
+    "request_id": "req-1777349700888",
+    "timestamp": "2026-04-28 12:15:00",
+    "request_path": "llm",
+    "scene_meta": {
+      "screen": "EVENT",
+      "hp": 64,
+      "max_hp": 80,
+      "gold": 99,
+      "deck_size": 11,
+      "relic_count": 1
+    },
+    "payload_meta": {
+      "message_count": 2,
+      "tool_count": 9,
+      "tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff",
+        "append_event_knowledge",
+        "complete_event_handoff",
+        "query_event_decision"
+      ],
+      "system_chars": 4401,
+      "user_chars": 4,
+      "vision_enabled": false,
+      "image_attached": false,
+      "vision_error": ""
+    },
+    "exact_payload_sent_to_ai": {
+      "model": "deepseek-v4-flash",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Runtime rules:\n- You are embedded in a game companion runtime.\n- Base your advice on current context first.\n- If a tool exists for a specific game fact, prefer the tool over gue..."
+        },
+        {
+          "role": "user",
+          "content": "事件选择"
+        }
+      ],
+      "tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff",
+        "append_event_knowledge",
+        "complete_event_handoff",
+        "query_event_decision"
+      ]
+    },
+    "runtime_metrics": {
+      "fast_path": false,
+      "response_path": "second_pass_after_tool_calls",
+      "tool_execution_mode": "llm_tool_calls",
+      "second_pass_reason": "llm_tool_calls",
+      "used_second_pass": true,
+      "first_model_ms": 2139.0,
+      "tool_total_ms": 0.8,
+      "second_model_ms": 6178.8,
+      "total_ms": 8427.5,
+      "first_finish_reason": "tool_calls",
+      "second_finish_reason": "stop",
+      "second_refusal": "推荐：**松动羊毛剪**。\n\n理由：当前牌组11张，有大量基础打击和防御，移除2张能直接精简牌库，让痛击和未来优质牌更容易上手。16点血换前期运转流畅度，非常划算。轰鸣海螺只对精英生效，前期不确定性高；新叶随机变化不如定向移除稳定。\n\n操作：选择 **松动羊毛剪**（选项2），确认扣除16点生命后即可移除两张牌。",
+      "model_empty_reply": false,
+      "prompt_tokens": 4233,
+      "completion_tokens": 503,
+      "total_tokens": 4736,
+      "reasoning_tokens": 354,
+      "usage_source": "chat_completions",
+      "first_prompt_tokens": 2102,
+      "first_completion_tokens": 67,
+      "first_total_tokens": 2169,
+      "first_reasoning_tokens": 17,
+      "first_usage_source": "chat_completions",
+      "second_prompt_tokens": 2131,
+      "second_completion_tokens": 436,
+      "second_total_tokens": 2567,
+      "second_reasoning_tokens": 337,
+      "second_usage_source": "chat_completions",
+      "selected_tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff"
+      ],
+      "successful_tool_names": [
+        "get_structured_scene_state",
+        "get_phase_snapshot"
+      ],
+      "tool_calls": [
+        "get_structured_scene_state",
+        "get_phase_snapshot"
+      ],
+      "scene_meta": {
+        "screen": "EVENT",
+        "hp": 64,
+        "max_hp": 80,
+        "gold": 99,
+        "deck_size": 11,
+        "relic_count": 1
+      },
+      "tool_timings": [
+        {
+          "name": "get_structured_scene_state",
+          "ms": 0.7,
+          "status": "ok"
+        },
+        {
+          "name": "get_phase_snapshot",
+          "ms": 0.1,
+          "status": "ok"
+        }
+      ],
+      "tool_results": [
+        {
+          "name": "get_structured_scene_state",
+          "status": "ok",
+          "args_preview": "{}",
+          "output_preview": "{\"phase\": \"EVENT\", \"screen\": \"EVENT\", \"floor\": null, \"character_id\": \"IRONCLAD\", \"character_name\": \"铁甲战士\", \"available..."
+        },
+        {
+          "name": "get_phase_snapshot",
+          "status": "ok",
+          "args_preview": "{}",
+          "output_preview": "{\"phase\": \"EVENT\", \"available_actions\": [{\"action_name\": \"choose_event_option\", \"label\": \"\", \"enabled\": true, \"card_i..."
+        }
+      ],
+      "shared_scene_snapshot": {
+        "scene_kind": "event",
+        "title": "涅奥",
+        "focus": "涅奥",
+        "available_actions": [
+          {
+            "name": "choose_event_option",
+            "label": "choose event option"
+          }
+        ],
+        "choice_groups": [
+          {
+            "title": "涅奥",
+            "kind": "event",
+            "option_count": 3
+          }
+        ],
+        "summary_text": "涅奥 | focus=涅奥 | actions=1 | choices=3 | entities=0"
+      },
+      "local_scene_prior": {
+        "screen": "EVENT",
+        "confidence": 0.8,
+        "prompt_hint_threshold": 0.95,
+        "is_high_confidence": false,
+        "action_call": "execute_action(command=\"choose_event_option\", option_index=2)",
+        "reply_lock": {
+          "decision_kind": "event_choice",
+          "recommended_label": "松动羊毛剪",
+          "confidence": 0.8,
+          "reason_summary": "直接精简牌库，前期收益很高。；当前【中速稳健】本来就很吃牌库精简。",
+          "action_name": "choose_event_option",
+          "option_index": 2,
+          "source": "visible_event_heuristic"
+        }
+      }
+    },
+    "consistency_case": {
+      "recorded": true,
+      "screen": "EVENT",
+      "request_id": "req-1777349700888",
+      "case_id": "case-1777349709252",
+      "log_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\consistency_cases.json",
+      "severity": "high",
+      "summary": "EVENT high 冲突：工具选择与画面不匹配",
+      "conflict_count": 1,
+      "conflict_kinds": [
+        "screen_tool_mismatch"
+      ],
+      "conflict_titles": [
+        "工具选择与画面不匹配"
+      ],
+      "conflict_summaries": [
+        "EVENT 画面选择了不匹配的工具：get_shared_scene_snapshot, get_phase_snapshot, get_structured_scene_state, get_..."
+      ],
+      "suggested_followup": [
+        "检查工具筛选逻辑和当前 screen 对应关系。"
+      ]
+    },
+    "consistency_case_recorded": true,
+    "consistency_case_summary": "EVENT high 冲突：工具选择与画面不匹配",
+    "assistant_reply": "推荐：**松动羊毛剪**。\n\n理由：当前牌组11张，有大量基础打击和防御，移除2张能直接精简牌库，让痛击和未来优质牌更容易上手。16点血换前期运转流畅度，非常划算。轰鸣海螺只对精英生效，前期不确定性高；新叶随机变化不如定向移除稳定。\n\n操作：选择 **松动羊毛剪**（选项2），确认扣除16点生命后即可移除两张牌。",
+    "assistant_reply_preview": "推荐：**松动羊毛剪**。\n\n理由：当前牌组11张，有大量基础打击和防御，移除2张能直接精简牌库，让痛击和未来优质牌更容易上手。16点血换前期运转流畅度，非常划算。轰鸣海螺只对精英生效，前期不确定性高；新叶随机变化不如定向移除稳定。\n...",
+    "assistant_reply_chars": 157
+  },
+  {
+    "request_id": "req-1777349738780",
+    "timestamp": "2026-04-28 12:15:38",
+    "request_path": "llm",
+    "scene_meta": {
+      "screen": "MAP",
+      "hp": 48,
+      "max_hp": 80,
+      "gold": 99,
+      "deck_size": 9,
+      "relic_count": 2
+    },
+    "payload_meta": {
+      "message_count": 7,
+      "tool_count": 7,
+      "tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff",
+        "query_route_planning"
+      ],
+      "system_chars": 4809,
+      "user_chars": 6,
+      "vision_enabled": false,
+      "image_attached": false,
+      "vision_error": ""
+    },
+    "exact_payload_sent_to_ai": {
+      "model": "deepseek-v4-flash",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Runtime rules:\n- You are embedded in a game companion runtime.\n- Base your advice on current context first.\n- If a tool exists for a specific game fact, prefer the tool over gue..."
+        },
+        {
+          "role": "user",
+          "content": "事件选择"
+        },
+        {
+          "role": "assistant",
+          "content": ""
+        },
+        {
+          "role": "tool",
+          "content": "{\"phase\": \"EVENT\", \"screen\": \"EVENT\", \"floor\": null, \"character_id\": \"IRONCLAD\", \"character_name\": \"铁甲战士\", \"available_actions\": [{\"action_name\": \"choose_event_option\", \"label\": ..."
+        },
+        {
+          "role": "tool",
+          "content": "{\"phase\": \"EVENT\", \"available_actions\": [{\"action_name\": \"choose_event_option\", \"label\": \"\", \"enabled\": true, \"card_index\": null, \"option_index\": null, \"target_index\": null, \"so..."
+        },
+        {
+          "role": "assistant",
+          "content": "推荐：**松动羊毛剪**。\n\n理由：当前牌组11张，有大量基础打击和防御，移除2张能直接精简牌库，让痛击和未来优质牌更容易上手。16点血换前期运转流畅度，非常划算。轰鸣海螺只对精英生效，前期不确定性高；新叶随机变化不如定向移除稳定。\n\n操作：选择 **松动羊毛剪**（选项2），确认扣除16点生命后即可移除两张牌。"
+        },
+        {
+          "role": "user",
+          "content": "地图"
+        }
+      ],
+      "tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff",
+        "query_route_planning"
+      ]
+    },
+    "runtime_metrics": {
+      "fast_path": false,
+      "response_path": "unresolved",
+      "tool_execution_mode": "none",
+      "used_second_pass": false,
+      "first_model_ms": 0.0,
+      "tool_total_ms": 0.0,
+      "second_model_ms": 0.0,
+      "total_ms": 378.7,
+      "selected_tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff"
+      ],
+      "scene_meta": {
+        "screen": "MAP",
+        "hp": 48,
+        "max_hp": 80,
+        "gold": 99,
+        "deck_size": 9,
+        "relic_count": 2
+      },
+      "local_scene_prior": {
+        "screen": "MAP",
+        "confidence": 0.58,
+        "prompt_hint_threshold": 0.9,
+        "is_high_confidence": false,
+        "action_call": "execute_action(command=\"choose_map_node\", option_index=1)",
+        "reply_lock": {
+          "decision_kind": "map_route",
+          "recommended_label": "右侧普通战斗",
+          "confidence": 0.58,
+          "reason_summary": "前期普通战斗虽然稳定，但发育收益通常不如问号房和篝火。 这条线眼前风险已经超出当前余量。 前期发育阶段不该把普通战斗当成默认最高收益节点。 当前更需要稳定奖励去补群怪解。 商店时机偏后，保留了更稳定的发育窗口。 商店来得过早，除非金币很够，否则会压低短期节奏。；前期普通战斗虽然稳定，但发育收益通常不如问号房和篝火。 这条线眼前风险已经超出当前余量。 前期发育阶段不该把普通战斗当成默认最高收益节点。 当前更需要稳定奖励去补群怪解。 商店来得过早，除非金币很够，否则会压低短期节奏",
+          "action_name": "choose_map_node",
+          "option_index": 1,
+          "source": "route_priority_fast_path"
+        },
+        "debug_summary": {
+          "decision_kind": "route_planning",
+          "recommended": "右侧普通战斗",
+          "final_score": 127.21,
+          "confidence": 0.58,
+          "top_gap": 32.39,
+          "reason": "前期普通战斗虽然稳定，但发育收益通常不如问号房和篝火。 这条线眼前风险已经超出当前余量。 前期发育阶段不该把普通战斗当成默认最高收益节点。 当前更需要稳定奖励去补群怪解。 商店时机偏后，保留了更稳定的发育窗口。 商店来得过早，除非金币很够，否则会压低短期节奏。",
+          "top_options": [
+            {
+              "label": "右侧普通战斗",
+              "score": 127.21
+            },
+            {
+              "label": "左侧普通战斗",
+              "score": 94.82
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "request_id": "req-1777349889408",
+    "timestamp": "2026-04-28 12:18:09",
+    "request_path": "llm",
+    "scene_meta": {
+      "screen": "EVENT",
+      "hp": 50,
+      "max_hp": 80,
+      "gold": 10,
+      "deck_size": 13,
+      "relic_count": 2
+    },
+    "payload_meta": {
+      "message_count": 8,
+      "tool_count": 9,
+      "tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff",
+        "append_event_knowledge",
+        "complete_event_handoff",
+        "query_event_decision"
+      ],
+      "system_chars": 4312,
+      "user_chars": 8,
+      "vision_enabled": false,
+      "image_attached": false,
+      "vision_error": ""
+    },
+    "exact_payload_sent_to_ai": {
+      "model": "deepseek-v4-flash",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Runtime rules:\n- You are embedded in a game companion runtime.\n- Base your advice on current context first.\n- If a tool exists for a specific game fact, prefer the tool over gue..."
+        },
+        {
+          "role": "user",
+          "content": "事件选择"
+        },
+        {
+          "role": "assistant",
+          "content": ""
+        },
+        {
+          "role": "tool",
+          "content": "{\"phase\": \"EVENT\", \"screen\": \"EVENT\", \"floor\": null, \"character_id\": \"IRONCLAD\", \"character_name\": \"铁甲战士\", \"available_actions\": [{\"action_name\": \"choose_event_option\", \"label\": ..."
+        },
+        {
+          "role": "tool",
+          "content": "{\"phase\": \"EVENT\", \"available_actions\": [{\"action_name\": \"choose_event_option\", \"label\": \"\", \"enabled\": true, \"card_index\": null, \"option_index\": null, \"target_index\": null, \"so..."
+        },
+        {
+          "role": "assistant",
+          "content": "推荐：**松动羊毛剪**。\n\n理由：当前牌组11张，有大量基础打击和防御，移除2张能直接精简牌库，让痛击和未来优质牌更容易上手。16点血换前期运转流畅度，非常划算。轰鸣海螺只对精英生效，前期不确定性高；新叶随机变化不如定向移除稳定。\n\n操作：选择 **松动羊毛剪**（选项2），确认扣除16点生命后即可移除两张牌。"
+        },
+        {
+          "role": "user",
+          "content": "地图"
+        },
+        {
+          "role": "user",
+          "content": "事件"
+        }
+      ],
+      "tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff",
+        "append_event_knowledge",
+        "complete_event_handoff",
+        "query_event_decision"
+      ]
+    },
+    "runtime_metrics": {
+      "fast_path": false,
+      "response_path": "unresolved",
+      "tool_execution_mode": "none",
+      "used_second_pass": false,
+      "first_model_ms": 0.0,
+      "tool_total_ms": 0.0,
+      "second_model_ms": 0.0,
+      "total_ms": 333.3,
+      "selected_tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff"
+      ],
+      "scene_meta": {
+        "screen": "EVENT",
+        "hp": 50,
+        "max_hp": 80,
+        "gold": 10,
+        "deck_size": 13,
+        "relic_count": 2
+      }
+    }
+  }
+]

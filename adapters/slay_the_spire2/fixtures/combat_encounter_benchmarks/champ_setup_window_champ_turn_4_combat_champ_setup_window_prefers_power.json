@@ -1,0 +1,291 @@
+﻿{
+  "schema_version": "combat_benchmark_v1",
+  "benchmark_name": "champ_setup_window__champ__turn_4__combat_champ_setup_window_prefers_power",
+  "benchmark_tag": "power_setup",
+  "source": {
+    "source_type": "fast_decision_smoke",
+    "fixture_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\fast_decision_smoke.json",
+    "fixture_item_index": 19,
+    "scenario_name": "combat_champ_setup_window_prefers_power",
+    "builder": "_build_combat_fast_decision",
+    "user_text": "打哪张"
+  },
+  "identity": {
+    "screen": "COMBAT",
+    "scene_key": "champ_floor_49",
+    "state_id": "combat_champ_setup_window_prefers_power_champ_turn_4",
+    "turn": 4,
+    "character_id": "ironclad",
+    "player_hp": 61,
+    "player_block": 0,
+    "player_energy": 1,
+    "enemy_count": 1,
+    "encounter_signature": "Champ"
+  },
+  "encounter_context": {
+    "profile_id": "champ_setup_window",
+    "display_name": "Champ Setup Window",
+    "active_tags": [
+      "champ_setup_window"
+    ],
+    "source": "fast_decision_smoke",
+    "scenario_name": "combat_champ_setup_window_prefers_power",
+    "review_focus": "Prefer durable scaling before Champ applies real pressure."
+  },
+  "state": {
+    "screen": "COMBAT",
+    "run": {
+      "character_id": "ironclad",
+      "character_name": "Ironclad",
+      "current_hp": 61,
+      "max_hp": 80,
+      "gold": 401,
+      "floor": 49,
+      "relics": [],
+      "deck": [
+        {
+          "name": "Inflame"
+        },
+        {
+          "name": "Strike"
+        }
+      ]
+    },
+    "turn": 4,
+    "combat": {
+      "player": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "energy": 1,
+        "block": 0
+      },
+      "enemies": [
+        {
+          "index": 0,
+          "name": "Champ",
+          "current_hp": 205,
+          "max_hp": 420,
+          "is_alive": true,
+          "is_hittable": true,
+          "intents": [
+            {
+              "intent_type": "BUFF",
+              "label": "Taunt",
+              "total_damage": 0
+            }
+          ]
+        }
+      ],
+      "hand": [
+        {
+          "index": 0,
+          "name": "Inflame",
+          "card_type": "Power",
+          "description": "Gain 2 Strength.",
+          "energy_cost": 1,
+          "playable": true,
+          "requires_target": false
+        },
+        {
+          "index": 1,
+          "name": "Strike",
+          "card_type": "Attack",
+          "description": "Deal 6 damage.",
+          "energy_cost": 1,
+          "playable": true,
+          "requires_target": true,
+          "valid_target_indices": [
+            0
+          ]
+        }
+      ]
+    },
+    "available_actions": [
+      "play_card",
+      "end_turn"
+    ]
+  },
+  "expected_action": {
+    "action_name": "play_card",
+    "card_index": 0,
+    "target_index": null,
+    "candidate_id": "play_card|0|-",
+    "card_id": "Inflame",
+    "card_name": "Inflame",
+    "target_name": "",
+    "confidence": 0.4,
+    "decision_tags": [
+      "play_card",
+      "power_setup",
+      "champ_setup_window",
+      "high_pressure_single"
+    ]
+  },
+  "expected_candidate": {
+    "candidate_id": "play_card|0|-",
+    "action_name": "play_card",
+    "card_index": 0,
+    "target_index": null,
+    "label": "Inflame",
+    "card_name": "Inflame",
+    "card_id": "Inflame",
+    "card_type": "Power",
+    "enabled": true,
+    "reason": "这一步先把长期收益落地，适合 Champ 当前暂时不给压的回合。 Champ 还没给出可见压力，这种回合要珍惜铺垫窗口。",
+    "headline": "局面判断：这是 Champ 暂时不给压的铺垫回合。",
+    "teaching": "教学重点：Champ 这种对局要把安全回合尽量转成长期收益，而不是浪费成低质量平推。",
+    "matchup_note": "对局提醒：Champ 暂时没给压时，要珍惜铺垫窗口，别浪费成低质量平推。",
+    "target_name": "",
+    "target_reason": "",
+    "notes": [
+      "仅基于当前可见信息的预估。",
+      "这张牌当前没有识别到明确的直伤或格挡信号。",
+      "Champ 暂时没给压力时，要尽量把这类铺垫窗口转成长期收益。",
+      "这是高压精英或 Boss 对局；先活过关键可见回合更重要。"
+    ],
+    "matchup_tags": [
+      "champ_setup_window",
+      "high_pressure_single"
+    ],
+    "action": {
+      "action_name": "play_card",
+      "card_index": 0
+    },
+    "features": {
+      "is_end_turn": 0.0,
+      "is_play_card": 1.0,
+      "card_cost": 1.0,
+      "card_damage": 0.0,
+      "card_block": 0.0,
+      "projected_damage": 0.0,
+      "projected_block_delta": 0.0,
+      "projected_self_damage": 0.0,
+      "projected_unblocked_after": 0.0,
+      "gap_reduction": 0.0,
+      "gap_remaining_ratio": 0.0,
+      "post_gap_leq_one": 1.0,
+      "post_gap_zero": 1.0,
+      "projected_kill_count": 0.0,
+      "projected_prevented_damage": 0.0,
+      "remaining_energy": 0.0,
+      "local_confidence": 0.4,
+      "targets_all_enemies": 0.0,
+      "requires_target": 0.0,
+      "is_attack": 0.0,
+      "is_skill": 0.0,
+      "is_power": 1.0,
+      "target_current_hp": 0.0,
+      "target_remaining_hp_after": 0.0,
+      "target_damage_ratio": 0.0,
+      "target_intent_damage": 0.0,
+      "target_is_attacker": 0.0,
+      "projected_split_triggered": 0.0,
+      "skill_tax_attack": 0.0,
+      "skill_tax_skill": 0.0
+    },
+    "feature_vector": [
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "preview": {
+      "phase": "COMBAT",
+      "action_name": "play_card",
+      "label": "Inflame",
+      "enabled": true,
+      "card_index": 0,
+      "target_index": null,
+      "target_name": "",
+      "energy_cost": 1,
+      "projected_damage": 0,
+      "projected_block_delta": 0,
+      "projected_self_damage": 0,
+      "projected_block_after": 0,
+      "projected_incoming_after": 0,
+      "projected_unblocked_after": 0,
+      "projected_kill_count": 0,
+      "projected_prevented_damage": 0,
+      "remaining_energy": 0,
+      "confidence": 0.4,
+      "reason": "这一步先把长期收益落地，适合 Champ 当前暂时不给压的回合。 Champ 还没给出可见压力，这种回合要珍惜铺垫窗口。",
+      "notes": [
+        "仅基于当前可见信息的预估。",
+        "这张牌当前没有识别到明确的直伤或格挡信号。",
+        "Champ 暂时没给压力时，要尽量把这类铺垫窗口转成长期收益。",
+        "这是高压精英或 Boss 对局；先活过关键可见回合更重要。"
+      ],
+      "matchup_tags": [
+        "champ_setup_window",
+        "high_pressure_single"
+      ],
+      "alternative_line": "为什么不先打【Strike】：Champ 这回合还没给压力，先把【Inflame】的长期收益落地更好。",
+      "target_pick_reason": "",
+      "target_reason": "",
+      "projected_split_triggered": false,
+      "projected_enemies": [
+        {
+          "index": 0,
+          "name": "Champ",
+          "enemy_id": "",
+          "current_hp": 205,
+          "max_hp": 420,
+          "is_alive": true,
+          "is_hittable": true,
+          "intents": [
+            {
+              "intent_type": "BUFF",
+              "label": "Taunt",
+              "total_damage": 0
+            }
+          ]
+        }
+      ],
+      "targets_all_enemies": false,
+      "headline": "局面判断：这是 Champ 暂时不给压的铺垫回合。",
+      "teaching": "教学重点：Champ 这种对局要把安全回合尽量转成长期收益，而不是浪费成低质量平推。",
+      "matchup_note": "对局提醒：Champ 暂时没给压时，要珍惜铺垫窗口，别浪费成低质量平推。",
+      "best_alternative": {
+        "label": "Strike",
+        "card_index": 1,
+        "target_index": 0,
+        "target_name": "Champ",
+        "reason": "这一步是当前可打牌里最直接的稳定推进。",
+        "projected_unblocked_after": 0,
+        "projected_damage": 6,
+        "projected_block_delta": 0
+      }
+    },
+    "candidate_index": 0
+  },
+  "notes": {
+    "label_quality": "scenario_authored",
+    "summary": "Prefer durable scaling before Champ applies real pressure."
+  }
+}

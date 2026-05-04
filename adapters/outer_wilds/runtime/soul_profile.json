@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "updated_at": "",
+  "player_profile": {
+    "courage": 0.5,
+    "curiosity": 0.7,
+    "frustration_tolerance": 0.5,
+    "spoiler_tolerance": 0.3,
+    "prefers_nudge_vs_answer": 0.7,
+    "prefers_lore_vs_practical": 0.5,
+    "conversation_energy": 0.5
+  },
+  "companion_profile": {
+    "identity_style": "space_companion",
+    "tone": "gentle_observant",
+    "reply_format": "short_natural"
+  },
+  "notes": [],
+  "auto_update_state": {
+    "last_checked_at": 0.0,
+    "rule_timestamps": {},
+    "dimension_timestamps": {}
+  }
+}

@@ -1,0 +1,837 @@
+{
+  "status": "ok",
+  "season_title": "批判性思维练习",
+  "season_id": 5603209,
+  "episodes_discovered": 118,
+  "saved_count": 117,
+  "skipped_count": 1,
+  "saved_items": [
+    {
+      "url": "https://www.bilibili.com/video/BV1bmJazuE6f",
+      "title": "批判性思维练习，分析句子：愚蠢是一种罪恶",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131556_BiliCollection-批判性思维练习-批判性思维练习-分析句子-愚蠢是一种罪恶.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV18JJKzYEWy",
+      "title": "批判性思维练习，分析句子中的语言病",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131557_BiliCollection-批判性思维练习-批判性思维练习-分析句子中的语言病.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1swEbzJEG5",
+      "title": "批判性思维入门，分析句子“大多数的逻辑构建者都有一个压抑、暴力的童年”的语言病",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131557_BiliCollection-批判性思维练习-批判性思维入门-分析句子-大多数的逻辑构建者都有一.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1FgE6zCECW",
+      "title": "学习的本质就是极致的重复？？？批判性思维入门，尝试分析句子的语言病",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131558_BiliCollection-批判性思维练习-学习的本质就是极致的重复-批判性思维入门-尝试分析.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1WdEczzE4s",
+      "title": "批判性思维入门，诊断网络句子中的语言病",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131559_BiliCollection-批判性思维练习-批判性思维入门-诊断网络句子中的语言病.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1sBELz7EPn",
+      "title": "批判性思维做中学，网络句子分析",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131601_BiliCollection-批判性思维练习-批判性思维做中学-网络句子分析.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1RzJpzXErt",
+      "title": "批判性思维练习（第7集）",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131601_BiliCollection-批判性思维练习-批判性思维练习-第7集.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1vkjSzREXX",
+      "title": "批判性思维一分钟练习（第8集）",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131602_BiliCollection-批判性思维练习-批判性思维一分钟练习-第8集.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1N5jezfEWC",
+      "title": "批判性思维一分钟练习（第9集）",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131603_BiliCollection-批判性思维练习-批判性思维一分钟练习-第9集.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1zW77zrEAp",
+      "title": "批判性思维一分钟练习（第10集）：EX",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131604_BiliCollection-批判性思维练习-批判性思维一分钟练习-第10集-EX.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1wU7FzaEqu",
+      "title": "批判性思维一分钟练习（第11集）",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\applied_life\\communication\\20260501_131605_BiliCollection-批判性思维练习-批判性思维一分钟练习-第11集.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1y67uzZEsL",
+      "title": "批判性思维一分钟练习（第12集）",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\science\\mathematics\\20260501_131606_BiliCollection-批判性思维练习-批判性思维一分钟练习-第12集.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1VF7kzNE5Q",
+      "title": "批判性思维一分钟练习（第13集）：儿童节特辑",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131607_BiliCollection-批判性思维练习-批判性思维一分钟练习-第13集-儿童节特辑.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1yS7iziEPp",
+      "title": "批判性思维一分钟练习（第14集）",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131607_BiliCollection-批判性思维练习-批判性思维一分钟练习-第14集.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1AhTjzQEqY",
+      "title": "判性思维一分钟练习（第15集）",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131608_BiliCollection-批判性思维练习-判性思维一分钟练习-第15集.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1U7TxzHE6Z",
+      "title": "批判性思维一分钟练习（第16集）",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131609_BiliCollection-批判性思维练习-批判性思维一分钟练习-第16集.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1sYTTzbEwT",
+      "title": "元认知，是白眼技能：16集扩展教学",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131610_BiliCollection-批判性思维练习-元认知-是白眼技能-16集扩展教学.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1W5TMzhEo4",
+      "title": "批判性思维一分钟练习（第17集）",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131611_BiliCollection-批判性思维练习-批判性思维一分钟练习-第17集.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1s6T3zgEjn",
+      "title": "批判性思维一分钟练习（第18集）：批判性思维怎么看哈佛大学演讲",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131612_BiliCollection-批判性思维练习-批判性思维一分钟练习-第18集-批判性思维怎么看哈.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1qETmzcEQk",
+      "title": "批判性思维一分钟练习（第19集）：批判性思维解题示范，以2025年高考作文为例",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131613_BiliCollection-批判性思维练习-批判性思维一分钟练习-第19集-批判性思维解题示范.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1ogTaznEZB",
+      "title": "批判性思维一分钟练习（第20集）：苍蝇不叮无缝的蛋、一个巴掌拍不响",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131614_BiliCollection-批判性思维练习-批判性思维一分钟练习-第20集-苍蝇不叮无缝的蛋-.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1eKTqzbEtd",
+      "title": "批判性思维解题示范，以2025年上海高考作文为例：批判性思维一分钟练习（第21集）",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131615_BiliCollection-批判性思维练习-批判性思维解题示范-以2025年上海高考作文为例-.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1gEMwztEHa",
+      "title": "批判性思维一分钟练习（22）：为什么现在不说“吃得苦中苦，做的人上人”",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131616_BiliCollection-批判性思维练习-批判性思维一分钟练习-22-为什么现在不说-吃得苦.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1NXNjzSEKf",
+      "title": "批判性思维练习（第23集）：探究“被资本做局了”",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131617_BiliCollection-批判性思维练习-批判性思维练习-第23集-探究-被资本做局了.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1p6MSzmEKB",
+      "title": "批判性思维一分钟练习（第23集）",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_sensibility\\psychology\\20260501_131618_BiliCollection-批判性思维练习-批判性思维一分钟练习-第23集.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV17rKgzoEo8",
+      "title": "批判性思维练习（第25集）：“都是为你好”和“托举兜底”都有语言病，是一回事",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131619_BiliCollection-批判性思维练习-批判性思维练习-第25集-都是为你好-和-托举兜底.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1MXTczHEmC",
+      "title": "批判性思维教科书，TOP10点评，大部分学校图书馆有   by李博闻",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_sensibility\\psychology\\20260501_131620_BiliCollection-批判性思维练习-批判性思维教科书-TOP10点评-大部分学校图书馆.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1cFgDzQEsJ",
+      "title": "批判性思维练习（第27集）：探究“社会戾气”归因问题，同时，示范一种情报分析方法",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131621_BiliCollection-批判性思维练习-批判性思维练习-第27集-探究-社会戾气-归因问题.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV11SGNzqEcA",
+      "title": "批判性思维练习（第27集+）：示范用文科思维建模，破解戾气治理中理论与实践的断裂",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131622_BiliCollection-批判性思维练习-批判性思维练习-第27集-示范用文科思维建模-破解.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1KhMfz1E5N",
+      "title": "批判性思维练习（第28集）：探究一分为二洗脑术，用杜威哲学解释周期律",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131624_BiliCollection-批判性思维练习-批判性思维练习-第28集-探究一分为二洗脑术-用杜.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1iU8PzcEh6",
+      "title": "批判性思维练习（第29集）：处理开放性议题",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131625_BiliCollection-批判性思维练习-批判性思维练习-第29集-处理开放性议题.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Kz8gzaEhS",
+      "title": "30集，批判性思维练习（第30集）：困难也要坚持不住了",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_sensibility\\psychology\\20260501_131626_BiliCollection-批判性思维练习-30集-批判性思维练习-第30集-困难也要坚持不住.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1u68qz1EiF",
+      "title": "31集，批判性思维练习（第31集）：用康德方法否证黑暗森林",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131627_BiliCollection-批判性思维练习-31集-批判性思维练习-第31集-用康德方法否证黑.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1bvh8zfEyY",
+      "title": "32集，批判性思维练习（第32集）",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_sensibility\\psychology\\20260501_131628_BiliCollection-批判性思维练习-32集-批判性思维练习-第32集.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1CTt3zsEyq",
+      "title": "32集plus，批判性思维练习（第33集）为什么解释幻觉，压倒求真本能",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131629_BiliCollection-批判性思维练习-32集plus-批判性思维练习-第33集-为什么解.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1GD4fzBEKn",
+      "title": "33集，批判性思维：格局打开，撤销杨某媛论文，只有一条路",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131630_BiliCollection-批判性思维练习-33集-批判性思维-格局打开-撤销杨某媛论文-只有.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1w1t8zGETS",
+      "title": "35集，批判性思维：为何嘲笑“主理人”，五层次分析",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131631_BiliCollection-批判性思维练习-35集-批判性思维-为何嘲笑-主理人-五层次分析.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1dmY1zXEPe",
+      "title": "36集，批判性思维：浪浪山小妖怪，小人物的出路",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131632_BiliCollection-批判性思维练习-36集-批判性思维-浪浪山小妖怪-小人物的出路.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1MKeRzqEpR",
+      "title": "37集，批判性思维：多备几付眼镜，认识世界",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131633_BiliCollection-批判性思维练习-37集-批判性思维-多备几付眼镜-认识世界.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1ZWerz2E37",
+      "title": "38集，谈话判断对方认知层次：“寻求本质”类句子",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131634_BiliCollection-批判性思维练习-38集-谈话判断对方认知层次-寻求本质-类句子.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1iCh9zrEyC",
+      "title": "39集，语言病是什么：既然想又何必怕，既然怕又何必想",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131635_BiliCollection-批判性思维练习-39集-语言病是什么-既然想又何必怕-既然怕又何必.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1PGhoz8EY4",
+      "title": "40集，你看待痛苦的方式，就是你看待生活的方式",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131636_BiliCollection-批判性思维练习-40集-你看待痛苦的方式-就是你看待生活的方式.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1gGh6zxENj",
+      "title": "41集，批判性思维怎么看：麦片是只小金毛《为什么中国不是》",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131637_BiliCollection-批判性思维练习-41集-批判性思维怎么看-麦片是只小金毛-为什么中.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1a3YFzDEip",
+      "title": "42集，批判性思维怎么看：感恩农民 or 不用感恩？",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131639_BiliCollection-批判性思维练习-42集-批判性思维怎么看-感恩农民-or-不用感恩.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV15wHqzAEuQ",
+      "title": "43集，柯南教你“何为批判性思维”：听不懂法庭告我",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131640_BiliCollection-批判性思维练习-43集-柯南教你-何为批判性思维-听不懂法庭告我.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1HtJozFEKs",
+      "title": "44集，批判性思维怎么看：罗永浩 pk 西贝",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_sensibility\\psychology\\20260501_131641_BiliCollection-批判性思维练习-44集-批判性思维怎么看-罗永浩-pk-西贝.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1A5nszkEnX",
+      "title": "45集，“认识你自己”，语言病是什么？",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131642_BiliCollection-批判性思维练习-45集-认识你自己-语言病是什么.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1pLnVzGEF8",
+      "title": "46集，批判性思维：李浩班长与权力幻想",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\history\\20260501_131643_BiliCollection-批判性思维练习-46集-批判性思维-李浩班长与权力幻想.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV12zxJzmEbZ",
+      "title": "47集，批判性思维：放羊娃式的朴素婚姻观",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131644_BiliCollection-批判性思维练习-47集-批判性思维-放羊娃式的朴素婚姻观.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1ZdxKzbEFZ",
+      "title": "48集，句子语言病",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131645_BiliCollection-批判性思维练习-48集-句子语言病.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Hu4xz4EWz",
+      "title": "49集，中国没有诺贝尔：郑强观点的语言病是什么？",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131646_BiliCollection-批判性思维练习-49集-中国没有诺贝尔-郑强观点的语言病是什么.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV13iWazHE16",
+      "title": "50集，语言病是什么：《搞清楚，集体主义是保护你的》",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\social_science\\politics_law\\20260501_131647_BiliCollection-批判性思维练习-50集-语言病是什么-搞清楚-集体主义是保护你的.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1hCshzDExD",
+      "title": "51集，批判性思维怎么看：小队长连夜开复盘会，谁的葫芦哑火，谁就是关键断点",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131648_BiliCollection-批判性思维练习-51集-批判性思维怎么看-小队长连夜开复盘会-谁的.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1w8sZzLEEW",
+      "title": "52集，语言病是什么？文科是统治工具，不能快速变现，所以跟你没关系",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\social_science\\sociology\\20260501_131649_BiliCollection-批判性思维练习-52集-语言病是什么-文科是统治工具-不能快速变现.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1fGyxBLEfp",
+      "title": "53集，语言病是什么？当用雷式营销法介绍房子，后真相时代的营销",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\social_science\\politics_law\\20260501_131650_BiliCollection-批判性思维练习-53集-语言病是什么-当用雷式营销法介绍房子-后真.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Sk1BBTEJF",
+      "title": "54集，批判性思维怎么看：33岁的废号",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131651_BiliCollection-批判性思维练习-54集-批判性思维怎么看-33岁的废号.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1fk1xBUE4Z",
+      "title": "55集，应对语言霸凌，语言病是什么",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_sensibility\\psychology\\20260501_131653_BiliCollection-批判性思维练习-55集-应对语言霸凌-语言病是什么.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV19u1ZBhEq4",
+      "title": "56集，漏洞和谬误是什么：人对动物没有道德义务，从社会契约推导反对动物保护法",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131654_BiliCollection-批判性思维练习-56集-漏洞和谬误是什么-人对动物没有道德义务-从.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1LeCUBiEK4",
+      "title": "57集，底层逻辑是什么：这鱼头为什么不对着我？",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131655_BiliCollection-批判性思维练习-57集-底层逻辑是什么-这鱼头为什么不对着我.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1J1ycB2EYP",
+      "title": "58集，“集体主义”，究竟是哪种语言病？为什么没人敢讲真话？",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131655_BiliCollection-批判性思维练习-58集-集体主义-究竟是哪种语言病-为什么没人敢讲.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1YcUSB1EPe",
+      "title": "59集，普通人进入最难时代：《张俊妮：人口只剩四亿！不生孩子怎么破？》",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131657_BiliCollection-批判性思维练习-59集-普通人进入最难时代-张俊妮-人口只剩四亿-.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1nF2oBkEpi",
+      "title": "60集，批判性思维怎么看：现在还支持乌克兰的朋友，是值得深交的",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_sensibility\\psychology\\20260501_131658_BiliCollection-批判性思维练习-60集-批判性思维怎么看-现在还支持乌克兰的朋友-.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1vmmPBXEL2",
+      "title": "61集，语言病是什么：唐朝网友锐评杜甫，杜甫是恨唐党，准时突厥派来的",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131659_BiliCollection-批判性思维练习-61集-语言病是什么-唐朝网友锐评杜甫-杜甫是恨唐.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1E8muB6EcK",
+      "title": "62集，逻辑谬误是什么：以“网吧大神的流量为什么这么好”为例",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131659_BiliCollection-批判性思维练习-62集-逻辑谬误是什么-以-网吧大神的流量为什么这.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1gwmXBUEq2",
+      "title": "63集，逻辑谬误是什么：现在的生活你们有什么不满意的？",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\applied_life\\communication\\20260501_131701_BiliCollection-批判性思维练习-63集-逻辑谬误是什么-现在的生活你们有什么不满意.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1RqqeB1ESR",
+      "title": "64集，逻辑谬误是什么：一切问题都是经济问题，都是分配问题？错了",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131702_BiliCollection-批判性思维练习-64集-逻辑谬误是什么-一切问题都是经济问题-都是.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV172BtBuEeJ",
+      "title": "65集，语言病是什么：衡水模式火到美国学校，美国学生疯狂模仿讽刺中国高中生早读",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_sensibility\\education\\20260501_131703_BiliCollection-批判性思维练习-65集-语言病是什么-衡水模式火到美国学校-美国学.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV11HBgBaEBs",
+      "title": "66集，逻辑谬误是什么：平安夜，还平安夜快乐，你知道今天是什么日子",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131704_BiliCollection-批判性思维练习-66集-逻辑谬误是什么-平安夜-还平安夜快乐-你知.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1kGBiBeE2n",
+      "title": "67集，元认知怎么看：美国斩杀线，“斩杀线”就是美国的一部分，它的另一个名字叫“资本主义”",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_sensibility\\psychology\\20260501_131705_BiliCollection-批判性思维练习-67集-元认知怎么看-美国斩杀线-斩杀线-就是美国.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1NqvRBJEbB",
+      "title": "69集，新年特辑，献给年青人。这类人生警句的语言病是什么？",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131706_BiliCollection-批判性思维练习-69集-新年特辑-献给年青人-这类人生警句的语言病.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1h4i7BsEMj",
+      "title": "70集，元认知：为什么特斯拉，一定要开除线长",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131708_BiliCollection-批判性思维练习-70集-元认知-为什么特斯拉-一定要开除线长.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1xaimBYEuz",
+      "title": "71集，语言病是什么：基本成功？解析背后的时代新变",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131709_BiliCollection-批判性思维练习-71集-语言病是什么-基本成功-解析背后的时代新变.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1VmrMBmEYo",
+      "title": "72集，认知能力层次模型简介：从\"本能\"到\"创造\"",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_sensibility\\psychology\\20260501_131710_BiliCollection-批判性思维练习-72集-认知能力层次模型简介-从-本能-到-创造.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1WZ6XBRECd",
+      "title": "73集，情报思维怎么看：摸着石头过河",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131711_BiliCollection-批判性思维练习-73集-情报思维怎么看-摸着石头过河.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV12Vr4BXEqg",
+      "title": "74集，长视频预告：探究“我命由我不由天”",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131712_BiliCollection-批判性思维练习-74集-长视频预告-探究-我命由我不由天.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1abrXBBEsp",
+      "title": "75集，语言病是什么：青年人觉醒会走向虚无主义？可能既不是觉醒，也不是虚无主义",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131713_BiliCollection-批判性思维练习-75集-语言病是什么-青年人觉醒会走向虚无主义-可.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1H7kMBwEdc",
+      "title": "76集，元认知怎么看：《鹿鼎记》里陈近南和韦小宝的经典对话",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\applied_life\\communication\\20260501_131714_BiliCollection-批判性思维练习-76集-元认知怎么看-鹿鼎记-里陈近南和韦小宝的经.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1gzzHBCESi",
+      "title": "77集，长视频预告：认知如何决定理解“财富自由”",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131715_BiliCollection-批判性思维练习-77集-长视频预告-认知如何决定理解-财富自由.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Mxz3BkECW",
+      "title": "78集，逻辑谬误是什么：知识越多越反动？",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131716_BiliCollection-批判性思维练习-78集-逻辑谬误是什么-知识越多越反动.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1R1zDBwEqr",
+      "title": "79集，文科思维怎么看：周媛为什么能挣2400万",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131717_BiliCollection-批判性思维练习-79集-文科思维怎么看-周媛为什么能挣2400万.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1r86pBaEHr",
+      "title": "80集，李博闻漫谈：\"当我开始联合工友，当天就被资本清退\"",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131718_BiliCollection-批判性思维练习-80集-李博闻漫谈-当我开始联合工友-当天就被资本.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1tvFez4Eag",
+      "title": "81集，李博闻漫谈：从\"多一事不如少一事\"看文明危机，含方法论教学",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131719_BiliCollection-批判性思维练习-81集-李博闻漫谈-从-多一事不如少一事-看文明危.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1b2cAzkEzc",
+      "title": "82集，语言病是什么：男人没脑子的表现？",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131720_BiliCollection-批判性思维练习-82集-语言病是什么-男人没脑子的表现.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1DtFRzQENw",
+      "title": "83集，语言病是什么：先生，你该起势了，为何没有“女士，你该起势了”",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131721_BiliCollection-批判性思维练习-83集-语言病是什么-先生-你该起势了-为何没有-.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV19vZtBLE81",
+      "title": "84集，李博闻漫谈：如何提升认知？还是先弄清楚什么是“认知”吧",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131722_BiliCollection-批判性思维练习-84集-李博闻漫谈-如何提升认知-还是先弄清楚什么.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1RpZgB8Ecd",
+      "title": "85集，元认知分析：打工是不会出头的",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131723_BiliCollection-批判性思维练习-85集-元认知分析-打工是不会出头的.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV143fVBbEJk",
+      "title": "86集，赚钱的六个层次：结构视角分析赚钱",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131724_BiliCollection-批判性思维练习-86集-赚钱的六个层次-结构视角分析赚钱.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1E2fWBLE4Y",
+      "title": "87集，工人最伟大，劳动最光荣？还是：不好好学习就和他们一样",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131725_BiliCollection-批判性思维练习-87集-工人最伟大-劳动最光荣-还是-不好好学习就.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV19zAQztEi4",
+      "title": "88集，系统论视角：批评==负反馈",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131726_BiliCollection-批判性思维练习-88集-系统论视角-批评-负反馈.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV15EPizDE4t",
+      "title": "89集，李博闻漫谈：大厂黑话，打穿用户心智，颗粒度，体感，链路，闭环...",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131727_BiliCollection-批判性思维练习-89集-李博闻漫谈-大厂黑话-打穿用户心智-颗粒度.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1aFP2zCEXt",
+      "title": "90集，用套路拿走孩子压岁钱，是教育，还是“为你好”？",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131728_BiliCollection-批判性思维练习-90集-用套路拿走孩子压岁钱-是教育-还是-为你好.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1r8cXziEpL",
+      "title": "91集，语言病是什么：终究和父母一样，抓不住历史的风口",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131729_BiliCollection-批判性思维练习-91集-语言病是什么-终究和父母一样-抓不住历史的.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1XmcrzsE4B",
+      "title": "AI时代对策1：大语言模型原理",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131730_BiliCollection-批判性思维练习-AI时代对策1-大语言模型原理.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1zswnzCE5R",
+      "title": "93集，同一个视频，不同认知，belike，示范认知层次模型",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131731_BiliCollection-批判性思维练习-93集-同一个视频-不同认知-belike-示范认.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1KEwVzvEKd",
+      "title": "94集，句子语言病：27岁了还没有一技之长（哭）",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131732_BiliCollection-批判性思维练习-94集-句子语言病-27岁了还没有一技之长-哭.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1ArwdzSEFd",
+      "title": "95集，文科思维怎么看：我们老板厉害！我们老板厉害！（打架）",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131733_BiliCollection-批判性思维练习-95集-文科思维怎么看-我们老板厉害-我们老板厉害.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1rdwzzNEGi",
+      "title": "96集，结构视角：辅助训练思维，国产AI还是国外AI好？",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131734_BiliCollection-批判性思维练习-96集-结构视角-辅助训练思维-国产AI还是国外A.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV13ZA5zDEu7",
+      "title": "97集，李博闻：两会专家，谈AI时代的文科复兴",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131735_BiliCollection-批判性思维练习-97集-李博闻-两会专家-谈AI时代的文科复兴.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV19kAJzKEma",
+      "title": "98集，语言病是什么：物质极大丰富，按需分配",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131736_BiliCollection-批判性思维练习-98集-语言病是什么-物质极大丰富-按需分配.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV122QXBpEKZ",
+      "title": "99集，语言病是什么：AI改名？儒家正名老传统...",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_sensibility\\arts_media\\20260501_131737_BiliCollection-批判性思维练习-99集-语言病是什么-AI改名-儒家正名老传统.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1w3QrBmEtq",
+      "title": "AI时代对策2：提升认知为导向的读书，如何读书，读什么书，目的是什么？",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131738_BiliCollection-批判性思维练习-AI时代对策2-提升认知为导向的读书-如何读书-读.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV197XEBMEuQ",
+      "title": "101集，结构分析：AI时代，教育会改革嘛？",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_sensibility\\education\\20260501_131739_BiliCollection-批判性思维练习-101集-结构分析-AI时代-教育会改革嘛.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1kGX4BCEC3",
+      "title": "102集，逻辑谬误是什么：贞洁，是女孩最高贵的假装，是男孩最高贵的聘礼",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_sensibility\\psychology\\20260501_131740_BiliCollection-批判性思维练习-102集-逻辑谬误是什么-贞洁-是女孩最高贵的假装.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1cYXvBAEEH",
+      "title": "AI时代对策3：应对失业危机",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131741_BiliCollection-批判性思维练习-AI时代对策3-应对失业危机.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1rE9GBTEmR",
+      "title": "104集，语言病是什么：openai翁家翌，我相信宿命论，人类没有自由意志",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131743_BiliCollection-批判性思维练习-104集-语言病是什么-openai翁家翌-我相信.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1jA9nBnEPT",
+      "title": "105集，逻辑谬误：纳税人就一定谁也不欠吗？",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131744_BiliCollection-批判性思维练习-105集-逻辑谬误-纳税人就一定谁也不欠吗.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1FASRBCEb3",
+      "title": "107集，元认知分析：张雪，没做自己想做的事，我觉得是白活的",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131745_BiliCollection-批判性思维练习-107集-元认知分析-张雪-没做自己想做的事-我觉.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV159DBBtE9k",
+      "title": "108集，逻辑谬误是什么：但凡将美军营救士兵行为解读为尊重生命，这些人离独立思考还很远？",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131746_BiliCollection-批判性思维练习-108集-逻辑谬误是什么-但凡将美军营救士兵行为解.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1RpQNBYELs",
+      "title": "AI时代对策4：理解传统社会的互动策略",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131747_BiliCollection-批判性思维练习-AI时代对策4-理解传统社会的互动策略.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1kGD2BtERo",
+      "title": "110集，语言病是什么：“咱妈终于出手制裁日漫”",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\social_science\\politics_law\\20260501_131748_BiliCollection-批判性思维练习-110集-语言病是什么-咱妈终于出手制裁日漫.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1L7QxBtEfc",
+      "title": "AI时代对策4：理解传统社会的互动策略",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131749_BiliCollection-批判性思维练习-AI时代对策4-理解传统社会的互动策略.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1LxQ8BBE7V",
+      "title": "111集，逻辑谬误是什么：当你撑不住的时候，一定要撑住，除非撑不住",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131750_BiliCollection-批判性思维练习-111集-逻辑谬误是什么-当你撑不住的时候-一定要.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1NoocBpEp7",
+      "title": "112集，逻辑谬误是什么：养四只鸭子 是资本主义",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131751_BiliCollection-批判性思维练习-112集-逻辑谬误是什么-养四只鸭子-是资本主义.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1beo4BPEr9",
+      "title": "AI时代对策5：理解传统社会的互动策略2，吾有三德",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131752_BiliCollection-批判性思维练习-AI时代对策5-理解传统社会的互动策略2-吾有三德.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1AjogBrEzq",
+      "title": "114集，语言病是什么：中国精英为何希望外国赢？",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131753_BiliCollection-批判性思维练习-114集-语言病是什么-中国精英为何希望外国赢.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1dxoQB1Eas",
+      "title": "115集，为什么阿凡提天天开心，就要想办法整整他？",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131754_BiliCollection-批判性思维练习-115集-为什么阿凡提天天开心-就要想办法整整他.md",
+      "section_title": "正片"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1jn9kB7EXP",
+      "title": "116集，课程答疑：概念能力与思维",
+      "subtitle_status": "missing",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_131755_BiliCollection-批判性思维练习-116集-课程答疑-概念能力与思维.md",
+      "section_title": "正片"
+    }
+  ],
+  "skipped_items": [
+    {
+      "url": "https://www.bilibili.com/video/BV1m59DBWEWr",
+      "title": "117集，写作训练：如何避免概念混乱",
+      "status": "already_exists"
+    }
+  ],
+  "generated_at": "2026-05-01 13:17:55"
+}

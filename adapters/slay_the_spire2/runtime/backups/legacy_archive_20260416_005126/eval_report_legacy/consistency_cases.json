@@ -1,0 +1,133 @@
+[
+  {
+    "case_id": "case-1775883925087",
+    "timestamp": "2026-04-11 13:05:25",
+    "request_id": "req-1775883922012",
+    "screen": "CARD_SELECTION",
+    "request_path": "llm",
+    "response_path": "second_pass_after_forced_tools",
+    "tool_execution_mode": "forced_tool_plan",
+    "second_pass_reason": "forced_tool_plan_without_direct_reply",
+    "used_second_pass": true,
+    "severity": "medium",
+    "summary": "CARD_SELECTION medium 冲突：工具推荐没有进入最终回复",
+    "conflict_count": 1,
+    "conflict_kinds": [
+      "tool_vs_reply_mismatch"
+    ],
+    "conflict_titles": [
+      "工具推荐没有进入最终回复"
+    ],
+    "conflict_summaries": [
+      "工具给出的明确推荐没有出现在最终回复里。"
+    ],
+    "suggested_followup": [
+      "检查二次总结是否漏掉了工具明确推荐。"
+    ],
+    "conflicts": [
+      {
+        "kind": "tool_vs_reply_mismatch",
+        "summary": "工具给出的明确推荐没有出现在最终回复里。",
+        "tool_name": "query_card_pick",
+        "tool_label": "挑衅",
+        "title": "工具推荐没有进入最终回复",
+        "followup": "检查二次总结是否漏掉了工具明确推荐。"
+      }
+    ],
+    "user_text": "选牌",
+    "assistant_reply_preview": "...",
+    "scene_snapshot": "Live scene: CARD_SELECTION Run: HP 66/80 | Gold 107 | Deck 11 | Relics 2 Selection: [center]造成5点伤害两次。 获得2点[gold]力量[/gold]。 该敌人获得1点[gold]力量[/gold]。[/center] Cards: 0:挑衅 - Skill ; 1:暴走 - Attack ; 2:与我一战！ - Attack Legal actions: collect_rewards_and_proceed, choose_reward_card(car...",
+    "player_state": {
+      "floor": 1,
+      "hp": 66,
+      "max_hp": 80,
+      "gold": 107,
+      "deck_size": 11
+    },
+    "baseline": null,
+    "local_prompt_hints": {},
+    "local_prompt_hint_shown": false,
+    "tool_reply_locks": [
+      {
+        "tool_name": "query_card_pick",
+        "decision_kind": "card_pick",
+        "recommended_label": "挑衅",
+        "reason_summary": "当前卡组的过牌和运转还不够稳，这张能直接补顺滑度。 当前卡组高质量防御偏少，这张能更直接补前期保血。 更像易伤体系的廉价铺路件，本身数值一般，但能把凶恶和巨象这类条件牌抬到可用区间。",
+        "action_name": "select_deck_card",
+        "option_index": 0,
+        "card_index": null,
+        "target_index": null,
+        "aliases": [
+          "挑衅"
+        ]
+      }
+    ],
+    "fast_path_meta": {},
+    "selected_tool_names": [
+      "query_card_pick"
+    ],
+    "successful_tool_names": [
+      "query_card_pick"
+    ],
+    "forced_tool_plan": {
+      "reason": "deck_card_pick",
+      "tools": [
+        {
+          "name": "query_card_pick",
+          "arguments": {}
+        }
+      ]
+    },
+    "tool_results": [
+      {
+        "name": "query_card_pick",
+        "status": "ok",
+        "args_preview": "{}",
+        "output_preview": "{\"sys_msg\": \"【当前构筑判断】\\n阶段：前期发育\\n主轴：中速稳健\\n主轴说明：还没完全定型，靠高质量单卡、易伤和稳健防御过渡。\\n当前要务：优先精简牌库，尽早处理低质量基础牌；先补过牌、能量、稳定防御，再谈慢速终局\\n已..."
+      }
+    ],
+    "runtime_metrics": {
+      "fast_path": false,
+      "response_path": "second_pass_after_forced_tools",
+      "tool_execution_mode": "forced_tool_plan",
+      "second_pass_reason": "forced_tool_plan_without_direct_reply",
+      "used_second_pass": true,
+      "first_model_ms": 0.0,
+      "tool_total_ms": 11.3,
+      "second_model_ms": 3024.8,
+      "total_ms": 3195.6,
+      "selected_tool_names": [
+        "query_card_pick"
+      ],
+      "successful_tool_names": [
+        "query_card_pick"
+      ],
+      "tool_calls": [
+        "query_card_pick"
+      ],
+      "scene_meta": {
+        "screen": "CARD_SELECTION",
+        "hp": 66,
+        "max_hp": 80,
+        "gold": 107,
+        "deck_size": 11,
+        "relic_count": 2
+      },
+      "tool_timings": [
+        {
+          "name": "query_card_pick",
+          "ms": 11.3,
+          "status": "ok"
+        }
+      ],
+      "tool_results": [
+        {
+          "name": "query_card_pick",
+          "status": "ok",
+          "args_preview": "{}",
+          "output_preview": "{\"sys_msg\": \"【当前构筑判断】\\n阶段：前期发育\\n主轴：中速稳健\\n主轴说明：还没完全定型，靠高质量单卡、易伤和稳健防御过渡。\\n当前要务：优先精简牌库，尽早处理低质量基础牌；先补过牌、能量、稳定防御，再谈慢速终局\\n已..."
+        }
+      ]
+    }
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "loop_name": "auto_loop_20260416_010812",
+  "loop_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260416_010812",
+  "outcome_dashboard_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260416_010812\\eval_report\\combat_outcome_dashboard",
+  "started_at": "2026-04-16T01:08:12",
+  "iterations_limit": 8,
+  "train_every": 2,
+  "combat_mode": "hybrid",
+  "policy_kind": "linear",
+  "promote_policy": false,
+  "runs": [
+    {
+      "iteration": 1,
+      "run_name": "run_0001_20260416_010812",
+      "return_code": 2,
+      "finished_at": "2026-04-16T01:11:09",
+      "summary": {
+        "summary_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260416_010812\\live_training_runs\\run_0001_20260416_010812\\run_summary.json",
+        "autoplay_return_code": 0,
+        "capture_file_count": 24,
+        "transition_rows": 22,
+        "complete_encounters": 1,
+        "teacher_labels": 21,
+        "teacher_match_rate": 0.190476,
+        "rl_sample_rows": 46,
+        "high_disagreement_items": null,
+        "high_disagreement_queue": null
+      }
+    },
+    {
+      "iteration": 2,
+      "run_name": "run_0002_20260416_011110",
+      "return_code": 2,
+      "finished_at": "2026-04-16T01:13:59",
+      "summary": {
+        "summary_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260416_010812\\live_training_runs\\run_0002_20260416_011110\\run_summary.json",
+        "autoplay_return_code": 0,
+        "capture_file_count": 55,
+        "transition_rows": 54,
+        "complete_encounters": 1,
+        "teacher_labels": 52,
+        "teacher_match_rate": 0.5,
+        "rl_sample_rows": 100,
+        "high_disagreement_items": null,
+        "high_disagreement_queue": null
+      }
+    },
+    {
+      "iteration": 3,
+      "run_name": "run_0003_20260416_011410",
+      "return_code": 2,
+      "finished_at": "2026-04-16T01:16:24",
+      "summary": {
+        "summary_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260416_010812\\live_training_runs\\run_0003_20260416_011410\\run_summary.json",
+        "autoplay_return_code": 0,
+        "capture_file_count": 21,
+        "transition_rows": 20,
+        "complete_encounters": 1,
+        "teacher_labels": 20,
+        "teacher_match_rate": 0.35,
+        "rl_sample_rows": 120,
+        "high_disagreement_items": null,
+        "high_disagreement_queue": null
+      }
+    },
+    {
+      "iteration": 4,
+      "run_name": "run_0004_20260416_011625",
+      "return_code": 0,
+      "finished_at": "2026-04-16T01:19:22",
+      "summary": {
+        "summary_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260416_010812\\live_training_runs\\run_0004_20260416_011625\\run_summary.json",
+        "autoplay_return_code": 0,
+        "capture_file_count": 40,
+        "transition_rows": 37,
+        "complete_encounters": 1,
+        "teacher_labels": 37,
+        "teacher_match_rate": 0.432432,
+        "rl_sample_rows": 159,
+        "high_disagreement_items": 34,
+        "high_disagreement_queue": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\queue\\combat_high_disagreement_review_queue\\latest_queue.json"
+      }
+    },
+    {
+      "iteration": 5,
+      "run_name": "run_0005_20260416_011946",
+      "return_code": 0,
+      "finished_at": "2026-04-16T01:22:46",
+      "summary": {
+        "summary_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260416_010812\\live_training_runs\\run_0005_20260416_011946\\run_summary.json",
+        "autoplay_return_code": 0,
+        "capture_file_count": 46,
+        "transition_rows": 45,
+        "complete_encounters": 1,
+        "teacher_labels": 45,
+        "teacher_match_rate": 0.511111,
+        "rl_sample_rows": 204,
+        "high_disagreement_items": 40,
+        "high_disagreement_queue": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\queue\\combat_high_disagreement_review_queue\\latest_queue.json"
+      }
+    }
+  ],
+  "refresh_runs": [
+    {
+      "after_iteration": 2,
+      "return_code": 1,
+      "finished_at": "2026-04-16T01:14:09",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\refresh_combat_rl_pipeline.py --dataset-profile hybrid --policy-kind linear"
+    },
+    {
+      "after_iteration": 4,
+      "return_code": 0,
+      "finished_at": "2026-04-16T01:19:45",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\refresh_combat_rl_pipeline.py --dataset-profile hybrid --policy-kind linear"
+    }
+  ],
+  "outcome_dashboard": {
+    "output_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260416_010812\\eval_report\\combat_outcome_dashboard",
+    "svg_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260416_010812\\eval_report\\combat_outcome_dashboard\\latest.svg",
+    "html_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260416_010812\\eval_report\\combat_outcome_dashboard\\index.html",
+    "return_code": 0
+  },
+  "updated_at": "2026-04-16T01:22:47"
+}

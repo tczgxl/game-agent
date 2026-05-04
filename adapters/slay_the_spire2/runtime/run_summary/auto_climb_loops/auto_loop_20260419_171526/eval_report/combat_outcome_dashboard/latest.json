@@ -1,0 +1,128 @@
+{
+  "generated_at": "2026-04-19T17:18:33",
+  "title": "STS2 Auto Climb Outcome Dashboard - auto_loop_20260419_171526",
+  "input_files": [
+    "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260419_171526\\live_training_runs\\run_0001_20260419_171526\\artifacts\\combat_transition_dataset.jsonl"
+  ],
+  "source_database": null,
+  "overall": {
+    "samples": 8,
+    "encounters": 3,
+    "win": 3,
+    "loss": 0,
+    "truncated": 5,
+    "win_rate": 0.375,
+    "loss_rate": 0.0,
+    "truncated_rate": 0.625,
+    "encounter_rows": [
+      {
+        "name": "小啃兽",
+        "samples": 4,
+        "win": 1,
+        "loss": 0,
+        "truncated": 3,
+        "win_rate": 0.25,
+        "loss_rate": 0.0,
+        "truncated_rate": 0.75
+      },
+      {
+        "name": "缩小甲虫",
+        "samples": 3,
+        "win": 1,
+        "loss": 0,
+        "truncated": 2,
+        "win_rate": 0.333333,
+        "loss_rate": 0.0,
+        "truncated_rate": 0.666667
+      },
+      {
+        "name": "树叶史莱姆（中） + 树叶史莱姆（小） + 树枝史莱姆（小）",
+        "samples": 1,
+        "win": 1,
+        "loss": 0,
+        "truncated": 0,
+        "win_rate": 1.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 0.0
+      }
+    ]
+  },
+  "tiers": {
+    "weak": {
+      "samples": 1,
+      "encounters": 1,
+      "win": 1,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 1.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": [
+        {
+          "name": "树叶史莱姆（中） + 树叶史莱姆（小） + 树枝史莱姆（小）",
+          "samples": 1,
+          "win": 1,
+          "loss": 0,
+          "truncated": 0,
+          "win_rate": 1.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 0.0
+        }
+      ]
+    },
+    "normal": {
+      "samples": 7,
+      "encounters": 2,
+      "win": 2,
+      "loss": 0,
+      "truncated": 5,
+      "win_rate": 0.285714,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.714286,
+      "encounter_rows": [
+        {
+          "name": "小啃兽",
+          "samples": 4,
+          "win": 1,
+          "loss": 0,
+          "truncated": 3,
+          "win_rate": 0.25,
+          "loss_rate": 0.0,
+          "truncated_rate": 0.75
+        },
+        {
+          "name": "缩小甲虫",
+          "samples": 3,
+          "win": 1,
+          "loss": 0,
+          "truncated": 2,
+          "win_rate": 0.333333,
+          "loss_rate": 0.0,
+          "truncated_rate": 0.666667
+        }
+      ]
+    },
+    "elite": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    },
+    "boss": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    }
+  }
+}

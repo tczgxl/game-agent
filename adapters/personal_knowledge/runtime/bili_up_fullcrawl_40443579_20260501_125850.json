@@ -1,0 +1,257 @@
+{
+  "status": "ok",
+  "up_name": "?????",
+  "up_mid": 40443579,
+  "video_total_discovered": 35,
+  "saved_count": 35,
+  "skipped_count": 0,
+  "saved_items": [
+    {
+      "url": "https://www.bilibili.com/video/BV1m59DBWEWr",
+      "title": "写作训练：如何避免概念混乱",
+      "subtitle_status": "missing",
+      "char_count": 344,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125855_BiliUP-写作训练-如何避免概念混乱.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV11UdpB5EPS",
+      "title": "第7课，结构视角3 by李博闻",
+      "subtitle_status": "fetched",
+      "char_count": 18215,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\applied_life\\communication\\20260501_125857_BiliUP-第7课-结构视角3-by李博闻.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1SHAAz2ET2",
+      "title": "第7课，结构视角2 by李博闻",
+      "subtitle_status": "missing",
+      "char_count": 346,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125858_BiliUP-第7课-结构视角2-by李博闻.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1tFN5z7EqN",
+      "title": "第7课，结构视角1 by李博闻",
+      "subtitle_status": "fetched",
+      "char_count": 14949,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125859_BiliUP-第7课-结构视角1-by李博闻.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1ZN6KByEyx",
+      "title": "认知与财富自由：“自由”的九种理解 by李博闻",
+      "subtitle_status": "fetched",
+      "char_count": 15442,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125900_BiliUP-认知与财富自由-自由-的九种理解-by李博闻.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1WfrfBGEro",
+      "title": "年青人：我命由我不由天？人生机制问题探究 by李博闻",
+      "subtitle_status": "missing",
+      "char_count": 357,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125901_BiliUP-年青人-我命由我不由天-人生机制问题探究-by李博闻.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1bXiTBoEYU",
+      "title": "课外训练：问题意识，思维方法，示范思维五步法",
+      "subtitle_status": "missing",
+      "char_count": 353,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125902_BiliUP-课外训练-问题意识-思维方法-示范思维五步法.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1wEShBLEVK",
+      "title": "第6课，自我一致性模型：实践篇 by李博闻",
+      "subtitle_status": "fetched",
+      "char_count": 12928,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125904_BiliUP-第6课-自我一致性模型-实践篇-by李博闻.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1YECKB2EDf",
+      "title": "批判性写作，第2次作业点评",
+      "subtitle_status": "fetched",
+      "char_count": 18213,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_sensibility\\literature\\20260501_125905_BiliUP-批判性写作-第2次作业点评.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Vu15BkEkA",
+      "title": "第5课，自我一致性模型：理论篇     by李博闻",
+      "subtitle_status": "fetched",
+      "char_count": 18221,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_sensibility\\psychology\\20260501_125907_BiliUP-第5课-自我一致性模型-理论篇-by李博闻.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1ERspz3EcB",
+      "title": "批判性思维，教学专题预告：“魔镜夺取”计划",
+      "subtitle_status": "missing",
+      "char_count": 352,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125908_BiliUP-批判性思维-教学专题预告-魔镜夺取-计划.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV18WW2zdEvY",
+      "title": "第4课，《批判性思维（第四版）》第3章 复杂世界中的自我理解",
+      "subtitle_status": "fetched",
+      "char_count": 18230,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\social_science\\economics\\20260501_125910_BiliUP-第4课-批判性思维-第四版-第3章-复杂世界中的自我理解.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1jN4bzoErx",
+      "title": "批判性写作，第1次作业点评",
+      "subtitle_status": "fetched",
+      "char_count": 10641,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125911_BiliUP-批判性写作-第1次作业点评.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV15bxyzaEVb",
+      "title": "《批判性思维（第四版）》课外练习：我们如何思维",
+      "subtitle_status": "missing",
+      "char_count": 354,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125912_BiliUP-批判性思维-第四版-课外练习-我们如何思维.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1KFH4z9Eg5",
+      "title": "第3课，《批判性思维（第四版）》第2章 认识你自己",
+      "subtitle_status": "fetched",
+      "char_count": 18225,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125914_BiliUP-第3课-批判性思维-第四版-第2章-认识你自己.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1aNpazUEMQ",
+      "title": "第2课，《批判性思维（第四版）》第1章 成为公正的思考者 by李博闻",
+      "subtitle_status": "fetched",
+      "char_count": 18234,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125915_BiliUP-第2课-批判性思维-第四版-第1章-成为公正的思考者-by李博闻.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1MEY3z1E4h",
+      "title": "第1课，《批判性思维（第四版）》绪论 不含充电 by李博闻",
+      "subtitle_status": "fetched",
+      "char_count": 15783,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\science\\physics\\20260501_125917_BiliUP-第1课-批判性思维-第四版-绪论-不含充电-by李博闻.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1QyaYzVE5Z",
+      "title": "第1课，《批判性思维（第四版）》绪论     by李博闻",
+      "subtitle_status": "missing",
+      "char_count": 355,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125918_BiliUP-第1课-批判性思维-第四版-绪论-by李博闻.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1fXYQzCE2u",
+      "title": "鉴定：未明子“主义主义”背后的观念    by李博闻",
+      "subtitle_status": "fetched",
+      "char_count": 8487,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\applied_life\\communication\\20260501_125919_BiliUP-鉴定-未明子-主义主义-背后的观念-by李博闻.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1J7b6zNEsC",
+      "title": "谈话判断对方认知层次：原理与实践  by李博闻",
+      "subtitle_status": "fetched",
+      "char_count": 7639,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_sensibility\\arts_media\\20260501_125920_BiliUP-谈话判断对方认知层次-原理与实践-by李博闻.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1u58ozNEq5",
+      "title": "李博闻：我读过哪些书？（充电会员专属）",
+      "subtitle_status": "missing",
+      "char_count": 350,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125921_BiliUP-李博闻-我读过哪些书-充电会员专属.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Q8uUzbEsn",
+      "title": "批判性思维·辩论练习（第1集）",
+      "subtitle_status": "fetched",
+      "char_count": 3795,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\social_science\\politics_law\\20260501_125922_BiliUP-批判性思维-辩论练习-第1集.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1nHLUz4Etz",
+      "title": "批判性思维练习题：冲突的证据，怎么办",
+      "subtitle_status": "fetched",
+      "char_count": 3673,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125924_BiliUP-批判性思维练习题-冲突的证据-怎么办.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1pWjPz3E9p",
+      "title": "批判性思维入门：分析句子“怎么不找找自己问题”",
+      "subtitle_status": "fetched",
+      "char_count": 2829,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125925_BiliUP-批判性思维入门-分析句子-怎么不找找自己问题.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1FPoWYmE5P",
+      "title": "家长为什么要培养青少年批判性思维--应对内卷化和智能时代的创造力危机（面向家长）",
+      "subtitle_status": "missing",
+      "char_count": 371,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125926_BiliUP-家长为什么要培养青少年批判性思维--应对内卷化和智能时代的创造力危机-面向家长.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Zu411W74r",
+      "title": "男子150分钟跳绳，南京理工大学校庆活动，经管院”我爱我须行 七秩迎校庆“",
+      "subtitle_status": "fetched",
+      "char_count": 419,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125927_BiliUP-男子150分钟跳绳-南京理工大学校庆活动-经管院-我爱我须行-七秩迎校庆.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV13y4y1d7Bi",
+      "title": "男子150分钟跳绳，兔年大年初一，23593圈，消耗1459千卡",
+      "subtitle_status": "fetched",
+      "char_count": 401,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125928_BiliUP-男子150分钟跳绳-兔年大年初一-23593圈-消耗1459千卡.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1CV4y1w7iV",
+      "title": "男子150分钟跳绳，向35岁打满全场补时加时的梅西致意，23786圈，消耗1347千卡",
+      "subtitle_status": "missing",
+      "char_count": 374,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125929_BiliUP-男子150分钟跳绳-向35岁打满全场补时加时的梅西致意-23786圈-消耗1347.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Qf4y1d7fJ",
+      "title": "石家庄体检纪念，男子150分钟跳绳，24015圈，1359千卡，7月10日",
+      "subtitle_status": "missing",
+      "char_count": 368,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125930_BiliUP-石家庄体检纪念-男子150分钟跳绳-24015圈-1359千卡-7月10日.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1tr4y187r4",
+      "title": "男子150分钟跳绳，五四青年节&南京理工抗疫封校纪念，南理工经管院“运动积分赛”",
+      "subtitle_status": "missing",
+      "char_count": 371,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125931_BiliUP-男子150分钟跳绳-五四青年节-南京理工抗疫封校纪念-南理工经管院-运动积分赛.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1kq4y1h7pt",
+      "title": "克罗地亚狂想曲~2022年生日纪念",
+      "subtitle_status": "missing",
+      "char_count": 348,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125932_BiliUP-克罗地亚狂想曲-2022年生日纪念.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1s34y1U7SE",
+      "title": "g小调巴赫，《十二平均律》",
+      "subtitle_status": "missing",
+      "char_count": 344,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125933_BiliUP-g小调巴赫-十二平均律.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1xX4y137UW",
+      "title": "钢铁洪流进行曲~黎明踏浪春申君2021年春季开学纪念",
+      "subtitle_status": "missing",
+      "char_count": 357,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125934_BiliUP-钢铁洪流进行曲-黎明踏浪春申君2021年春季开学纪念.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1Je411s7HA",
+      "title": "舒伯特《小夜曲》，不能返校的沉重心情",
+      "subtitle_status": "missing",
+      "char_count": 349,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125935_BiliUP-舒伯特-小夜曲-不能返校的沉重心情.md"
+    },
+    {
+      "url": "https://www.bilibili.com/video/BV1EE411e77n",
+      "title": "贝多芬月光1钢琴演奏-南理工李博闻",
+      "subtitle_status": "missing",
+      "char_count": 348,
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\liberal_rational\\philosophy\\20260501_125935_BiliUP-贝多芬月光1钢琴演奏-南理工李博闻.md"
+    }
+  ],
+  "skipped_items": [],
+  "generated_at": "2026-05-01 12:59:36"
+}

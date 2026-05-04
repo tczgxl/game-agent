@@ -1,0 +1,26 @@
+{
+  "local_http": {
+    "description": "当前 STS2 mod 的旧版本地 API 端口 HTTP 后端。",
+    "backend": "http_api",
+    "mode": "mod_http",
+    "base_url": "http://127.0.0.1:8080",
+    "run_smoke": false,
+    "run_reuse_smoke": false
+  },
+  "godot_proxy": {
+    "description": "通过兼容代理转发的 Godot 上游后端，代理本身已实现适配器 HTTP 协议。",
+    "backend": "godot_upstream",
+    "mode": "compat_proxy",
+    "base_url": "http://127.0.0.1:18080",
+    "run_smoke": false,
+    "run_reuse_smoke": false
+  },
+  "godot_direct": {
+    "description": "长期稳定路径：直接连接 Godot full-run HTTP，并在本地完成适配器映射。",
+    "backend": "godot_upstream",
+    "mode": "native_full_run",
+    "base_url": "http://127.0.0.1:15526",
+    "run_smoke": true,
+    "run_reuse_smoke": true
+  }
+}

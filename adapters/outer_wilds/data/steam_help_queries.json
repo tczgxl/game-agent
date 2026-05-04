@@ -1,0 +1,22 @@
+[
+  {"query": "stuck", "tags": ["help", "generic"]},
+  {"query": "help no spoilers", "tags": ["help", "no_spoiler"]},
+  {"query": "what now", "tags": ["help", "where_next"]},
+  {"query": "where am i", "tags": ["help", "location"]},
+  {"query": "how do i", "tags": ["help", "mechanic"]},
+  {"query": "can't get", "tags": ["help", "route_block"]},
+  {"query": "no idea what to do", "tags": ["help", "where_next"]},
+  {"query": "quantum moon stuck", "tags": ["mainline", "quantum"]},
+  {"query": "ash twin project stuck", "tags": ["mainline", "atp"]},
+  {"query": "vessel route", "tags": ["mainline", "vessel"]},
+  {"query": "high energy lab", "tags": ["mainline", "hel"]},
+  {"query": "black hole forge", "tags": ["mainline", "bhf"]},
+  {"query": "echoes of the eye stuck", "tags": ["dlc", "generic"]},
+  {"query": "starlit cove stuck", "tags": ["dlc", "starlit_cove"]},
+  {"query": "endless canyon stuck", "tags": ["dlc", "endless_canyon"]},
+  {"query": "shrouded woodland stuck", "tags": ["dlc", "shrouded_woodland"]},
+  {"query": "the well", "tags": ["dlc", "well"]},
+  {"query": "artifact", "tags": ["dlc", "artifact"]},
+  {"query": "dream world", "tags": ["dlc", "dream"]},
+  {"query": "signalscope", "tags": ["tools", "signalscope"]}
+]

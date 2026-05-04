@@ -1,0 +1,119 @@
+{
+  "schema_version": "combat_benchmark_v1",
+  "benchmark_name": "champ_setup_window__champ__turn_4__smoke_champ_setup_window",
+  "benchmark_tag": "champ_setup_window",
+  "source": {
+    "type": "fast_decision_smoke_seed",
+    "smoke_case": "combat_champ_setup_window_prefers_power",
+    "mode": "synthetic"
+  },
+  "identity": {
+    "screen": "COMBAT",
+    "turn": 4,
+    "character_id": "IRONCLAD",
+    "player_hp": 61,
+    "player_block": 0,
+    "player_energy": 1,
+    "enemy_count": 1,
+    "encounter_signature": "Champ"
+  },
+  "encounter_profile": {
+    "profile_id": "champ_setup_window",
+    "display_name": "Champ Setup Window",
+    "active_tags": [
+      "champ_setup_window"
+    ],
+    "source": "smoke_case_seed"
+  },
+  "state": {
+    "screen": "COMBAT",
+    "turn": 4,
+    "run": {
+      "character_id": "ironclad",
+      "character_name": "Ironclad",
+      "current_hp": 61,
+      "max_hp": 80,
+      "gold": 401,
+      "floor": 49,
+      "relics": [],
+      "deck": [
+        {
+          "name": "Inflame"
+        },
+        {
+          "name": "Strike"
+        }
+      ]
+    },
+    "combat": {
+      "player": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "energy": 1,
+        "block": 0
+      },
+      "enemies": [
+        {
+          "index": 0,
+          "name": "Champ",
+          "current_hp": 205,
+          "max_hp": 420,
+          "is_alive": true,
+          "is_hittable": true,
+          "intents": [
+            {
+              "intent_type": "BUFF",
+              "label": "Taunt",
+              "total_damage": 0
+            }
+          ]
+        }
+      ],
+      "hand": [
+        {
+          "index": 0,
+          "name": "Inflame",
+          "card_type": "Power",
+          "description": "Gain 2 Strength.",
+          "energy_cost": 1,
+          "playable": true,
+          "requires_target": false
+        },
+        {
+          "index": 1,
+          "name": "Strike",
+          "card_type": "Attack",
+          "description": "Deal 6 damage.",
+          "energy_cost": 1,
+          "playable": true,
+          "requires_target": true,
+          "valid_target_indices": [
+            0
+          ]
+        }
+      ]
+    },
+    "available_actions": [
+      "play_card",
+      "end_turn"
+    ]
+  },
+  "expected_action": {
+    "action_name": "play_card",
+    "candidate_id": "play_card|0|-",
+    "card_name": "Inflame",
+    "card_index": 0,
+    "target_name": "",
+    "target_index": null,
+    "confidence": 1.0,
+    "decision_tags": [
+      "play_card",
+      "power_setup",
+      "champ_setup_window"
+    ]
+  },
+  "notes": {
+    "label_quality": "synthetic_smoke_case",
+    "summary": "Synthetic encounter-specific benchmark seeded from the Champ setup-window smoke case."
+  }
+}

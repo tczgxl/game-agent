@@ -1,0 +1,9 @@
+{
+    "task_name":  "OW_STS2_OvernightRefresh_Continuous",
+    "created_at":  "2026-04-16 23:49:00",
+    "start_time":  "23:49",
+    "repeat_minutes":  30,
+    "duration":  "",
+    "task_command":  "powershell.exe -NoProfile -ExecutionPolicy Bypass -File C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\run_overnight_refresh.ps1 -RepoRoot C:\\Users\\Fog\\Desktop\\ow",
+    "log_path":  "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\overnight_refresh\\scheduled_refresh.log"
+}

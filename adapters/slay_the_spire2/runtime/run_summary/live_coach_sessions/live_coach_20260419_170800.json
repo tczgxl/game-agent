@@ -1,0 +1,15 @@
+﻿{
+  "version": 1,
+  "session_id": "live_coach_20260419_170800",
+  "started_at": "2026-04-19T17:08:00",
+  "updated_at": "2026-04-19T17:08:00",
+  "settings": {
+    "poll_seconds": 0.3,
+    "only_combat": false,
+    "auto_capture": true,
+    "capture_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured\\live_training_runs\\run_0001_20260419_170758"
+  },
+  "transitions": [],
+  "overrides": [],
+  "latest_actionable_scene": null
+}

@@ -1,0 +1,22 @@
+﻿{
+    "started_at":  "2026-04-21 20:49:04",
+    "mode":  "fast",
+    "reason":  "reuse_transition_and_teacher",
+    "log_path":  "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\overnight_refresh\\scheduled_refresh.log",
+    "transition_turn_signal_coverage":  {
+                                            "exists":  true,
+                                            "total":  735,
+                                            "hit":  735,
+                                            "ratio":  1
+                                        },
+    "teacher_turn_signal_coverage":  {
+                                         "exists":  true,
+                                         "total":  710,
+                                         "hit":  710,
+                                         "ratio":  1
+                                     },
+    "min_coverage_for_fast_mode":  0.95,
+    "exit_code":  null,
+    "elapsed_seconds":  null,
+    "completed_at":  null
+}

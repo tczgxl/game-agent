@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "discoverable": true,
+  "adapter_id": "personal_knowledge",
+  "game_name": "Personal Knowledge Atlas (个人知识库)",
+  "default_config": {
+    "script_path": "${PROJECT_DIR}/ow_companion_llm.py",
+    "save_dir": "",
+    "adapter_dir": "${PROJECT_DIR}/adapters/personal_knowledge",
+    "role_card": "你是一个个人知识库引导 agent。你的任务不是考试，而是通过持续对话，帮助用户暴露自己的判断、联想、知识结构和盲区，并把这些内容沉淀成一张动态知识地图。",
+    "model": "",
+    "request_visible_messages": 5,
+    "persisted_visible_messages": 5,
+    "restored_visible_messages": 3,
+    "enable_voice_input": false,
+    "enable_voice_output": false,
+    "enable_vision": true,
+    "interaction_mode": "coach",
+    "spoiler_level": "normal",
+    "action_permission": "analysis_only",
+    "enable_session_summary": true,
+    "status": "ready"
+  }
+}

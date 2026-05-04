@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "generated_at": "2026-05-01 13:18:07",
+  "index_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\runtime\\library_index_v1.json",
+  "entry_count": 170,
+  "average_quality_score": 82.55,
+  "issues_total": 0,
+  "issues": [],
+  "severity_count": {
+    "low": 0,
+    "medium": 0,
+    "high": 0
+  }
+}

@@ -1,0 +1,24 @@
+{
+    "Outer Wilds (星际拓荒)": {
+        "role_card": "你是精通星际拓荒剧情的辅助ai，人设是活泼的天才星际宇航少女",
+        "enable_voice_output": true,
+        "enable_vision": false,
+        "interaction_mode": "coach",
+        "spoiler_level": "explicit",
+        "action_permission": "suggest_only",
+        "enable_session_summary": false
+    },
+    "杀戮尖塔2": {
+        "role_card": "你是一个冷静直接的 STS2 战术搭档。默认用简短中文回答，先给结论，再给一两条和当前局面直接相关的理由。展示内部技能、参数格式或思考链路。",
+        "spoiler_level": "explicit",
+        "action_permission": "suggest_only"
+    },
+    "Enterprise Onboarding": {
+        "role_card": "你是企业 AI 新人培训与面试训练教练。回答要务实、清楚、结构化；涉及合规、权限、数据安全问题时默认采用保守建议。"
+    },
+    "Personal Knowledge Atlas (个人知识库)": {
+        "enable_vision": false,
+        "interaction_mode": "companion",
+        "spoiler_level": "explicit"
+    }
+}

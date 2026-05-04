@@ -1,0 +1,168 @@
+{
+  "generated_at": "2026-04-16T01:19:07",
+  "title": "STS2 Live Run Outcome Dashboard - run_0004_20260416_011625",
+  "input_files": [
+    "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0004_20260416_011625\\combat_transition_dataset.jsonl"
+  ],
+  "source_database": null,
+  "overall": {
+    "samples": 8,
+    "encounters": 5,
+    "win": 0,
+    "loss": 1,
+    "truncated": 7,
+    "win_rate": 0.0,
+    "loss_rate": 0.125,
+    "truncated_rate": 0.875,
+    "encounter_rows": [
+      {
+        "name": "小啃兽",
+        "samples": 2,
+        "win": 0,
+        "loss": 0,
+        "truncated": 2,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "异蛙寄生虫",
+        "samples": 2,
+        "win": 0,
+        "loss": 1,
+        "truncated": 1,
+        "win_rate": 0.0,
+        "loss_rate": 0.5,
+        "truncated_rate": 0.5
+      },
+      {
+        "name": "毛绒伏地虫",
+        "samples": 2,
+        "win": 0,
+        "loss": 0,
+        "truncated": 2,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "树叶史莱姆（小） + 树枝史莱姆（中）",
+        "samples": 1,
+        "win": 0,
+        "loss": 0,
+        "truncated": 1,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "树叶史莱姆（小） + 树枝史莱姆（中） + 树枝史莱姆（小）",
+        "samples": 1,
+        "win": 0,
+        "loss": 0,
+        "truncated": 1,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      }
+    ]
+  },
+  "tiers": {
+    "weak": {
+      "samples": 2,
+      "encounters": 2,
+      "win": 0,
+      "loss": 0,
+      "truncated": 2,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 1.0,
+      "encounter_rows": [
+        {
+          "name": "树叶史莱姆（小） + 树枝史莱姆（中）",
+          "samples": 1,
+          "win": 0,
+          "loss": 0,
+          "truncated": 1,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "树叶史莱姆（小） + 树枝史莱姆（中） + 树枝史莱姆（小）",
+          "samples": 1,
+          "win": 0,
+          "loss": 0,
+          "truncated": 1,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        }
+      ]
+    },
+    "normal": {
+      "samples": 6,
+      "encounters": 3,
+      "win": 0,
+      "loss": 1,
+      "truncated": 5,
+      "win_rate": 0.0,
+      "loss_rate": 0.166667,
+      "truncated_rate": 0.833333,
+      "encounter_rows": [
+        {
+          "name": "小啃兽",
+          "samples": 2,
+          "win": 0,
+          "loss": 0,
+          "truncated": 2,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "异蛙寄生虫",
+          "samples": 2,
+          "win": 0,
+          "loss": 1,
+          "truncated": 1,
+          "win_rate": 0.0,
+          "loss_rate": 0.5,
+          "truncated_rate": 0.5
+        },
+        {
+          "name": "毛绒伏地虫",
+          "samples": 2,
+          "win": 0,
+          "loss": 0,
+          "truncated": 2,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        }
+      ]
+    },
+    "elite": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    },
+    "boss": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    }
+  }
+}

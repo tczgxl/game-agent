@@ -1,0 +1,341 @@
+{
+  "dataset": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\tmp_holdout_benchmarks.jsonl",
+  "policy": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\combat_mlp_ranker_policy_candidate_live_bias_20260416_2344.json",
+  "policy_name": "combat_mlp_ranker_v1",
+  "policy_type": "mlp_candidate_ranker",
+  "rows": 33,
+  "evaluated": 33,
+  "correct": 25,
+  "accuracy": 0.757576,
+  "top3_accuracy": 0.969697,
+  "pairwise_accuracy": 0.819149,
+  "avg_regret_weighted_error": 1.509091,
+  "skipped": 0,
+  "invalid_scores": 0,
+  "expected_action_distribution": {
+    "play_card": 32,
+    "end_turn": 1
+  },
+  "predicted_action_distribution": {
+    "play_card": 32,
+    "end_turn": 1
+  },
+  "accuracy_by_expected_action": [
+    {
+      "key": "play_card",
+      "correct": 24,
+      "total": 32,
+      "accuracy": 0.75
+    }
+  ],
+  "accuracy_by_encounter_signature": [
+    {
+      "key": "unknown",
+      "correct": 25,
+      "total": 33,
+      "accuracy": 0.757576
+    }
+  ],
+  "accuracy_by_turn_intent_class": [
+    {
+      "key": "output_mid_loss",
+      "correct": 25,
+      "total": 33,
+      "accuracy": 0.757576
+    }
+  ],
+  "accuracy_by_capture_tag": [
+    {
+      "key": "no_tag",
+      "correct": 25,
+      "total": 33,
+      "accuracy": 0.757576
+    }
+  ],
+  "action_confusion": [
+    {
+      "expected_action": "play_card",
+      "predicted_action": "play_card",
+      "count": 32
+    },
+    {
+      "expected_action": "end_turn",
+      "predicted_action": "end_turn",
+      "count": 1
+    }
+  ],
+  "top_mistakes": [
+    {
+      "scenario_name": "draw_cycle_蟾蜍蝌蚪_蟾蜍蝌蚪_turn_3_c6913cce_0",
+      "expected_candidate_id": "play_card|0|1",
+      "predicted_candidate_id": "play_card|0|0",
+      "expected_label": "play_card|0|1",
+      "predicted_label": "play_card|0|0",
+      "encounter_signature": "unknown",
+      "tags": [],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.18575594205842652
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|0|0",
+          "label": "剑柄打击",
+          "action_name": "play_card",
+          "score": -2.51581
+        },
+        {
+          "candidate_id": "play_card|2|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": -2.51581
+        },
+        {
+          "candidate_id": "play_card|0|1",
+          "label": "剑柄打击",
+          "action_name": "play_card",
+          "score": -2.70796
+        }
+      ]
+    },
+    {
+      "scenario_name": "general_play_树叶史莱姆_中_树叶史莱姆_小_树枝史莱姆_小_turn_1_152c3c71_0",
+      "expected_candidate_id": "play_card|2|0",
+      "predicted_candidate_id": "play_card|2|2",
+      "expected_label": "play_card|2|0",
+      "predicted_label": "play_card|2|2",
+      "encounter_signature": "unknown",
+      "tags": [],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.2674093782205859
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|2|2",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 1.45397
+        },
+        {
+          "candidate_id": "play_card|2|1",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 1.40421
+        },
+        {
+          "candidate_id": "play_card|2|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 1.21724
+        }
+      ]
+    },
+    {
+      "scenario_name": "general_play_蟾蜍蝌蚪_蟾蜍蝌蚪_turn_1_ef0ae732_0",
+      "expected_candidate_id": "play_card|1|1",
+      "predicted_candidate_id": "play_card|1|0",
+      "expected_label": "play_card|1|1",
+      "predicted_label": "play_card|1|0",
+      "encounter_signature": "unknown",
+      "tags": [],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.2588680874300159
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|1|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 1.61729
+        },
+        {
+          "candidate_id": "play_card|4|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 1.61729
+        },
+        {
+          "candidate_id": "play_card|1|1",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 1.16484
+        }
+      ]
+    },
+    {
+      "scenario_name": "loop_setup_啃咬机_turn_3_e755ca80_0",
+      "expected_candidate_id": "play_card|1|-",
+      "predicted_candidate_id": "play_card|0|0",
+      "expected_label": "play_card|1|None",
+      "predicted_label": "play_card|0|0",
+      "encounter_signature": "unknown",
+      "tags": [],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.44645521530316723
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|0|0",
+          "label": "痛击",
+          "action_name": "play_card",
+          "score": -2.9906
+        },
+        {
+          "candidate_id": "play_card|1|-",
+          "label": "无惧疼痛",
+          "action_name": "play_card",
+          "score": -3.57004
+        },
+        {
+          "candidate_id": "play_card|2|-",
+          "label": "防御",
+          "action_name": "play_card",
+          "score": -3.57004
+        }
+      ]
+    },
+    {
+      "scenario_name": "loop_setup_地道虫_盛碗虫_丝_turn_2_9c5d9b00_0",
+      "expected_candidate_id": "play_card|4|-",
+      "predicted_candidate_id": "play_card|0|0",
+      "expected_label": "play_card|4|None",
+      "predicted_label": "play_card|0|0",
+      "encounter_signature": "unknown",
+      "tags": [],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.247053312938368
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|0|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 1.64669
+        },
+        {
+          "candidate_id": "play_card|3|0",
+          "label": "狂宴",
+          "action_name": "play_card",
+          "score": 1.64669
+        },
+        {
+          "candidate_id": "play_card|0|1",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 1.14016
+        }
+      ]
+    },
+    {
+      "scenario_name": "turn_commit_噬尸蛞蝓_噬尸蛞蝓_turn_1_365f9fd2_0",
+      "expected_candidate_id": "play_card|0|-",
+      "predicted_candidate_id": "play_card|1|1",
+      "expected_label": "play_card|0|None",
+      "predicted_label": "play_card|1|1",
+      "encounter_signature": "unknown",
+      "tags": [],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.2577264833998789
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|1|1",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": -0.19589
+        },
+        {
+          "candidate_id": "play_card|0|-",
+          "label": "旋风斩",
+          "action_name": "play_card",
+          "score": -0.2714
+        },
+        {
+          "candidate_id": "play_card|1|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": -0.30661
+        }
+      ]
+    },
+    {
+      "scenario_name": "turn_commit_蟾蜍蝌蚪_蟾蜍蝌蚪_turn_1_a3b871fa_0",
+      "expected_candidate_id": "play_card|2|1",
+      "predicted_candidate_id": "play_card|2|0",
+      "expected_label": "play_card|2|1",
+      "predicted_label": "play_card|2|0",
+      "encounter_signature": "unknown",
+      "tags": [],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.3377060200186237
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|2|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": -1.32002
+        },
+        {
+          "candidate_id": "play_card|2|1",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": -1.39543
+        },
+        {
+          "candidate_id": "play_card|1|-",
+          "label": "防御",
+          "action_name": "play_card",
+          "score": -1.52384
+        }
+      ]
+    },
+    {
+      "scenario_name": "turn_commit_蟾蜍蝌蚪_蟾蜍蝌蚪_turn_2_79e4ccb6_0",
+      "expected_candidate_id": "play_card|1|-",
+      "predicted_candidate_id": "play_card|3|0",
+      "expected_label": "play_card|1|None",
+      "predicted_label": "play_card|3|0",
+      "encounter_signature": "unknown",
+      "tags": [],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.2859389958050646
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|3|0",
+          "label": "愤怒",
+          "action_name": "play_card",
+          "score": 1.58946
+        },
+        {
+          "candidate_id": "play_card|1|-",
+          "label": "旋风斩",
+          "action_name": "play_card",
+          "score": 1.16117
+        },
+        {
+          "candidate_id": "play_card|3|1",
+          "label": "愤怒",
+          "action_name": "play_card",
+          "score": 1.03292
+        }
+      ]
+    }
+  ]
+}

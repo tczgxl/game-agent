@@ -1,0 +1,182 @@
+{
+  "compared_at": "2026-04-19T13:21:31.440807+00:00",
+  "labels": {
+    "a": "mlp_candidate",
+    "b": "linear_intent"
+  },
+  "rows": {
+    "dataset_rows": 1047,
+    "evaluated_a": 1047,
+    "evaluated_b": 1047
+  },
+  "headline_metrics": [
+    {
+      "metric": "accuracy",
+      "mlp_candidate": 0.666667,
+      "linear_intent": 0.510984,
+      "delta_b_minus_a": -0.15568300000000002
+    },
+    {
+      "metric": "pairwise_accuracy",
+      "mlp_candidate": 0.88775,
+      "linear_intent": 0.750256,
+      "delta_b_minus_a": -0.137494
+    },
+    {
+      "metric": "top3_accuracy",
+      "mlp_candidate": 0.911175,
+      "linear_intent": 0.836676,
+      "delta_b_minus_a": -0.07449899999999998
+    },
+    {
+      "metric": "avg_regret_weighted_error",
+      "mlp_candidate": 3.314432,
+      "linear_intent": 2.860774,
+      "delta_b_minus_a": -0.4536579999999999
+    }
+  ],
+  "focus_intent_metrics": [
+    {
+      "key": "output_mid_loss",
+      "mlp_candidate": {
+        "accuracy": 0.563636,
+        "total": 550,
+        "correct": 310
+      },
+      "linear_intent": {
+        "accuracy": 0.350909,
+        "total": 550,
+        "correct": 193
+      },
+      "delta_b_minus_a": -0.212727
+    },
+    {
+      "key": "transition_setup",
+      "mlp_candidate": {
+        "accuracy": 0.702857,
+        "total": 175,
+        "correct": 123
+      },
+      "linear_intent": {
+        "accuracy": 0.605714,
+        "total": 175,
+        "correct": 106
+      },
+      "delta_b_minus_a": -0.09714299999999998
+    },
+    {
+      "key": "cycle_setup",
+      "mlp_candidate": {
+        "accuracy": 0.478261,
+        "total": 23,
+        "correct": 11
+      },
+      "linear_intent": {
+        "accuracy": 0.391304,
+        "total": 23,
+        "correct": 9
+      },
+      "delta_b_minus_a": -0.086957
+    },
+    {
+      "key": "output_zero_loss",
+      "mlp_candidate": {
+        "accuracy": 0.845771,
+        "total": 201,
+        "correct": 170
+      },
+      "linear_intent": {
+        "accuracy": 0.756219,
+        "total": 201,
+        "correct": 152
+      },
+      "delta_b_minus_a": -0.08955200000000008
+    }
+  ],
+  "focus_tag_metrics": [
+    {
+      "key": "live_coach",
+      "mlp_candidate": {
+        "accuracy": 0.5,
+        "total": 314,
+        "correct": 157
+      },
+      "linear_intent": {
+        "accuracy": 0.095541,
+        "total": 314,
+        "correct": 30
+      },
+      "delta_b_minus_a": -0.404459
+    },
+    {
+      "key": "piles_present",
+      "mlp_candidate": {
+        "accuracy": 0.317073,
+        "total": 41,
+        "correct": 13
+      },
+      "linear_intent": {
+        "accuracy": 0.02439,
+        "total": 41,
+        "correct": 1
+      },
+      "delta_b_minus_a": -0.29268299999999997
+    },
+    {
+      "key": "pressure_none",
+      "mlp_candidate": {
+        "accuracy": 0.32,
+        "total": 25,
+        "correct": 8
+      },
+      "linear_intent": {
+        "accuracy": 0.16,
+        "total": 25,
+        "correct": 4
+      },
+      "delta_b_minus_a": -0.16
+    },
+    {
+      "key": "pressure_high",
+      "mlp_candidate": {
+        "accuracy": 0.570755,
+        "total": 212,
+        "correct": 121
+      },
+      "linear_intent": {
+        "accuracy": 0.103774,
+        "total": 212,
+        "correct": 22
+      },
+      "delta_b_minus_a": -0.466981
+    },
+    {
+      "key": "multi_enemy",
+      "mlp_candidate": {
+        "accuracy": 0.381944,
+        "total": 144,
+        "correct": 55
+      },
+      "linear_intent": {
+        "accuracy": 0.076389,
+        "total": 144,
+        "correct": 11
+      },
+      "delta_b_minus_a": -0.305555
+    },
+    {
+      "key": "single_enemy",
+      "mlp_candidate": {
+        "accuracy": 0.6,
+        "total": 170,
+        "correct": 102
+      },
+      "linear_intent": {
+        "accuracy": 0.111765,
+        "total": 170,
+        "correct": 19
+      },
+      "delta_b_minus_a": -0.488235
+    }
+  ]
+}

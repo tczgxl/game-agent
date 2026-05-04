@@ -1,0 +1,54 @@
+﻿{
+  "summary": {
+    "transition_rows_scanned": 735,
+    "weak_tags": [
+      "general_play",
+      "draw_cycle",
+      "exhaust_setup",
+      "loop_setup",
+      "turn_commit"
+    ],
+    "removed_stale_files": 18,
+    "output_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\combat_teacher_repair_benchmarks",
+    "eval_report": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_teacher_eval_report.json",
+    "exclude_benchmark_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\combat_benchmarks",
+    "excluded_existing_transition_ids": 28
+  },
+  "counts": {
+    "general_play": {
+      "candidates": 0,
+      "written": 0,
+      "excluded_existing_benchmarks": 0,
+      "failure_encounters": 4,
+      "failure_cases": 4
+    },
+    "draw_cycle": {
+      "candidates": 18,
+      "written": 8,
+      "excluded_existing_benchmarks": 6,
+      "failure_encounters": 4,
+      "failure_cases": 5
+    },
+    "exhaust_setup": {
+      "candidates": 2,
+      "written": 2,
+      "excluded_existing_benchmarks": 10,
+      "failure_encounters": 6,
+      "failure_cases": 6
+    },
+    "loop_setup": {
+      "candidates": 0,
+      "written": 0,
+      "excluded_existing_benchmarks": 8,
+      "failure_encounters": 4,
+      "failure_cases": 4
+    },
+    "turn_commit": {
+      "candidates": 202,
+      "written": 8,
+      "excluded_existing_benchmarks": 5,
+      "failure_encounters": 3,
+      "failure_cases": 5
+    }
+  }
+}

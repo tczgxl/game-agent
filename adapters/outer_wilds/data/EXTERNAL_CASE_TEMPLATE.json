@@ -1,0 +1,31 @@
+[
+  {
+    "source_platform": "steam_discussions",
+    "source_type": "thread",
+    "source_url": "",
+    "source_title": "",
+    "author_name": "",
+    "posted_at": "",
+    "engagement_hint": "",
+    "source_query": [],
+    "source_query_tags": [],
+    "game_scope": "unknown",
+    "raw_user_text": "",
+    "normalized_question": "",
+    "case_type": "where_next",
+    "scene_guess": "",
+    "blocked_point": "",
+    "spoiler_stage": "none",
+    "emotion": "",
+    "is_valid_case": true,
+    "invalid_reason": "",
+    "reply_style_tags": [],
+    "prompt_takeaway": "",
+    "helpful_reply_count": 0,
+    "helpful_reply_examples": [],
+    "notes": "",
+    "tags": [
+      "outer_wilds"
+    ]
+  }
+]

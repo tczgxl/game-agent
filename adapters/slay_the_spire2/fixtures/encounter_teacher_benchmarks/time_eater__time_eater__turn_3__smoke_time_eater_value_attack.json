@@ -1,0 +1,122 @@
+{
+  "schema_version": "combat_benchmark_v1",
+  "benchmark_name": "time_eater__time_eater__turn_3__smoke_time_eater_value_attack",
+  "benchmark_tag": "time_eater",
+  "source": {
+    "type": "fast_decision_smoke_seed",
+    "smoke_case": "combat_time_eater_prefers_single_card_value_attack",
+    "mode": "synthetic"
+  },
+  "identity": {
+    "screen": "COMBAT",
+    "turn": 3,
+    "character_id": "IRONCLAD",
+    "player_hp": 57,
+    "player_block": 0,
+    "player_energy": 2,
+    "enemy_count": 1,
+    "encounter_signature": "Time Eater"
+  },
+  "encounter_profile": {
+    "profile_id": "time_eater",
+    "display_name": "Time Eater",
+    "active_tags": [
+      "time_eater"
+    ],
+    "source": "smoke_case_seed"
+  },
+  "state": {
+    "screen": "COMBAT",
+    "turn": 3,
+    "run": {
+      "character_id": "ironclad",
+      "character_name": "Ironclad",
+      "current_hp": 57,
+      "max_hp": 80,
+      "gold": 230,
+      "floor": 52,
+      "relics": [],
+      "deck": [
+        {
+          "name": "Anger"
+        },
+        {
+          "name": "Clothesline"
+        }
+      ]
+    },
+    "combat": {
+      "player": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "energy": 2,
+        "block": 0
+      },
+      "enemies": [
+        {
+          "index": 0,
+          "name": "Time Eater",
+          "current_hp": 310,
+          "max_hp": 456,
+          "is_alive": true,
+          "is_hittable": true,
+          "intents": [
+            {
+              "intent_type": "BUFF",
+              "label": "Haste",
+              "total_damage": 0
+            }
+          ]
+        }
+      ],
+      "hand": [
+        {
+          "index": 0,
+          "name": "Anger",
+          "card_type": "Attack",
+          "description": "Deal 6 damage. Add a copy of this card into your discard pile.",
+          "energy_cost": 0,
+          "playable": true,
+          "requires_target": true,
+          "valid_target_indices": [
+            0
+          ]
+        },
+        {
+          "index": 1,
+          "name": "Clothesline",
+          "card_type": "Attack",
+          "description": "Deal 12 damage. Apply 2 Weak.",
+          "energy_cost": 2,
+          "playable": true,
+          "requires_target": true,
+          "valid_target_indices": [
+            0
+          ]
+        }
+      ]
+    },
+    "available_actions": [
+      "play_card",
+      "end_turn"
+    ]
+  },
+  "expected_action": {
+    "action_name": "play_card",
+    "candidate_id": "play_card|1|0",
+    "card_name": "Clothesline",
+    "card_index": 1,
+    "target_name": "Time Eater",
+    "target_index": 0,
+    "confidence": 1.0,
+    "decision_tags": [
+      "play_card",
+      "time_eater",
+      "single_card_value"
+    ]
+  },
+  "notes": {
+    "label_quality": "synthetic_smoke_case",
+    "summary": "Synthetic encounter-specific benchmark seeded from the Time Eater single-card-value smoke case."
+  }
+}

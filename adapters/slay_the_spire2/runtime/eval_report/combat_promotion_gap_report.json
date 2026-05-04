@@ -1,0 +1,77 @@
+{
+  "schema_version": "combat_promotion_gap_report_v1",
+  "generated_at": "2026-04-20T18:51:55.079296+00:00",
+  "input_paths": {
+    "refresh_summary": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\combat_mlp_ranker_policy_candidate_refresh_summary.json",
+    "turn_intent_report": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_turn_intent_report.json",
+    "encounter_queue_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\queue\\combat_live_capture_encounter_queue\\latest_queue.json"
+  },
+  "snapshot": {
+    "promotion_gate_status": "ok",
+    "offline_accuracy": 0.681298,
+    "offline_pairwise_accuracy": 0.897251,
+    "offline_eval_rows": 1048,
+    "live_capture_tag": "live_coach",
+    "live_capture_accuracy": 0.447619,
+    "live_capture_rows": 315,
+    "queue_items": 42,
+    "queue_pending_items": 0,
+    "queue_auto_ready_items": 0,
+    "queue_auto_ready_gate": {
+      "min_next_distinct_gap": 0.0,
+      "min_confidence": 0.35,
+      "max_equivalent_top_count": 2,
+      "allowed_profiles": [
+        "lagavulin_setup_window"
+      ]
+    },
+    "top_queue_profiles": [
+      {
+        "profile": "generic_visible_rollout",
+        "count": 30
+      },
+      {
+        "profile": "lagavulin_setup_window",
+        "count": 12
+      }
+    ]
+  },
+  "checklist": [
+    {
+      "priority": "p1",
+      "title": "High-Priority Sample Collection Slice",
+      "action": "Collect additional samples for this encounter-turn slice and re-run refresh.",
+      "encounter_signature": "多尼斯异鸟",
+      "focus_turn": 4,
+      "target_intent": "output_mid_loss",
+      "suggested_additional_samples": 31,
+      "worst_slice_avg_turn_reward": -0.398359
+    },
+    {
+      "priority": "p1",
+      "title": "High-Priority Sample Collection Slice",
+      "action": "Collect additional samples for this encounter-turn slice and re-run refresh.",
+      "encounter_signature": "captured_state",
+      "focus_turn": 4,
+      "target_intent": "output_mid_loss",
+      "suggested_additional_samples": 20,
+      "worst_slice_avg_turn_reward": -0.27063
+    },
+    {
+      "priority": "p2",
+      "title": "Weak Capture Segment",
+      "action": "Target this capture segment with focused labels or sample balancing.",
+      "segment": "piles_present",
+      "accuracy": 0.292683,
+      "rows": 41
+    },
+    {
+      "priority": "p2",
+      "title": "Weak Capture Segment",
+      "action": "Target this capture segment with focused labels or sample balancing.",
+      "segment": "encounter_captured_state_captured_state",
+      "accuracy": 0.313043,
+      "rows": 115
+    }
+  ]
+}

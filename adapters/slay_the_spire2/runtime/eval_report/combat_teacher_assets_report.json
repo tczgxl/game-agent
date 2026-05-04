@@ -1,0 +1,155 @@
+﻿{
+  "summary": {
+    "generated_at": "2026-04-19T17:31:43",
+    "latest_only": false,
+    "transition_input": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_transition_dataset.jsonl",
+    "teacher_input": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_teacher_labels.jsonl",
+    "benchmark_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\combat_benchmarks"
+  },
+  "training_readiness": {
+    "training_ready": true,
+    "transition_rows": {
+      "actual": 735,
+      "minimum": 16,
+      "ready": true
+    },
+    "benchmarks": {
+      "actual": 28,
+      "minimum": 8,
+      "ready": true
+    },
+    "teacher_label_rows": {
+      "actual": 712,
+      "minimum": 16,
+      "ready": true
+    },
+    "blocking_reasons": []
+  },
+  "session_summary": {
+    "session_files": 1,
+    "total_states_seen": 778,
+    "total_actionable_states_seen": 758,
+    "total_transitions": 750,
+    "total_combat_transitions": 735,
+    "latest_updated_at": "2026-04-19T17:28:53",
+    "mode_counts": {
+      "replay": 1
+    },
+    "screen_transition_counts": {
+      "COMBAT->COMBAT": 723,
+      "COMBAT->GAME_OVER": 8,
+      "MAP->EVENT": 3,
+      "COMBAT->REWARD": 3,
+      "MAP->COMBAT": 2,
+      "EVENT->MAP": 2,
+      "EVENT->COMBAT": 2,
+      "REWARD->CARD_SELECTION": 2,
+      "CARD_SELECTION->MAP": 2,
+      "COMBAT->MAP": 1,
+      "REWARD->MAP": 1,
+      "MAP->MAP": 1
+    },
+    "action_counts": {
+      "play_card": 505,
+      "end_turn": 207,
+      "unknown": 32,
+      "choose_event_option": 4,
+      "select_deck_card": 2
+    },
+    "inference_source_counts": {
+      "state_transition_inference": 750
+    }
+  },
+  "transition_summary": {
+    "rows": 735,
+    "combat_rows": 735,
+    "action_counts": {
+      "play_card": 505,
+      "end_turn": 207,
+      "unknown": 23
+    },
+    "quality_counts": {
+      "high": 500,
+      "medium": 212,
+      "unknown": 23
+    },
+    "inference_source_counts": {
+      "state_transition_inference": 735
+    },
+    "top_decision_tags": {
+      "play_card": 505,
+      "engine_setup": 505,
+      "turn_commit": 207,
+      "accept_damage_end_turn": 127,
+      "clean_end_turn": 80,
+      "draw_cycle": 24,
+      "exhaust_setup": 16,
+      "loop_setup": 8
+    },
+    "top_encounters": {
+      "小啃兽": 77,
+      "多尼斯异鸟": 56,
+      "毛绒伏地虫": 51,
+      "缩小甲虫": 36,
+      "树叶史莱姆（小）__树枝史莱姆（中）": 25,
+      "海洋混混": 25,
+      "噬尸蛞蝓__噬尸蛞蝓": 23,
+      "噬尸蛞蝓": 23,
+      "乐加维林族母": 23,
+      "鬼祟珊瑚群": 21
+    },
+    "unique_encounters": 58
+  },
+  "benchmark_summary": {
+    "benchmarks": 28,
+    "tag_counts": {
+      "draw_cycle": 6,
+      "exhaust_setup": 6,
+      "general_play": 6,
+      "turn_commit": 6,
+      "loop_setup": 4
+    },
+    "expected_action_counts": {
+      "play_card": 23,
+      "end_turn": 5
+    },
+    "top_encounters": {
+      "淤泥旋螺": 5,
+      "蟾蜍蝌蚪__蟾蜍蝌蚪": 4,
+      "噬尸蛞蝓__噬尸蛞蝓": 2,
+      "多尼斯异鸟": 2,
+      "毛绒伏地虫": 1,
+      "潮湿邪教徒__钙化邪教徒": 1,
+      "乐加维林族母": 1,
+      "地道虫": 1,
+      "拳击构装体": 1,
+      "毛绒伏地虫__缩小甲虫": 1
+    },
+    "unique_encounters": 19
+  },
+  "teacher_label_summary": {
+    "rows": 712,
+    "matches_expected": 281,
+    "match_rate": 0.3947,
+    "solver_counts": {
+      "phase4_visible_rollout": 712
+    },
+    "method_counts": {
+      "beam_search_visible_rollout": 712
+    },
+    "expected_action_counts": {
+      "play_card": 505,
+      "end_turn": 207
+    },
+    "top_decision_tags": {
+      "play_card": 505,
+      "engine_setup": 505,
+      "turn_commit": 207,
+      "accept_damage_end_turn": 127,
+      "clean_end_turn": 80,
+      "draw_cycle": 24,
+      "exhaust_setup": 16,
+      "loop_setup": 8
+    }
+  }
+}

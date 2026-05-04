@@ -1,0 +1,286 @@
+﻿{
+  "schema_version": "combat_benchmark_v1",
+  "benchmark_name": "guardian_setup_window__the_guardian__turn_2__combat_guardian_setup_window_prefers_power",
+  "benchmark_tag": "power_setup",
+  "source": {
+    "source_type": "fast_decision_smoke",
+    "fixture_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\fast_decision_smoke.json",
+    "fixture_item_index": 18,
+    "scenario_name": "combat_guardian_setup_window_prefers_power",
+    "builder": "_build_combat_fast_decision",
+    "user_text": "打哪张"
+  },
+  "identity": {
+    "screen": "COMBAT",
+    "scene_key": "the_guardian_floor_17",
+    "state_id": "combat_guardian_setup_window_prefers_power_the_guardian_turn_2",
+    "turn": 2,
+    "character_id": "ironclad",
+    "player_hp": 66,
+    "player_block": 0,
+    "player_energy": 1,
+    "enemy_count": 1,
+    "encounter_signature": "The Guardian"
+  },
+  "encounter_context": {
+    "profile_id": "guardian_setup_window",
+    "display_name": "Guardian Setup Window",
+    "active_tags": [
+      "guardian_setup_window"
+    ],
+    "source": "fast_decision_smoke",
+    "scenario_name": "combat_guardian_setup_window_prefers_power",
+    "review_focus": "Prefer setup value over low-impact attacks in Guardian's low-pressure window."
+  },
+  "state": {
+    "screen": "COMBAT",
+    "run": {
+      "character_id": "ironclad",
+      "character_name": "Ironclad",
+      "current_hp": 66,
+      "max_hp": 80,
+      "gold": 337,
+      "floor": 17,
+      "relics": [],
+      "deck": [
+        {
+          "name": "Inflame"
+        },
+        {
+          "name": "Strike"
+        }
+      ]
+    },
+    "turn": 2,
+    "combat": {
+      "player": {
+        "character_id": "ironclad",
+        "character_name": "Ironclad",
+        "energy": 1,
+        "block": 0
+      },
+      "enemies": [
+        {
+          "index": 0,
+          "name": "The Guardian",
+          "current_hp": 224,
+          "max_hp": 240,
+          "is_alive": true,
+          "is_hittable": true,
+          "intents": [
+            {
+              "intent_type": "BUFF",
+              "label": "Mode Shift",
+              "total_damage": 0
+            }
+          ]
+        }
+      ],
+      "hand": [
+        {
+          "index": 0,
+          "name": "Inflame",
+          "card_type": "Power",
+          "description": "Gain 2 Strength.",
+          "energy_cost": 1,
+          "playable": true,
+          "requires_target": false
+        },
+        {
+          "index": 1,
+          "name": "Strike",
+          "card_type": "Attack",
+          "description": "Deal 6 damage.",
+          "energy_cost": 1,
+          "playable": true,
+          "requires_target": true,
+          "valid_target_indices": [
+            0
+          ]
+        }
+      ]
+    },
+    "available_actions": [
+      "play_card",
+      "end_turn"
+    ]
+  },
+  "expected_action": {
+    "action_name": "play_card",
+    "card_index": 0,
+    "target_index": null,
+    "candidate_id": "play_card|0|-",
+    "card_id": "Inflame",
+    "card_name": "Inflame",
+    "target_name": "",
+    "confidence": 0.4,
+    "decision_tags": [
+      "play_card",
+      "power_setup",
+      "guardian_setup_window"
+    ]
+  },
+  "expected_candidate": {
+    "candidate_id": "play_card|0|-",
+    "action_name": "play_card",
+    "card_index": 0,
+    "target_index": null,
+    "label": "Inflame",
+    "card_name": "Inflame",
+    "card_id": "Inflame",
+    "card_type": "Power",
+    "enabled": true,
+    "reason": "这一步先把铺垫价值落地，适合 Guardian 当前的低压窗口。 Guardian 当前没有给出可见压力，这种窗口适合先铺垫。",
+    "headline": "局面判断：这是 Guardian 的低压铺垫窗口。",
+    "teaching": "教学重点：Guardian 暂时没给出压力时，优先落下铺垫或增益，通常比立即打低质量伤害更值。",
+    "matchup_note": "对局提醒：Guardian 当前是低压窗口，可以先把铺垫或增益落地。",
+    "target_name": "",
+    "target_reason": "",
+    "notes": [
+      "仅基于当前可见信息的预估。",
+      "这张牌当前没有识别到明确的直伤或格挡信号。",
+      "Guardian 的低压窗口很适合先落铺垫，不必急着交低质量攻击。"
+    ],
+    "matchup_tags": [
+      "guardian_setup_window"
+    ],
+    "action": {
+      "action_name": "play_card",
+      "card_index": 0
+    },
+    "features": {
+      "is_end_turn": 0.0,
+      "is_play_card": 1.0,
+      "card_cost": 1.0,
+      "card_damage": 0.0,
+      "card_block": 0.0,
+      "projected_damage": 0.0,
+      "projected_block_delta": 0.0,
+      "projected_self_damage": 0.0,
+      "projected_unblocked_after": 0.0,
+      "gap_reduction": 0.0,
+      "gap_remaining_ratio": 0.0,
+      "post_gap_leq_one": 1.0,
+      "post_gap_zero": 1.0,
+      "projected_kill_count": 0.0,
+      "projected_prevented_damage": 0.0,
+      "remaining_energy": 0.0,
+      "local_confidence": 0.4,
+      "targets_all_enemies": 0.0,
+      "requires_target": 0.0,
+      "is_attack": 0.0,
+      "is_skill": 0.0,
+      "is_power": 1.0,
+      "target_current_hp": 0.0,
+      "target_remaining_hp_after": 0.0,
+      "target_damage_ratio": 0.0,
+      "target_intent_damage": 0.0,
+      "target_is_attacker": 0.0,
+      "projected_split_triggered": 0.0,
+      "skill_tax_attack": 0.0,
+      "skill_tax_skill": 0.0
+    },
+    "feature_vector": [
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "preview": {
+      "phase": "COMBAT",
+      "action_name": "play_card",
+      "label": "Inflame",
+      "enabled": true,
+      "card_index": 0,
+      "target_index": null,
+      "target_name": "",
+      "energy_cost": 1,
+      "projected_damage": 0,
+      "projected_block_delta": 0,
+      "projected_self_damage": 0,
+      "projected_block_after": 0,
+      "projected_incoming_after": 0,
+      "projected_unblocked_after": 0,
+      "projected_kill_count": 0,
+      "projected_prevented_damage": 0,
+      "remaining_energy": 0,
+      "confidence": 0.4,
+      "reason": "这一步先把铺垫价值落地，适合 Guardian 当前的低压窗口。 Guardian 当前没有给出可见压力，这种窗口适合先铺垫。",
+      "notes": [
+        "仅基于当前可见信息的预估。",
+        "这张牌当前没有识别到明确的直伤或格挡信号。",
+        "Guardian 的低压窗口很适合先落铺垫，不必急着交低质量攻击。"
+      ],
+      "matchup_tags": [
+        "guardian_setup_window"
+      ],
+      "alternative_line": "为什么不先打【Strike】：Guardian 这类低压窗口很适合先落【Inflame】的铺垫价值。",
+      "target_pick_reason": "",
+      "target_reason": "",
+      "projected_split_triggered": false,
+      "projected_enemies": [
+        {
+          "index": 0,
+          "name": "The Guardian",
+          "enemy_id": "",
+          "current_hp": 224,
+          "max_hp": 240,
+          "is_alive": true,
+          "is_hittable": true,
+          "intents": [
+            {
+              "intent_type": "BUFF",
+              "label": "Mode Shift",
+              "total_damage": 0
+            }
+          ]
+        }
+      ],
+      "targets_all_enemies": false,
+      "headline": "局面判断：这是 Guardian 的低压铺垫窗口。",
+      "teaching": "教学重点：Guardian 暂时没给出压力时，优先落下铺垫或增益，通常比立即打低质量伤害更值。",
+      "matchup_note": "对局提醒：Guardian 当前是低压窗口，可以先把铺垫或增益落地。",
+      "best_alternative": {
+        "label": "Strike",
+        "card_index": 1,
+        "target_index": 0,
+        "target_name": "The Guardian",
+        "reason": "这一步是当前可打牌里最直接的稳定推进。",
+        "projected_unblocked_after": 0,
+        "projected_damage": 6,
+        "projected_block_delta": 0
+      }
+    },
+    "candidate_index": 0
+  },
+  "notes": {
+    "label_quality": "scenario_authored",
+    "summary": "Prefer setup value over low-impact attacks in Guardian's low-pressure window."
+  }
+}

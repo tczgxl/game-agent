@@ -1,0 +1,641 @@
+[
+  {
+    "request_id": "req-1776049956939",
+    "timestamp": "2026-04-13 11:12:36",
+    "request_path": "llm",
+    "scene_meta": {
+      "screen": "MAP",
+      "hp": 64,
+      "max_hp": 80,
+      "gold": 99,
+      "deck_size": 12,
+      "relic_count": 2
+    },
+    "payload_meta": {
+      "message_count": 2,
+      "tool_count": 1,
+      "tool_names": [
+        "execute_action"
+      ],
+      "system_chars": 4273,
+      "user_chars": 4,
+      "vision_enabled": false,
+      "image_attached": false,
+      "vision_error": ""
+    },
+    "exact_payload_sent_to_ai": {
+      "model": "gpt-5.4",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Runtime rules:\n- You are embedded in a game companion runtime.\n- Base your advice on current context first.\n- If a tool exists for a specific game fact, prefer the tool over gue..."
+        },
+        {
+          "role": "user",
+          "content": "地图选择"
+        }
+      ],
+      "tool_names": [
+        "execute_action"
+      ]
+    },
+    "runtime_metrics": {
+      "fast_path": false,
+      "response_path": "second_pass_after_tool_calls",
+      "tool_execution_mode": "llm_tool_calls",
+      "second_pass_reason": "llm_tool_calls",
+      "used_second_pass": true,
+      "first_model_ms": 2911.2,
+      "tool_total_ms": 2024.0,
+      "second_model_ms": 2545.8,
+      "total_ms": 7624.5,
+      "first_finish_reason": "stop",
+      "second_finish_reason": "stop",
+      "model_empty_reply": false,
+      "selected_tool_names": [
+        "execute_action"
+      ],
+      "successful_tool_names": [
+        "execute_action"
+      ],
+      "tool_calls": [
+        "execute_action"
+      ],
+      "scene_meta": {
+        "screen": "MAP",
+        "hp": 64,
+        "max_hp": 80,
+        "gold": 99,
+        "deck_size": 12,
+        "relic_count": 2
+      },
+      "tool_timings": [
+        {
+          "name": "execute_action",
+          "ms": 2024.0,
+          "status": "ok"
+        }
+      ],
+      "tool_results": [
+        {
+          "name": "execute_action",
+          "status": "ok",
+          "args_preview": "{\"card_index\": 0, \"command\": \"choose_map_node\", \"option_index\": 0, \"target_in...",
+          "output_preview": "Action `choose_map_node` status: completed. Screen: COMBAT. Energy: 3. Enemies: 噬尸蛞蝓 28/28, 噬尸蛞蝓 29/29. Next actions:..."
+        }
+      ]
+    },
+    "consistency_case": {
+      "recorded": false,
+      "checked": true,
+      "screen": "MAP",
+      "request_id": "req-1776049956939",
+      "conflict_count": 0,
+      "summary": "MAP 无冲突"
+    },
+    "consistency_case_recorded": false,
+    "consistency_case_summary": "MAP 无冲突",
+    "assistant_reply": "左侧路线。理由：第4层就能进商店，最符合当前“先精简牌库、补运转”的目标；而且第6层有篝火，第7层再决定要不要打精英，路线弹性最好。",
+    "assistant_reply_preview": "左侧路线。理由：第4层就能进商店，最符合当前“先精简牌库、补运转”的目标；而且第6层有篝火，第7层再决定要不要打精英，路线弹性最好。",
+    "assistant_reply_chars": 66
+  },
+  {
+    "request_id": "req-1776051148208",
+    "timestamp": "2026-04-13 11:32:28",
+    "request_path": "fast_path",
+    "scene_meta": {
+      "screen": "EVENT",
+      "hp": 64,
+      "max_hp": 80,
+      "gold": 99,
+      "deck_size": 11,
+      "relic_count": 1
+    },
+    "payload_meta": {
+      "message_count": 0,
+      "tool_count": 0,
+      "tool_names": [],
+      "system_chars": 0,
+      "user_chars": 4,
+      "vision_enabled": false,
+      "image_attached": false,
+      "vision_error": ""
+    },
+    "fast_path_meta": {
+      "screen": "EVENT",
+      "decision_type": "event_choice",
+      "confidence": 0.9,
+      "source": "visible_event_heuristic",
+      "action_name": "choose_event_option",
+      "option_index": 2,
+      "card_index": null,
+      "target_index": null,
+      "debug_summary": null,
+      "user_text_chars": 4
+    },
+    "runtime_metrics": {
+      "fast_path": true,
+      "response_path": "fast_path_auto_action",
+      "tool_execution_mode": "fast_path_auto_action",
+      "used_second_pass": false,
+      "first_model_ms": 0.0,
+      "tool_total_ms": 114.8,
+      "second_model_ms": 0.0,
+      "total_ms": 216.9,
+      "selected_tool_names": [
+        "execute_action"
+      ],
+      "successful_tool_names": [
+        "execute_action"
+      ],
+      "tool_calls": [
+        "execute_action"
+      ],
+      "scene_meta": {
+        "screen": "EVENT",
+        "hp": 64,
+        "max_hp": 80,
+        "gold": 99,
+        "deck_size": 11,
+        "relic_count": 1
+      },
+      "tool_timings": [
+        {
+          "name": "execute_action",
+          "ms": 114.8,
+          "status": "ok"
+        }
+      ],
+      "tool_results": [
+        {
+          "name": "execute_action",
+          "status": "ok",
+          "args_preview": "{\"command\": \"choose_event_option\", \"option_index\": 2}",
+          "output_preview": "Action `choose_event_option` status: completed. Screen: EVENT. Next actions: choose_event_option."
+        }
+      ]
+    },
+    "consistency_case": {
+      "recorded": false,
+      "checked": true,
+      "screen": "EVENT",
+      "request_id": "req-1776051148208",
+      "conflict_count": 0,
+      "summary": "EVENT 无冲突"
+    },
+    "consistency_case_recorded": false,
+    "consistency_case_summary": "EVENT 无冲突",
+    "assistant_reply": "推荐：树叶药膏。\n理由：把基础牌变成更有用的牌，通常很赚。 这能更快把【中速稳健】里不想要的低质量牌换掉。\n\n操作：已自动执行当前推荐动作。\n执行结果：Action `choose_event_option` status: completed. Screen: EVENT. Next actions: choose_event_option.",
+    "assistant_reply_preview": "推荐：树叶药膏。\n理由：把基础牌变成更有用的牌，通常很赚。 这能更快把【中速稳健】里不想要的低质量牌换掉。\n\n操作：已自动执行当前推荐动作。\n执行结果：Action `choose_event_option` status: comp...",
+    "assistant_reply_chars": 173
+  },
+  {
+    "request_id": "req-1776157831041",
+    "timestamp": "2026-04-14 17:10:31",
+    "request_path": "llm",
+    "scene_meta": {
+      "screen": "MAIN_MENU"
+    },
+    "payload_meta": {
+      "message_count": 2,
+      "tool_count": 1,
+      "tool_names": [
+        "execute_action"
+      ],
+      "system_chars": 3449,
+      "user_chars": 15,
+      "vision_enabled": false,
+      "image_attached": false,
+      "vision_error": ""
+    },
+    "exact_payload_sent_to_ai": {
+      "model": "gpt-5.4",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Runtime rules:\n- You are embedded in a game companion runtime.\n- Base your advice on current context first.\n- If a tool exists for a specific game fact, prefer the tool over gue..."
+        },
+        {
+          "role": "user",
+          "content": "我铁甲战士过不了n9你搜索攻略"
+        }
+      ],
+      "tool_names": [
+        "execute_action"
+      ]
+    },
+    "runtime_metrics": {
+      "fast_path": false,
+      "response_path": "single_model_reply",
+      "tool_execution_mode": "none",
+      "used_second_pass": false,
+      "first_model_ms": 121791.9,
+      "tool_total_ms": 0.0,
+      "second_model_ms": 0.0,
+      "total_ms": 122038.7,
+      "first_finish_reason": "stop",
+      "model_empty_reply": true,
+      "prompt_tokens": 1028,
+      "completion_tokens": 1391,
+      "total_tokens": 2419,
+      "usage_source": "chat_completions",
+      "first_prompt_tokens": 1028,
+      "first_completion_tokens": 1391,
+      "first_total_tokens": 2419,
+      "first_usage_source": "chat_completions",
+      "selected_tool_names": [
+        "execute_action"
+      ],
+      "scene_meta": {
+        "screen": "MAIN_MENU"
+      }
+    },
+    "consistency_case": {
+      "recorded": false,
+      "checked": true,
+      "screen": "MAIN_MENU",
+      "request_id": "req-1776157831041",
+      "conflict_count": 0,
+      "summary": "MAIN_MENU 无冲突"
+    },
+    "consistency_case_recorded": false,
+    "consistency_case_summary": "MAIN_MENU 无冲突",
+    "assistant_reply": "模型直答未返回正文（finish_reason=stop）。请重试一次。",
+    "assistant_reply_preview": "模型直答未返回正文（finish_reason=stop）。请重试一次。",
+    "assistant_reply_chars": 36
+  },
+  {
+    "request_id": "req-1776258690350",
+    "timestamp": "2026-04-15 21:11:30",
+    "request_path": "fast_path",
+    "scene_meta": {
+      "screen": "COMBAT",
+      "hp": 62,
+      "max_hp": 70,
+      "gold": 106,
+      "deck_size": 12,
+      "relic_count": 2
+    },
+    "payload_meta": {
+      "message_count": 0,
+      "tool_count": 0,
+      "tool_names": [],
+      "system_chars": 0,
+      "user_chars": 7,
+      "vision_enabled": false,
+      "image_attached": false,
+      "vision_error": ""
+    },
+    "fast_path_meta": {
+      "screen": "COMBAT",
+      "decision_type": "combat_safe_summary",
+      "confidence": 0.89,
+      "source": "local_combat_rules",
+      "action_name": "play_card",
+      "option_index": null,
+      "card_index": 0,
+      "target_index": null,
+      "debug_summary": {
+        "top_candidates": [
+          {
+            "rank": 1,
+            "candidate_id": "play_card|0|-",
+            "label": "防御",
+            "action_name": "play_card",
+            "card_name": "防御",
+            "card_index": 0,
+            "target_index": null,
+            "target_name": "",
+            "score": -26.4,
+            "rank_confidence": 0.752,
+            "score_gap_vs_best": 0.0,
+            "display_score": 100.0,
+            "bucket": "defense",
+            "preview_enabled": true
+          },
+          {
+            "rank": 2,
+            "candidate_id": "play_card|3|0",
+            "label": "打击",
+            "action_name": "play_card",
+            "card_name": "打击",
+            "card_index": 3,
+            "target_index": 0,
+            "target_name": "小啃兽",
+            "score": -40.275,
+            "rank_confidence": 0.124,
+            "score_gap_vs_best": 13.875,
+            "display_score": 30.0,
+            "bucket": "attack",
+            "preview_enabled": true
+          },
+          {
+            "rank": 3,
+            "candidate_id": "play_card|1|0",
+            "label": "打击",
+            "action_name": "play_card",
+            "card_name": "打击",
+            "card_index": 1,
+            "target_index": 0,
+            "target_name": "小啃兽",
+            "score": -40.275,
+            "rank_confidence": 0.124,
+            "score_gap_vs_best": 13.875,
+            "display_score": 30.0,
+            "bucket": "attack",
+            "preview_enabled": true
+          }
+        ],
+        "margin_confidence": 0.89,
+        "ranking_source": "local_visible_heuristics",
+        "candidate_count": 6,
+        "playable_card_count": 5,
+        "available_actions": [
+          "end_turn",
+          "play_card"
+        ],
+        "runtime_bridge": {
+          "mode": "hybrid",
+          "source": "local_combat_rules",
+          "policy_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\combat_mlp_ranker_policy.json"
+        }
+      },
+      "user_text_chars": 7
+    },
+    "runtime_metrics": {
+      "fast_path": true,
+      "response_path": "fast_path_auto_action",
+      "tool_execution_mode": "fast_path_auto_action",
+      "used_second_pass": false,
+      "first_model_ms": 0.0,
+      "tool_total_ms": 134.3,
+      "second_model_ms": 0.0,
+      "total_ms": 890.1,
+      "selected_tool_names": [
+        "execute_action"
+      ],
+      "successful_tool_names": [
+        "execute_action"
+      ],
+      "tool_calls": [
+        "execute_action"
+      ],
+      "scene_meta": {
+        "screen": "COMBAT",
+        "hp": 62,
+        "max_hp": 70,
+        "gold": 106,
+        "deck_size": 12,
+        "relic_count": 2
+      },
+      "tool_timings": [
+        {
+          "name": "execute_action",
+          "ms": 134.3,
+          "status": "ok"
+        }
+      ],
+      "tool_results": [
+        {
+          "name": "execute_action",
+          "status": "ok",
+          "args_preview": "{\"command\": \"play_card\", \"card_index\": 0}",
+          "output_preview": "Action `play_card` status: completed. Screen: COMBAT. Energy: 2. Enemies: 小啃兽 46/46. Next actions: end_turn, play_card."
+        }
+      ],
+      "shared_scene_snapshot": {
+        "scene_kind": "combat",
+        "title": "Combat - 小啃兽",
+        "summary": "incoming_damage=13",
+        "focus": "5 playable cards / 1 visible enemies",
+        "available_actions": [
+          {
+            "name": "end_turn",
+            "label": "end turn"
+          },
+          {
+            "name": "play_card",
+            "label": "play card"
+          }
+        ],
+        "summary_text": "Combat - 小啃兽 | focus=5 playable cards / 1 visible enemies | summary=incoming_damage=13 | actions=2 | choices=0 | entities=1"
+      },
+      "local_scene_prior": {
+        "screen": "COMBAT",
+        "confidence": 0.89,
+        "prompt_hint_threshold": 0.95,
+        "is_high_confidence": false,
+        "action_call": "execute_action(command=\"play_card\", card_index=0)",
+        "reply_lock": {
+          "decision_kind": "combat_safe_summary",
+          "recommended_label": "单步战斗建议",
+          "confidence": 0.89,
+          "reason_summary": "本地战斗快判现在只做单步决策，不再规划整回合。；局面判断：当前是保命回合。可见伤害 13，当前格挡 0，还差 13。；敌人当前有可见伤害，本地单步模式先打一张防御牌，打完再按新状态重算。",
+          "action_name": "play_card",
+          "card_index": 0,
+          "source": "local_combat_rules"
+        }
+      }
+    },
+    "consistency_case": {
+      "recorded": false,
+      "checked": true,
+      "screen": "COMBAT",
+      "request_id": "req-1776258690350",
+      "conflict_count": 0,
+      "summary": "COMBAT 无冲突"
+    },
+    "consistency_case_recorded": false,
+    "consistency_case_summary": "COMBAT 无冲突",
+    "assistant_reply": "本地单步建议：我这次只建议当前这一手，不规划整回合，打完后请按新状态再判断下一手。\n局面判断：当前是保命回合。可见伤害 13，当前格挡 0，还差 13。\n这一步先打1号牌【防御】。敌人当前有可见伤害，本地单步模式先打一张防御牌，打完再按新状态重算。\n教学重点：这种回合要先保证能活过这一轮，不要预设下一抽一定能救回来。\n为什么不先打【打击】：【防御】是当...",
+    "assistant_reply_preview": "本地单步建议：我这次只建议当前这一手，不规划整回合，打完后请按新状态再判断下一手。\n局面判断：当前是保命回合。可见伤害 13，当前格挡 0，还差 13。\n这一步先打1号牌【防御】。敌人当前有可见伤害，本地单步模式先打一张防御牌，打完再...",
+    "assistant_reply_chars": 531
+  },
+  {
+    "request_id": "req-1776258720689",
+    "timestamp": "2026-04-15 21:12:00",
+    "request_path": "fast_path",
+    "scene_meta": {
+      "screen": "COMBAT",
+      "hp": 62,
+      "max_hp": 70,
+      "gold": 106,
+      "deck_size": 12,
+      "relic_count": 2
+    },
+    "payload_meta": {
+      "message_count": 0,
+      "tool_count": 0,
+      "tool_names": [],
+      "system_chars": 0,
+      "user_chars": 10,
+      "vision_enabled": false,
+      "image_attached": false,
+      "vision_error": ""
+    },
+    "fast_path_meta": {
+      "screen": "COMBAT",
+      "decision_type": "combat_safe_summary",
+      "confidence": 0.89,
+      "source": "local_combat_rules",
+      "action_name": "play_card",
+      "option_index": null,
+      "card_index": 0,
+      "target_index": null,
+      "debug_summary": {
+        "top_candidates": [
+          {
+            "rank": 1,
+            "candidate_id": "play_card|0|-",
+            "label": "防御",
+            "action_name": "play_card",
+            "card_name": "防御",
+            "card_index": 0,
+            "target_index": null,
+            "target_name": "",
+            "score": -26.4,
+            "rank_confidence": 0.752,
+            "score_gap_vs_best": 0.0,
+            "display_score": 100.0,
+            "bucket": "defense",
+            "preview_enabled": true
+          },
+          {
+            "rank": 2,
+            "candidate_id": "play_card|3|0",
+            "label": "打击",
+            "action_name": "play_card",
+            "card_name": "打击",
+            "card_index": 3,
+            "target_index": 0,
+            "target_name": "小啃兽",
+            "score": -40.275,
+            "rank_confidence": 0.124,
+            "score_gap_vs_best": 13.875,
+            "display_score": 30.0,
+            "bucket": "attack",
+            "preview_enabled": true
+          },
+          {
+            "rank": 3,
+            "candidate_id": "play_card|1|0",
+            "label": "打击",
+            "action_name": "play_card",
+            "card_name": "打击",
+            "card_index": 1,
+            "target_index": 0,
+            "target_name": "小啃兽",
+            "score": -40.275,
+            "rank_confidence": 0.124,
+            "score_gap_vs_best": 13.875,
+            "display_score": 30.0,
+            "bucket": "attack",
+            "preview_enabled": true
+          }
+        ],
+        "margin_confidence": 0.89,
+        "ranking_source": "local_visible_heuristics",
+        "candidate_count": 6,
+        "playable_card_count": 5,
+        "available_actions": [
+          "end_turn",
+          "play_card"
+        ],
+        "runtime_bridge": {
+          "mode": "hybrid",
+          "source": "local_combat_rules",
+          "policy_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\combat_mlp_ranker_policy.json"
+        }
+      },
+      "user_text_chars": 10
+    },
+    "runtime_metrics": {
+      "fast_path": true,
+      "response_path": "fast_path_auto_action",
+      "tool_execution_mode": "fast_path_auto_action",
+      "used_second_pass": false,
+      "first_model_ms": 0.0,
+      "tool_total_ms": 111.0,
+      "second_model_ms": 0.0,
+      "total_ms": 806.9,
+      "selected_tool_names": [
+        "execute_action"
+      ],
+      "successful_tool_names": [
+        "execute_action"
+      ],
+      "tool_calls": [
+        "execute_action"
+      ],
+      "scene_meta": {
+        "screen": "COMBAT",
+        "hp": 62,
+        "max_hp": 70,
+        "gold": 106,
+        "deck_size": 12,
+        "relic_count": 2
+      },
+      "tool_timings": [
+        {
+          "name": "execute_action",
+          "ms": 111.0,
+          "status": "ok"
+        }
+      ],
+      "tool_results": [
+        {
+          "name": "execute_action",
+          "status": "ok",
+          "args_preview": "{\"command\": \"play_card\", \"card_index\": 0}",
+          "output_preview": "Action `play_card` status: completed. Screen: COMBAT. Energy: 2. Enemies: 小啃兽 46/46. Next actions: end_turn, play_card."
+        }
+      ],
+      "shared_scene_snapshot": {
+        "scene_kind": "combat",
+        "title": "Combat - 小啃兽",
+        "summary": "incoming_damage=13",
+        "focus": "5 playable cards / 1 visible enemies",
+        "available_actions": [
+          {
+            "name": "end_turn",
+            "label": "end turn"
+          },
+          {
+            "name": "play_card",
+            "label": "play card"
+          }
+        ],
+        "summary_text": "Combat - 小啃兽 | focus=5 playable cards / 1 visible enemies | summary=incoming_damage=13 | actions=2 | choices=0 | entities=1"
+      },
+      "local_scene_prior": {
+        "screen": "COMBAT",
+        "confidence": 0.89,
+        "prompt_hint_threshold": 0.95,
+        "is_high_confidence": false,
+        "action_call": "execute_action(command=\"play_card\", card_index=0)",
+        "reply_lock": {
+          "decision_kind": "combat_safe_summary",
+          "recommended_label": "单步战斗建议",
+          "confidence": 0.89,
+          "reason_summary": "本地战斗快判现在只做单步决策，不再规划整回合。；局面判断：当前是保命回合。可见伤害 13，当前格挡 0，还差 13。；敌人当前有可见伤害，本地单步模式先打一张防御牌，打完再按新状态重算。",
+          "action_name": "play_card",
+          "card_index": 0,
+          "source": "local_combat_rules"
+        }
+      }
+    },
+    "consistency_case": {
+      "recorded": false,
+      "checked": true,
+      "screen": "COMBAT",
+      "request_id": "req-1776258720689",
+      "conflict_count": 0,
+      "summary": "COMBAT 无冲突"
+    },
+    "consistency_case_recorded": false,
+    "consistency_case_summary": "COMBAT 无冲突",
+    "assistant_reply": "本地单步建议：我这次只建议当前这一手，不规划整回合，打完后请按新状态再判断下一手。\n局面判断：当前是保命回合。可见伤害 13，当前格挡 0，还差 13。\n这一步先打1号牌【防御】。敌人当前有可见伤害，本地单步模式先打一张防御牌，打完再按新状态重算。\n教学重点：这种回合要先保证能活过这一轮，不要预设下一抽一定能救回来。\n为什么不先打【打击】：【防御】是当...",
+    "assistant_reply_preview": "本地单步建议：我这次只建议当前这一手，不规划整回合，打完后请按新状态再判断下一手。\n局面判断：当前是保命回合。可见伤害 13，当前格挡 0，还差 13。\n这一步先打1号牌【防御】。敌人当前有可见伤害，本地单步模式先打一张防御牌，打完再...",
+    "assistant_reply_chars": 531
+  }
+]

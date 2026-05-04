@@ -1,0 +1,40 @@
+{
+  "loop_name": "auto_loop_20260419_170758",
+  "loop_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260419_170758",
+  "outcome_dashboard_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260419_170758\\eval_report\\combat_outcome_dashboard",
+  "started_at": "2026-04-19T17:07:58",
+  "iterations_limit": 1,
+  "train_every": 0,
+  "combat_mode": "rl",
+  "policy_kind": "mlp",
+  "promote_policy": false,
+  "runs": [
+    {
+      "iteration": 1,
+      "run_name": "run_0001_20260419_170758",
+      "return_code": 0,
+      "finished_at": "2026-04-19T17:08:35",
+      "summary": {
+        "summary_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260419_170758\\live_training_runs\\run_0001_20260419_170758\\run_summary.json",
+        "autoplay_return_code": 1,
+        "capture_file_count": 0,
+        "transition_rows": null,
+        "complete_encounters": null,
+        "teacher_labels": null,
+        "teacher_match_rate": null,
+        "rl_sample_rows": 915,
+        "high_disagreement_items": null,
+        "high_disagreement_queue": null
+      }
+    }
+  ],
+  "refresh_runs": [],
+  "outcome_dashboard": {
+    "output_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260419_170758\\eval_report\\combat_outcome_dashboard",
+    "svg_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260419_170758\\eval_report\\combat_outcome_dashboard\\latest.svg",
+    "html_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260419_170758\\eval_report\\combat_outcome_dashboard\\index.html",
+    "return_code": 0
+  },
+  "updated_at": "2026-04-19T17:08:37",
+  "finished_at": "2026-04-19T17:08:39"
+}

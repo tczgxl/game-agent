@@ -1,0 +1,147 @@
+{
+  "generated_at": "2026-04-16T01:13:51",
+  "title": "STS2 Live Run Outcome Dashboard - run_0002_20260416_011110",
+  "input_files": [
+    "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0002_20260416_011110\\combat_transition_dataset.jsonl"
+  ],
+  "source_database": null,
+  "overall": {
+    "samples": 11,
+    "encounters": 4,
+    "win": 0,
+    "loss": 1,
+    "truncated": 10,
+    "win_rate": 0.0,
+    "loss_rate": 0.090909,
+    "truncated_rate": 0.909091,
+    "encounter_rows": [
+      {
+        "name": "小啃兽",
+        "samples": 3,
+        "win": 0,
+        "loss": 0,
+        "truncated": 3,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "毛绒伏地虫",
+        "samples": 3,
+        "win": 0,
+        "loss": 0,
+        "truncated": 3,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "缩小甲虫",
+        "samples": 3,
+        "win": 0,
+        "loss": 0,
+        "truncated": 3,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "多尼斯异鸟",
+        "samples": 2,
+        "win": 0,
+        "loss": 1,
+        "truncated": 1,
+        "win_rate": 0.0,
+        "loss_rate": 0.5,
+        "truncated_rate": 0.5
+      }
+    ]
+  },
+  "tiers": {
+    "weak": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    },
+    "normal": {
+      "samples": 11,
+      "encounters": 4,
+      "win": 0,
+      "loss": 1,
+      "truncated": 10,
+      "win_rate": 0.0,
+      "loss_rate": 0.090909,
+      "truncated_rate": 0.909091,
+      "encounter_rows": [
+        {
+          "name": "小啃兽",
+          "samples": 3,
+          "win": 0,
+          "loss": 0,
+          "truncated": 3,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "毛绒伏地虫",
+          "samples": 3,
+          "win": 0,
+          "loss": 0,
+          "truncated": 3,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "缩小甲虫",
+          "samples": 3,
+          "win": 0,
+          "loss": 0,
+          "truncated": 3,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "多尼斯异鸟",
+          "samples": 2,
+          "win": 0,
+          "loss": 1,
+          "truncated": 1,
+          "win_rate": 0.0,
+          "loss_rate": 0.5,
+          "truncated_rate": 0.5
+        }
+      ]
+    },
+    "elite": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    },
+    "boss": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    }
+  }
+}

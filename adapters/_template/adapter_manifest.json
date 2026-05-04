@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "discoverable": false,
+  "adapter_id": "template_adapter",
+  "game_name": "Template Adapter",
+  "default_config": {
+    "script_path": "${PROJECT_DIR}/ow_companion_llm.py",
+    "save_dir": "",
+    "adapter_dir": "${PROJECT_DIR}/adapters/template_adapter",
+    "role_card": "You are a grounded, reliable adapter template. Replace this text with the real adapter role card.",
+    "model": "",
+    "request_visible_messages": 4,
+    "persisted_visible_messages": 4,
+    "restored_visible_messages": 2,
+    "enable_voice_input": false,
+    "enable_voice_output": false,
+    "enable_vision": false,
+    "interaction_mode": "advisor",
+    "spoiler_level": "normal",
+    "action_permission": "analysis_only",
+    "enable_session_summary": true,
+    "status": "prototype"
+  }
+}

@@ -1,0 +1,3662 @@
+{
+  "type": "linear_candidate_ranker",
+  "name": "combat_linear_ranker_v2",
+  "bias": 0.10865356,
+  "candidate_weights": {
+    "is_end_turn": -0.17484397,
+    "is_play_card": 0.17484397,
+    "card_cost": -1.66344838,
+    "projected_damage": 0.41502322,
+    "projected_block_delta": 0.67285804,
+    "projected_self_damage": -4.32880689,
+    "projected_unblocked_after": -0.00067301,
+    "gap_reduction": 0.5063872,
+    "gap_remaining_ratio": -0.00653769,
+    "post_gap_leq_one": -0.02801198,
+    "post_gap_zero": -0.03104073,
+    "projected_kill_count": 1.36449251,
+    "projected_prevented_damage": 0.20988428,
+    "remaining_energy": -0.28088267,
+    "local_confidence": 0.91110363,
+    "targets_all_enemies": -1.4590407,
+    "requires_target": 3.26538559,
+    "is_attack": 0.81598315,
+    "is_skill": 1.44346354,
+    "is_power": 9.03182489,
+    "target_current_hp": -0.00260537,
+    "target_remaining_hp_after": -0.00267332,
+    "target_damage_ratio": 4.94287572,
+    "target_intent_damage": -0.11316832,
+    "target_is_attacker": 0.384803,
+    "projected_split_triggered": 6.31515482,
+    "skill_tax_attack": 4.09444364,
+    "skill_tax_skill": -2.51064061
+  },
+  "observation_weights": {},
+  "metadata": {
+    "trained_from": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_rl_samples.jsonl",
+    "trained_at": "2026-04-16T04:06:56.106557+00:00",
+    "sample_count": 1006,
+    "train_accuracy": 0.506958,
+    "avg_loss": 1.343353,
+    "dataset_summary": {
+      "raw_row_count": 1006,
+      "usable_sample_count": 1006,
+      "skipped_row_count": 0,
+      "usable_ratio": 1.0,
+      "unique_scenario_count": 1006,
+      "teacher_action_counts": {
+        "play_card": 693,
+        "end_turn": 313
+      },
+      "fixture_type_counts": {
+        "teacher_label": 667,
+        "captured_fixture": 317,
+        "smoke_scenario": 22
+      },
+      "teacher_source_counts": {
+        "teacher_label_asset": 667,
+        "local_teacher": 339
+      },
+      "hp_loss_bucket_counts": {
+        "low": 498,
+        "unknown": 339,
+        "high": 104,
+        "mid": 65
+      },
+      "turn_intent_counts": {
+        "output_mid_loss": 416,
+        "output_zero_loss": 226,
+        "transition_setup": 215,
+        "output_low_loss": 112,
+        "cycle_setup": 32,
+        "output_all_in": 5
+      },
+      "weighted_fixture_type_counts": {
+        "teacher_label": 13718.32,
+        "smoke_scenario": 543.631,
+        "captured_fixture": 217.301
+      },
+      "weighted_teacher_source_counts": {
+        "teacher_label_asset": 13718.32,
+        "local_teacher": 760.932
+      },
+      "weighted_turn_intent_counts": {
+        "output_zero_loss": 4990.362,
+        "transition_setup": 4300.264,
+        "output_low_loss": 2402.365,
+        "output_mid_loss": 2076.458,
+        "cycle_setup": 599.622,
+        "output_all_in": 110.181
+      },
+      "total_sample_weight": 14479.252,
+      "encounter_outcome_rows": 667,
+      "focus_encounter_rows": 0,
+      "turn_reward_avg": 0.083861,
+      "turn_reward_min": -0.566292,
+      "turn_reward_max": 1.5,
+      "candidate_count_min": 1,
+      "candidate_count_max": 28,
+      "candidate_count_avg": 5.75,
+      "health": {
+        "status": "ok",
+        "errors": [],
+        "warnings": [],
+        "min_samples": 128,
+        "min_play_card_samples": 64,
+        "allow_small_dataset": true
+      }
+    },
+    "training_config": {
+      "epochs": 400,
+      "lr": 0.05,
+      "l2": 0.0001,
+      "log_every": 50,
+      "smoke_weight": 24.0,
+      "teacher_label_weight": 12.0,
+      "local_teacher_weight": 0.7,
+      "manual_label_weight": 12.0,
+      "focus_encounters": [],
+      "focus_encounter_weight": 3.0,
+      "low_hp_loss_threshold": 0.12,
+      "low_hp_loss_weight": 2.0,
+      "high_hp_loss_threshold": 0.3,
+      "high_hp_loss_weight": 0.6,
+      "reward_weight_scale": 0.1,
+      "intent_zero_loss_weight": 1.05,
+      "intent_low_loss_weight": 1.0,
+      "intent_mid_loss_weight": 1.0,
+      "intent_all_in_weight": 0.95,
+      "intent_transition_weight": 0.95,
+      "intent_cycle_weight": 0.9,
+      "intent_finisher_weight": 1.0,
+      "min_samples": 128,
+      "min_play_card_samples": 64,
+      "allow_small_dataset": true
+    },
+    "top_features": [
+      {
+        "feature": "candidate.is_power",
+        "weight": 9.031825
+      },
+      {
+        "feature": "candidate.projected_split_triggered",
+        "weight": 6.315155
+      },
+      {
+        "feature": "candidate.target_damage_ratio",
+        "weight": 4.942876
+      },
+      {
+        "feature": "candidate.projected_self_damage",
+        "weight": -4.328807
+      },
+      {
+        "feature": "candidate.skill_tax_attack",
+        "weight": 4.094444
+      },
+      {
+        "feature": "candidate.requires_target",
+        "weight": 3.265386
+      },
+      {
+        "feature": "candidate.skill_tax_skill",
+        "weight": -2.510641
+      },
+      {
+        "feature": "candidate.card_cost",
+        "weight": -1.663448
+      },
+      {
+        "feature": "candidate.targets_all_enemies",
+        "weight": -1.459041
+      },
+      {
+        "feature": "candidate.is_skill",
+        "weight": 1.443464
+      },
+      {
+        "feature": "candidate.projected_kill_count",
+        "weight": 1.364493
+      },
+      {
+        "feature": "candidate.local_confidence",
+        "weight": 0.911104
+      }
+    ],
+    "mistakes": [
+      {
+        "scenario_name": "combat_single_target_card_uses_only_target",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "Bash",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_multi_target_safe_attack_picks_highest_visible_threat",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "Bash",
+        "predicted_label": "Bash"
+      },
+      {
+        "scenario_name": "combat_time_eater_prefers_single_card_value_attack",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "Clothesline",
+        "predicted_label": "Anger"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_1",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "play_card|2|2",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_0",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_013619",
+        "expected_candidate_id": "play_card|1|2",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_249",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_250",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_013932",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "突破",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_013937",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "突破",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_013940",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "突破",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_014155",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "战鼓",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_300",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_301",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_014241",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "突破",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_014245",
+        "expected_candidate_id": "play_card|1|1",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_014247",
+        "expected_candidate_id": "play_card|1|1",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_014352",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_014526",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_332",
+        "expected_candidate_id": "play_card|4|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_014640",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_014647",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_014722",
+        "expected_candidate_id": "play_card|1|1",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_364",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_365",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_385",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_386",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_396",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "破灭",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_397",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "破灭",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_015253",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "play_card|1|1",
+        "expected_label": "破灭",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_015257",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "破灭",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_015326",
+        "expected_candidate_id": "play_card|4|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_015331",
+        "expected_candidate_id": "play_card|4|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_015629",
+        "expected_candidate_id": "play_card|4|1",
+        "predicted_candidate_id": "play_card|4|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_015641",
+        "expected_candidate_id": "play_card|3|1",
+        "predicted_candidate_id": "play_card|3|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_015645",
+        "expected_candidate_id": "play_card|2|1",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_015818",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "play_card|5|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_015823",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "play_card|4|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_020157",
+        "expected_candidate_id": "play_card|4|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "战斗专注",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_020202",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "狂宴",
+        "predicted_label": "狂宴"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_020209",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "狂宴",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_020217",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "狂宴",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_020223",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "狂宴",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_541",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_542",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_021109",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "play_card|4|0",
+        "expected_label": "放血",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_573",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "放血",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_021146",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "连射",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_021222",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "突破",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_021226",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "突破",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_021304",
+        "expected_candidate_id": "play_card|4|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "战斗专注",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_021512",
+        "expected_candidate_id": "play_card|1|2",
+        "predicted_candidate_id": "play_card|1|3",
+        "expected_label": "全身撞击",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_021520",
+        "expected_candidate_id": "play_card|1|2",
+        "predicted_candidate_id": "play_card|1|3",
+        "expected_label": "全身撞击",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_615",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|0|2",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_021544",
+        "expected_candidate_id": "play_card|3|1",
+        "predicted_candidate_id": "play_card|3|0",
+        "expected_label": "全身撞击",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_021549",
+        "expected_candidate_id": "play_card|1|1",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "全身撞击",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_021552",
+        "expected_candidate_id": "play_card|1|1",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "全身撞击",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_620",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "放血",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_021851",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_021939",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "突破",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_660",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "放血",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_022028",
+        "expected_candidate_id": "play_card|5|-",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "连射",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_671",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "战斗专注",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_013639",
+        "expected_candidate_id": "play_card|3|1",
+        "predicted_candidate_id": "play_card|3|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_013642",
+        "expected_candidate_id": "play_card|2|1",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_013644",
+        "expected_candidate_id": "play_card|2|1",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_013843",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "play_card|4|0",
+        "expected_label": "战鼓",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_013846",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "play_card|3|0",
+        "expected_label": "战鼓",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_013849",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "倾泻",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_257",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_013949",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_013954",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014034",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014059",
+        "expected_candidate_id": "play_card|4|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014101",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014104",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014106",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014107",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014109",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014207",
+        "expected_candidate_id": "play_card|4|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "倾泻",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014209",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014211",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014213",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014215",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014254",
+        "expected_candidate_id": "play_card|4|-",
+        "predicted_candidate_id": "play_card|3|1",
+        "expected_label": "倾泻",
+        "predicted_label": "涅奥之怒"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014258",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "play_card|5|1",
+        "expected_label": "倾泻",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014301",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "play_card|3|1",
+        "expected_label": "倾泻",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_318",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_325",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_326",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_344",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_353",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014836",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014838",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014840",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014954",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014956",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_014958",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_015000",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_399",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_400",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_401",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_015303",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_015336",
+        "expected_candidate_id": "play_card|4|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "破灭",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_432",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_015436",
+        "expected_candidate_id": "play_card|5|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "破灭",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_015444",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "狂宴",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_447",
+        "expected_candidate_id": "play_card|1|1",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "狂宴",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_448",
+        "expected_candidate_id": "play_card|1|1",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "狂宴",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_015649",
+        "expected_candidate_id": "play_card|4|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "破灭",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_015656",
+        "expected_candidate_id": "play_card|4|-",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "破灭",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_467",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_468",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_015840",
+        "expected_candidate_id": "play_card|3|1",
+        "predicted_candidate_id": "play_card|3|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_015845",
+        "expected_candidate_id": "play_card|2|1",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_015850",
+        "expected_candidate_id": "play_card|2|1",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_020045",
+        "expected_candidate_id": "play_card|2|3",
+        "predicted_candidate_id": "play_card|2|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_020053",
+        "expected_candidate_id": "play_card|2|3",
+        "predicted_candidate_id": "play_card|2|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_020101",
+        "expected_candidate_id": "play_card|0|3",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_020232",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "怨恨",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_020242",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "怨恨",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_020252",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "怨恨",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_020303",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "怨恨",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_020433",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "破灭",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_020441",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "play_card|4|0",
+        "expected_label": "破灭",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_020447",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "破灭",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_020450",
+        "expected_candidate_id": "play_card|1|1",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_020454",
+        "expected_candidate_id": "play_card|1|1",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_020458",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_020518",
+        "expected_candidate_id": "play_card|4|0",
+        "predicted_candidate_id": "play_card|4|1",
+        "expected_label": "怨恨",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_020527",
+        "expected_candidate_id": "play_card|4|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "战斗专注",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_020623",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "破灭",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_020627",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_020752",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_021121",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_021124",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_021153",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "放血",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_021156",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "放血",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_021159",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "放血",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_583",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "放血",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_021234",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "全身撞击",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_021242",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "全身撞击",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_021320",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "连射",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_021323",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "连射",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_021420",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "放血",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_021423",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "play_card|1|1",
+        "expected_label": "放血",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_021426",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "play_card|1|1",
+        "expected_label": "放血",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_606",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "放血",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_021533",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "突破",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_021600",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "连射",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_021610",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "连射",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_623",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "连射",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_624",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "连射",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_021712",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "放血",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_021715",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "放血",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_021950",
+        "expected_candidate_id": "play_card|3|2",
+        "predicted_candidate_id": "play_card|3|1",
+        "expected_label": "全身撞击",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_022000",
+        "expected_candidate_id": "play_card|1|2",
+        "predicted_candidate_id": "play_card|1|1",
+        "expected_label": "全身撞击",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_022048",
+        "expected_candidate_id": "play_card|4|-",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "突破",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_022056",
+        "expected_candidate_id": "play_card|0|3",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_022114",
+        "expected_candidate_id": "play_card|4|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "连射",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_246",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_013858",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "倾泻",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_014011",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_014013",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_014015",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_014115",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "战鼓",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_014117",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_014119",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_014123",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_014125",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_014222",
+        "expected_candidate_id": "play_card|4|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_014224",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_014307",
+        "expected_candidate_id": "play_card|4|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "战鼓",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_014312",
+        "expected_candidate_id": "play_card|4|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "突破",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_014659",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_346",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_014704",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_356",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_392",
+        "expected_candidate_id": "play_card|4|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_402",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_015314",
+        "expected_candidate_id": "play_card|4|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_015348",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "狂宴",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_015355",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "狂宴",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_015455",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "play_card|1|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_015500",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_452",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_015710",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_015719",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_015724",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_015857",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "play_card|5|0",
+        "expected_label": "战斗专注",
+        "predicted_label": "剑柄打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_015902",
+        "expected_candidate_id": "play_card|7|-",
+        "predicted_candidate_id": "play_card|4|0",
+        "expected_label": "破灭",
+        "predicted_label": "剑柄打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_015907",
+        "expected_candidate_id": "play_card|6|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "破灭",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_015911",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "剑柄打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_015923",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "无惧疼痛",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_020119",
+        "expected_candidate_id": "play_card|6|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "战斗专注",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_020143",
+        "expected_candidate_id": "play_card|0|3",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_020313",
+        "expected_candidate_id": "play_card|4|0",
+        "predicted_candidate_id": "play_card|4|1",
+        "expected_label": "怨恨",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_512",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "play_card|3|1",
+        "expected_label": "怨恨",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_513",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "play_card|3|1",
+        "expected_label": "怨恨",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_020338",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "play_card|2|1",
+        "expected_label": "怨恨",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_562",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_021129",
+        "expected_candidate_id": "play_card|1|1",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "全身撞击",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_021133",
+        "expected_candidate_id": "play_card|1|1",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "全身撞击",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_021246",
+        "expected_candidate_id": "play_card|4|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "连射",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_021433",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "全身撞击",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_021437",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "全身撞击",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_021441",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "全身撞击",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_021444",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "全身撞击",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_021627",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "武装",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_626",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "武装",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_021719",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "连射",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_021723",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "连射",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_021725",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "连射",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_021912",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_021915",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "突破",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_022008",
+        "expected_candidate_id": "play_card|4|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "祭品",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_022123",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_013912",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_014020",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_014128",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_014131",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_014133",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_349",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_014752",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_360",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_014853",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_014856",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_015138",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "破灭",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_015140",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_015143",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_015403",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_015406",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_015509",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_015731",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "破灭",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_015736",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "破灭",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_020347",
+        "expected_candidate_id": "play_card|5|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "怨恨",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_020353",
+        "expected_candidate_id": "play_card|4|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "怨恨",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_020357",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "破灭",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_020945",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_021255",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "放血",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_021451",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "play_card|3|0",
+        "expected_label": "连射",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_021636",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "战斗专注",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_629",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_021728",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "全身撞击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_021733",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "全身撞击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_641",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_021921",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "放血",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn5_20260416_013716",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_236",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn5_20260416_014027",
+        "expected_candidate_id": "play_card|4|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "倾泻",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn5_20260416_014139",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn5_20260416_014141",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn5_20260416_014814",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_378",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_379",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn5_20260416_015148",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn5_20260416_015151",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn5_20260416_015153",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn5_20260416_015414",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "破灭",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn5_20260416_015525",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "破灭",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn5_20260416_015532",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn5_20260416_015537",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn5_20260416_015540",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn5_20260416_021740",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn6_20260416_014913",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn6_20260416_014915",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "痛击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn6_20260416_015157",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "破灭",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_412",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn6_20260416_021746",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "连射",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_414",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "破灭",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn8_20260416_021757",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_010924",
+        "expected_candidate_id": "play_card|1|1",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_010926",
+        "expected_candidate_id": "play_card|2|1",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_011002",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "旋风斩",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_011024",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "play_card|3|0",
+        "expected_label": "旋风斩",
+        "predicted_label": "愤怒"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_010930",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "play_card|3|1",
+        "expected_label": "旋风斩",
+        "predicted_label": "愤怒"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_8",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|4|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_14",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "play_card|2|1",
+        "expected_label": "愤怒",
+        "predicted_label": "愤怒"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_15",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_19",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "play_card|1|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_10",
+        "expected_candidate_id": "play_card|4|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_011015",
+        "expected_candidate_id": "play_card|1|1",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_011034",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "双重打击",
+        "predicted_label": "双重打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_011019",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "旋风斩",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_011039",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_35",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_011230",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "战斗专注",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_011300",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "铁斩波",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_011302",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_63",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "铁斩波",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_011306",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "铁斩波",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_28",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_42",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_011243",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "战斗专注",
+        "predicted_label": "铁斩波"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_011309",
+        "expected_candidate_id": "play_card|4|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "战斗专注",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_011311",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "战斗专注",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_011208",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_58",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_011314",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "铁斩波",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_011316",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_32",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_46",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn5_20260416_011318",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn5_20260416_011320",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn6_20260416_011322",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "战斗专注",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn6_20260416_011325",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "战斗专注",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn6_20260416_011327",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_92",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_011502",
+        "expected_candidate_id": "play_card|3|1",
+        "predicted_candidate_id": "play_card|3|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_76",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_011508",
+        "expected_candidate_id": "play_card|2|1",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_011511",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_79",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "play_card|3|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_011518",
+        "expected_candidate_id": "play_card|1|1",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn5_20260416_011523",
+        "expected_candidate_id": "play_card|2|1",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_84",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_86",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn9_20260416_011541",
+        "expected_candidate_id": "play_card|4|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_011640",
+        "expected_candidate_id": "play_card|0|2",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_96",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_011737",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "play_card|1|-",
+        "expected_label": "防御",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_111",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_120",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_011646",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_011810",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_011812",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_011654",
+        "expected_candidate_id": "play_card|1|1",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_116",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_124",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_011659",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "play_card|0|-",
+        "expected_label": "防御",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_108",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_011754",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_011820",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_011822",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_101",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn6_20260416_011834",
+        "expected_candidate_id": "play_card|1|2",
+        "predicted_candidate_id": "play_card|2|3",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn7_20260416_011841",
+        "expected_candidate_id": "play_card|1|3",
+        "predicted_candidate_id": "play_card|1|2",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_132",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_012044",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "放血",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_012047",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_012119",
+        "expected_candidate_id": "play_card|1|1",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_012121",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_167",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_012002",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "放血",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_135",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_136",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_152",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "play_card|2|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_012125",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "play_card|3|1",
+        "expected_label": "放血",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_163",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "play_card|2|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_012155",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "放血",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_170",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "剑柄打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_171",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "痛击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_012009",
+        "expected_candidate_id": "play_card|2|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "放血",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_140",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_012056",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "剑柄打击",
+        "predicted_label": "剑柄打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_155",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "放血",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_012100",
+        "expected_candidate_id": "play_card|1|1",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "余烬",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_012133",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "剑柄打击",
+        "predicted_label": "剑柄打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_012136",
+        "expected_candidate_id": "play_card|1|1",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_012202",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_012204",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "重振精神",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_142",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_012207",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_012209",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "痛击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn5_20260416_012021",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "放血",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn5_20260416_012022",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "放血",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_146",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_177",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "play_card|3|2",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_178",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn1_20260416_013114",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_198",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_213",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_012921",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn2_20260416_013047",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_181",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "play_card|2|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_182",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "play_card|1|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_188",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "play_card|2|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_189",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "play_card|1|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn3_20260416_013126",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "防御",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_012932",
+        "expected_candidate_id": "play_card|2|1",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_191",
+        "expected_candidate_id": "play_card|0|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "黏液",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn4_20260416_013129",
+        "expected_candidate_id": "play_card|3|-",
+        "predicted_candidate_id": "play_card|0|-",
+        "expected_label": "防御",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_206",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_192",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "live_combat_floorx_turn6_20260416_013104",
+        "expected_candidate_id": "play_card|0|1",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_4",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "play_card|3|1",
+        "expected_label": "愤怒",
+        "predicted_label": "愤怒"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_13",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_17",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_20",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "结束回合",
+        "predicted_label": "双重打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_22",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "结束回合",
+        "predicted_label": "愤怒"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_44",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_77",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_78",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_82",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_85",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_91",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_118",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_128",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "play_card|1|3",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_129",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "play_card|2|3",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_131",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "play_card|1|2",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_144",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_145",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_149",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_150",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_156",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "余烬",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_162",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "play_card|3|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_165",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "剑柄打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_166",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_174",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "余烬",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_179",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_187",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_197",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "痛击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_204",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "痛击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_235",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "痛击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_262",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "痛击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_299",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_304",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_305",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_306",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_307",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_315",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "play_card|3|1",
+        "expected_label": "涅奥之怒",
+        "predicted_label": "涅奥之怒"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_316",
+        "expected_candidate_id": "play_card|5|0",
+        "predicted_candidate_id": "play_card|5|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_317",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "play_card|3|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_341",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_361",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_411",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_417",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|1|1",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_418",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_428",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_450",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|1|1",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_451",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_462",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|4|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_463",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|3|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_464",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_465",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_466",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_470",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_471",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_472",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_475",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_476",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|5|1",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_477",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|4|1",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_479",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|3|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_481",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_485",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "痛击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_486",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "痛击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_487",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|3|0",
+        "expected_label": "痛击",
+        "predicted_label": "剑柄打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_490",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "痛击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_495",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|2|1",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_496",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|2|1",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_497",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_498",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_499",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_501",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "结束回合",
+        "predicted_label": "狂宴"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_506",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_507",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_508",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_511",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|4|1",
+        "expected_label": "结束回合",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_514",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|2|1",
+        "expected_label": "狂宴",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_521",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|4|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_522",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_523",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_524",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_525",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_526",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|4|1",
+        "expected_label": "结束回合",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_531",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "结束回合",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_532",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "结束回合",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_533",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "结束回合",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_534",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "结束回合",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_539",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "结束回合",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_540",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "结束回合",
+        "predicted_label": "怨恨"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_574",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_575",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_589",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "结束回合",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_590",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "结束回合",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_598",
+        "expected_candidate_id": "play_card|3|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "痛击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_599",
+        "expected_candidate_id": "play_card|2|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "痛击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_607",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_609",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_610",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_613",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "play_card|1|3",
+        "expected_label": "全身撞击",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_614",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "play_card|1|3",
+        "expected_label": "全身撞击",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_616",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_621",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_622",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|1|0",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_625",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "痛击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_628",
+        "expected_candidate_id": "play_card|1|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "打击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_644",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "痛击",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_646",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|4|0",
+        "expected_label": "结束回合",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_659",
+        "expected_candidate_id": "play_card|1|-",
+        "predicted_candidate_id": "end_turn|-|-",
+        "expected_label": "放血",
+        "predicted_label": "结束回合"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_661",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|3|1",
+        "expected_label": "结束回合",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_662",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|1|1",
+        "expected_label": "结束回合",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_669",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "结束回合",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_670",
+        "expected_candidate_id": "play_card|0|0",
+        "predicted_candidate_id": "play_card|0|1",
+        "expected_label": "打击",
+        "predicted_label": "打击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_676",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|4|0",
+        "expected_label": "结束回合",
+        "predicted_label": "全身撞击"
+      },
+      {
+        "scenario_name": "combat_teacher_labels_677",
+        "expected_candidate_id": "end_turn|-|-",
+        "predicted_candidate_id": "play_card|2|0",
+        "expected_label": "结束回合",
+        "predicted_label": "全身撞击"
+      }
+    ]
+  }
+}

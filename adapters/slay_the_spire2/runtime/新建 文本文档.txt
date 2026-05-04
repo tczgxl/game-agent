@@ -1,0 +1,13 @@
+自己游玩过程中用到的工具
+get_shared_scene_snapshot, query_event_decision
+选牌评分 [fast path]
+map_route；route_priority_fast_path_gap_override
+共享场景契约: Map Choice | focus=2 route candidates | summary=Choose  打分函数  理由重写，应该是两条路优劣势，交给llm。置信度要求调高
+选牌：get_shared_scene_snapshot, get_phase_snapshot, get_structured_scene_state, get_pending_choice, get_planner_context, create_planner_handoff, query_card_pick
+模型主动调用工具: 无
+实际执行工具: query_card_pick
+执行成功工具: query_card_pick 结论 闪电霹雳 | 最终分 18.44 | 置信 0.61 | gap 0.46
+  重排序: 闪电霹雳(18.44) > 突破(17.98) > 头槌(12.14)
+  主轴: 主轴Top=闪电霹雳 | 端口Top=突破 | 威胁Top=闪电霹雳
+  主要过程: 主轴同向 +2.20 | 阶段角色匹配 +2.50 | 局面修正 +3.75
+  理由: 当前卡组还缺稳定群伤，这条缺口优先级很高，这张正好在补 AOE。 群体易伤加少量群伤很适合铁甲前期提速，也能为后续的多段攻击和旋风斩铺路。 它补的是当前阶段最缺的群伤、易伤覆盖。

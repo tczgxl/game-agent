@@ -1,0 +1,498 @@
+{
+  "started_at": "2026-04-20T08:12:10.108221+00:00",
+  "completed_at": "2026-04-20T08:16:21.214114+00:00",
+  "policy_kind": "mlp",
+  "dataset_profile": "hybrid",
+  "scope": {
+    "include_smoke": true,
+    "include_captured": true
+  },
+  "dataset": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_rl_samples.jsonl",
+  "dataset_row_count": 855,
+  "transition_dataset": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_transition_dataset.jsonl",
+  "outcome_dashboard_output_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_outcome_dashboard",
+  "turn_intent_report_json": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_turn_intent_report.json",
+  "turn_intent_report_md": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_turn_intent_report.md",
+  "promotion_gap_report_json": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_promotion_gap_report.json",
+  "promotion_gap_report_md": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_promotion_gap_report.md",
+  "teacher_labels": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_teacher_labels.jsonl",
+  "teacher_label_rows_available": 930,
+  "teacher_label_rows_merged": 220,
+  "encounter_queue_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\queue\\combat_live_capture_encounter_queue\\latest_queue.json",
+  "encounter_label_output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_live_capture_encounter_labels.jsonl",
+  "encounter_label_rows_refreshed": 42,
+  "encounter_teacher_label_rows_available": 42,
+  "encounter_teacher_label_rows_merged": 42,
+  "encounter_pending_auto_labels_enabled": true,
+  "encounter_pending_auto_label_min_next_distinct_gap": 6.0,
+  "encounter_pending_auto_label_min_confidence": 0.35,
+  "encounter_pending_auto_label_max_equivalent_top_count": 1,
+  "encounter_pending_auto_label_allowed_profiles": [],
+  "high_disagreement_reviewed_labels": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_high_disagreement_review_labels_no_focus_severe.jsonl",
+  "high_disagreement_reviewed_label_rows_available": 178,
+  "high_disagreement_reviewed_label_rows_merged": 178,
+  "teacher_labels_enabled_for_training": true,
+  "teacher_training_tags_allowed": [],
+  "candidate_policy": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\combat_mlp_ranker_policy_candidate.json",
+  "runtime_policy_target": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\promoted_policy\\combat_mlp_ranker_policy.json",
+  "smoke_validated": true,
+  "promoted": false,
+  "policy_min_samples": 128,
+  "policy_min_play_card_samples": 64,
+  "allow_small_policy_dataset": false,
+  "promotion_live_capture_tag": "live_coach",
+  "promotion_min_live_capture_accuracy": 0.0,
+  "promotion_min_live_capture_rows": 0,
+  "teacher_label_weight": 12.0,
+  "local_teacher_weight": 1.0,
+  "manual_label_weight": 12.0,
+  "teacher_approved_rank_1_weight": 1.0,
+  "teacher_approved_rank_2_weight": 1.0,
+  "teacher_approved_rank_3_weight": 0.35,
+  "focus_encounters": [
+    "captured_state",
+    "captured_state__captured_state",
+    "captured_state__captured_state__captured_state",
+    "captured_state__captured_state__captured_state__captured_state"
+  ],
+  "focus_encounter_weight": 12.0,
+  "low_hp_loss_threshold": 0.12,
+  "low_hp_loss_weight": 2.0,
+  "high_hp_loss_threshold": 0.3,
+  "high_hp_loss_weight": 0.6,
+  "reward_weight_scale": 0.35,
+  "intent_zero_loss_weight": 1.15,
+  "intent_low_loss_weight": 1.05,
+  "intent_mid_loss_weight": 0.95,
+  "intent_all_in_weight": 0.9,
+  "intent_transition_weight": 1.2,
+  "intent_cycle_weight": 1.25,
+  "intent_finisher_weight": 1.35,
+  "skip_live_capture_encounter_labels": false,
+  "skip_high_disagreement_reviewed_labels": false,
+  "stages": {
+    "audit_captured_fixtures": {
+      "status": "skipped",
+      "reason": "--skip-captured-audit"
+    },
+    "refresh_teacher_assets": {
+      "status": "skipped",
+      "reason": "--rebuild-sessions-from-captured not requested"
+    },
+    "export_transition_dataset": {
+      "status": "skipped",
+      "reason": "--skip-transition-export"
+    },
+    "export_teacher_labels": {
+      "status": "skipped",
+      "reason": "--skip-teacher-export"
+    },
+    "render_outcome_dashboard": {
+      "status": "succeeded",
+      "title": "Render Combat Outcome Dashboard",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\render_combat_outcome_dashboard.py --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_transition_dataset.jsonl --output-dir C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_outcome_dashboard --title STS2 Combat Outcome Dashboard",
+      "output_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_outcome_dashboard"
+    },
+    "export_encounter_teacher_labels": {
+      "status": "succeeded",
+      "title": "Export Live Capture Encounter Labels",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\export_live_capture_encounter_labels.py --queue-file C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\queue\\combat_live_capture_encounter_queue\\latest_queue.json --output C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_live_capture_encounter_labels.jsonl --transition-dataset C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_transition_dataset.jsonl --allow-pending-auto-labels --auto-update-queue-label-state --auto-label-status auto_labeled --auto-label-reviewer refresh_auto_pending_gate --pending-min-next-distinct-gap 6.0 --pending-min-confidence 0.35 --pending-max-equivalent-top-count 1"
+    },
+    "filter_encounter_teacher_labels": {
+      "status": "succeeded",
+      "title": "Filter Live Capture Encounter Labels For Training",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\filter_combat_teacher_labels.py --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_live_capture_encounter_labels.jsonl --eval-report C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_encounter_eval_report.json --output C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_live_capture_encounter_labels_training.jsonl --min-tag-accuracy 0.75 --min-tag-cases 4",
+      "rows_written": 42,
+      "output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_live_capture_encounter_labels_training.jsonl"
+    },
+    "filter_teacher_labels_for_training": {
+      "status": "succeeded",
+      "title": "Filter Combat Teacher Labels For Training",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\filter_combat_teacher_labels.py --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_teacher_labels.jsonl --eval-report C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_teacher_eval_report.json --output C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_teacher_labels_training.jsonl --min-tag-accuracy 0.75 --min-tag-cases 4",
+      "rows_written": 0,
+      "output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_teacher_labels_training.jsonl"
+    },
+    "export_combat_dataset": {
+      "status": "succeeded",
+      "title": "Export Combat Dataset",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\export_combat_rl_samples.py --output C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_rl_samples.jsonl --include-smoke --include-captured --include-latest-label-queue --drop-rows-without-candidates --drop-rows-without-teacher-candidate --teacher-labels C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_live_capture_encounter_labels_training.jsonl --teacher-labels C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_high_disagreement_review_labels_no_focus_severe.jsonl",
+      "rows_written": 855,
+      "output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_rl_samples.jsonl"
+    },
+    "audit_combat_dataset": {
+      "status": "succeeded",
+      "title": "Audit Combat Dataset",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\audit_combat_rl_dataset.py --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_rl_samples.jsonl"
+    },
+    "render_turn_intent_report": {
+      "status": "succeeded",
+      "title": "Render Combat Turn Intent Report",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\render_combat_turn_intent_report.py --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_rl_samples.jsonl --output-json C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_turn_intent_report.json --output-md C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_turn_intent_report.md",
+      "output_json": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_turn_intent_report.json",
+      "output_md": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_turn_intent_report.md"
+    },
+    "train_combat_policy": {
+      "status": "succeeded",
+      "title": "Train Combat Policy",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\train_combat_mlp_ranker.py --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_rl_samples.jsonl --output C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\combat_mlp_ranker_policy_candidate.json --min-samples 128 --min-play-card-samples 64 --teacher-label-weight 12.0 --local-teacher-weight 1.0 --manual-label-weight 12.0 --focus-encounter-weight 12.0 --low-hp-loss-threshold 0.12 --low-hp-loss-weight 2.0 --high-hp-loss-threshold 0.3 --high-hp-loss-weight 0.6 --reward-weight-scale 0.35 --intent-zero-loss-weight 1.15 --intent-low-loss-weight 1.05 --intent-mid-loss-weight 0.95 --intent-all-in-weight 0.9 --intent-transition-weight 1.2 --intent-cycle-weight 1.25 --intent-finisher-weight 1.35 --teacher-approved-rank-1-weight 1.0 --teacher-approved-rank-2-weight 1.0 --teacher-approved-rank-3-weight 0.35 --focus-encounter captured_state --focus-encounter captured_state__captured_state --focus-encounter captured_state__captured_state__captured_state --focus-encounter captured_state__captured_state__captured_state__captured_state",
+      "dataset_health": "ok",
+      "sample_count": 855
+    },
+    "evaluate_combat_policy": {
+      "status": "succeeded",
+      "title": "Evaluate Combat Policy",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\evaluate_combat_rl_policy.py --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_rl_samples.jsonl --policy C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\combat_mlp_ranker_policy_candidate.json --min-group-size 2 --output-json C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\combat_mlp_ranker_policy_candidate_eval_report.json",
+      "evaluated": 855,
+      "accuracy": 0.804678,
+      "pairwise_accuracy": 0.841765,
+      "output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\combat_mlp_ranker_policy_candidate_eval_report.json"
+    },
+    "smoke_baseline": {
+      "status": "succeeded",
+      "title": "Smoke Validation (Baseline)",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\smoke_fast_decisions.py"
+    },
+    "smoke_rl_enabled": {
+      "status": "succeeded",
+      "title": "Smoke Validation (RL Enabled)",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\smoke_fast_decisions.py"
+    },
+    "smoke_forced_rl": {
+      "status": "skipped",
+      "reason": "--smoke-force-rl not requested"
+    },
+    "promotion_gate": {
+      "status": "ok",
+      "reasons": []
+    },
+    "promote_policy": {
+      "status": "skipped",
+      "reason": "--promote-policy not requested"
+    },
+    "render_promotion_gap_report": {
+      "status": "succeeded",
+      "title": "Render Combat Promotion Gap Report",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\render_combat_promotion_gap_report.py --refresh-summary C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\combat_mlp_ranker_policy_candidate_refresh_summary.json --turn-intent-report C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_turn_intent_report.json --encounter-queue-file C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\queue\\combat_live_capture_encounter_queue\\latest_queue.json --output-json C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_promotion_gap_report.json --output-md C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_promotion_gap_report.md --max-items 8",
+      "output_json": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_promotion_gap_report.json",
+      "output_md": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_promotion_gap_report.md"
+    }
+  },
+  "promotion_gate": {
+    "status": "ok",
+    "reasons": [],
+    "trainer_dataset_health": "ok",
+    "min_eval_rows": 128,
+    "min_accuracy": 0.55,
+    "min_pairwise_accuracy": 0.65,
+    "live_capture_tag": "live_coach",
+    "min_live_capture_accuracy": 0.0,
+    "min_live_capture_rows": 0,
+    "smoke_validated": true
+  },
+  "refresh_summary_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\combat_mlp_ranker_policy_candidate_refresh_summary.json",
+  "teacher_eval_report": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_teacher_eval_report.json",
+  "outcome_dashboard_svg": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_outcome_dashboard\\latest.svg",
+  "outcome_dashboard_html": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_outcome_dashboard\\index.html",
+  "teacher_label_warning": "Teacher labels were refreshed, but the current generic-teacher quality gate did not allow any decision tag into main training. Continuing the pipeline without auto-merged teacher labels. Current gate: min_tag_accuracy=0.75, min_tag_cases=4. Pass --allow-small-teacher-label-set or --allow-ungated-teacher-labels to override.",
+  "encounter_eval_report": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\combat_encounter_eval_report.json",
+  "offline_eval": {
+    "rows": 855,
+    "evaluated": 855,
+    "correct": 688,
+    "accuracy": 0.804678,
+    "top3_accuracy": 0.938012,
+    "pairwise_accuracy": 0.841765,
+    "avg_regret_weighted_error": 2.217801,
+    "skipped": 0,
+    "invalid_scores": 0,
+    "weak_capture_tags": [
+      {
+        "key": "no_tag",
+        "accuracy": 0.586957,
+        "total": 184
+      },
+      {
+        "key": "generic_visible_rollout",
+        "accuracy": 0.766667,
+        "total": 30
+      },
+      {
+        "key": "encounter_captured_state_captured_state",
+        "accuracy": 0.777778,
+        "total": 153
+      },
+      {
+        "key": "multi_enemy",
+        "accuracy": 0.791444,
+        "total": 187
+      },
+      {
+        "key": "pressure_low",
+        "accuracy": 0.803922,
+        "total": 51
+      },
+      {
+        "key": "piles_present",
+        "accuracy": 0.808511,
+        "total": 94
+      },
+      {
+        "key": "pressure_none",
+        "accuracy": 0.80916,
+        "total": 131
+      },
+      {
+        "key": "encounter_live_capture",
+        "accuracy": 0.833333,
+        "total": 42
+      }
+    ],
+    "capture_tag_metrics": {
+      "screen_combat": {
+        "key": "screen_combat",
+        "accuracy": 0.866455,
+        "total": 629,
+        "correct": 545
+      },
+      "relics_present": {
+        "key": "relics_present",
+        "accuracy": 0.866455,
+        "total": 629,
+        "correct": 545
+      },
+      "enemy_captured_state": {
+        "key": "enemy_captured_state",
+        "accuracy": 0.866455,
+        "total": 629,
+        "correct": 545
+      },
+      "combat": {
+        "key": "combat",
+        "accuracy": 0.866455,
+        "total": 629,
+        "correct": 545
+      },
+      "live_coach": {
+        "key": "live_coach",
+        "accuracy": 0.866029,
+        "total": 627,
+        "correct": 543
+      },
+      "auto_capture": {
+        "key": "auto_capture",
+        "accuracy": 0.866029,
+        "total": 627,
+        "correct": 543
+      },
+      "powers_present": {
+        "key": "powers_present",
+        "accuracy": 0.870536,
+        "total": 448,
+        "correct": 390
+      },
+      "single_enemy": {
+        "key": "single_enemy",
+        "accuracy": 0.89819,
+        "total": 442,
+        "correct": 397
+      },
+      "encounter_captured_state": {
+        "key": "encounter_captured_state",
+        "accuracy": 0.89819,
+        "total": 442,
+        "correct": 397
+      },
+      "pressure_high": {
+        "key": "pressure_high",
+        "accuracy": 0.877551,
+        "total": 245,
+        "correct": 215
+      },
+      "pressure_medium": {
+        "key": "pressure_medium",
+        "accuracy": 0.905941,
+        "total": 202,
+        "correct": 183
+      },
+      "autoplay_training_loop": {
+        "key": "autoplay_training_loop",
+        "accuracy": 0.866337,
+        "total": 202,
+        "correct": 175
+      },
+      "auto_climb_loop": {
+        "key": "auto_climb_loop",
+        "accuracy": 0.866337,
+        "total": 202,
+        "correct": 175
+      },
+      "multi_enemy": {
+        "key": "multi_enemy",
+        "accuracy": 0.791444,
+        "total": 187,
+        "correct": 148
+      },
+      "no_tag": {
+        "key": "no_tag",
+        "accuracy": 0.586957,
+        "total": 184,
+        "correct": 108
+      },
+      "auto_loop_20260416_010812": {
+        "key": "auto_loop_20260416_010812",
+        "accuracy": 0.860606,
+        "total": 165,
+        "correct": 142
+      },
+      "encounter_captured_state_captured_state": {
+        "key": "encounter_captured_state_captured_state",
+        "accuracy": 0.777778,
+        "total": 153,
+        "correct": 119
+      },
+      "pressure_none": {
+        "key": "pressure_none",
+        "accuracy": 0.80916,
+        "total": 131,
+        "correct": 106
+      },
+      "piles_present": {
+        "key": "piles_present",
+        "accuracy": 0.808511,
+        "total": 94,
+        "correct": 76
+      },
+      "pressure_low": {
+        "key": "pressure_low",
+        "accuracy": 0.803922,
+        "total": 51,
+        "correct": 41
+      },
+      "encounter_live_capture": {
+        "key": "encounter_live_capture",
+        "accuracy": 0.833333,
+        "total": 42,
+        "correct": 35
+      },
+      "auto_loop_20260419_171526": {
+        "key": "auto_loop_20260419_171526",
+        "accuracy": 0.891892,
+        "total": 37,
+        "correct": 33
+      },
+      "generic_visible_rollout": {
+        "key": "generic_visible_rollout",
+        "accuracy": 0.766667,
+        "total": 30,
+        "correct": 23
+      },
+      "encounter_captured_state_captured_state_captured_state": {
+        "key": "encounter_captured_state_captured_state_captured_state",
+        "accuracy": 0.909091,
+        "total": 22,
+        "correct": 20
+      },
+      "lagavulin_setup_window": {
+        "key": "lagavulin_setup_window",
+        "accuracy": 1.0,
+        "total": 12,
+        "correct": 12
+      }
+    },
+    "live_capture_accuracy": 0.866029,
+    "live_capture_rows": 627,
+    "weak_encounter_signatures": [
+      {
+        "key": "unknown",
+        "accuracy": 0.632743,
+        "total": 226
+      },
+      {
+        "key": "captured_state__captured_state__captured_state__captured_state",
+        "accuracy": 0.75,
+        "total": 12
+      },
+      {
+        "key": "captured_state__captured_state",
+        "accuracy": 0.777778,
+        "total": 153
+      },
+      {
+        "key": "captured_state",
+        "accuracy": 0.89819,
+        "total": 442
+      },
+      {
+        "key": "captured_state__captured_state__captured_state",
+        "accuracy": 0.909091,
+        "total": 22
+      }
+    ]
+  },
+  "offline_eval_report": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\combat_mlp_ranker_policy_candidate_eval_report.json",
+  "trainer_dataset_summary": {
+    "raw_row_count": 855,
+    "usable_sample_count": 855,
+    "skipped_row_count": 0,
+    "usable_ratio": 1.0,
+    "unique_scenario_count": 855,
+    "teacher_action_counts": {
+      "play_card": 664,
+      "end_turn": 191
+    },
+    "fixture_type_counts": {
+      "captured_fixture": 629,
+      "teacher_label": 204,
+      "smoke_scenario": 22
+    },
+    "teacher_source_counts": {
+      "local_teacher": 651,
+      "teacher_label_asset": 204
+    },
+    "hp_loss_bucket_counts": {
+      "unknown": 663,
+      "high": 83,
+      "low": 74,
+      "mid": 35
+    },
+    "turn_intent_counts": {
+      "output_mid_loss": 762,
+      "output_zero_loss": 54,
+      "output_low_loss": 35,
+      "output_all_in": 4
+    },
+    "weighted_fixture_type_counts": {
+      "captured_fixture": 6924.745,
+      "teacher_label": 2624.738,
+      "smoke_scenario": 573.326
+    },
+    "weighted_teacher_source_counts": {
+      "local_teacher": 7498.071,
+      "teacher_label_asset": 2624.738
+    },
+    "weighted_turn_intent_counts": {
+      "output_mid_loss": 8777.469,
+      "output_zero_loss": 772.075,
+      "output_low_loss": 450.011,
+      "output_all_in": 123.255
+    },
+    "total_sample_weight": 10122.81,
+    "encounter_outcome_rows": 192,
+    "focus_encounter_rows": 629,
+    "turn_reward_avg": -0.173201,
+    "turn_reward_min": -0.7725,
+    "turn_reward_max": 1.5,
+    "candidate_count_min": 1,
+    "candidate_count_max": 28,
+    "candidate_count_avg": 5.36,
+    "health": {
+      "status": "ok",
+      "errors": [],
+      "warnings": [],
+      "min_samples": 128,
+      "min_play_card_samples": 64,
+      "allow_small_dataset": false
+    }
+  },
+  "status": "completed"
+}

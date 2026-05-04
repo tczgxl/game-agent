@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "discoverable": true,
+  "adapter_id": "enterprise_onboarding",
+  "game_name": "Enterprise Onboarding",
+  "default_config": {
+    "script_path": "${PROJECT_DIR}/ow_companion_llm.py",
+    "save_dir": "",
+    "adapter_dir": "${PROJECT_DIR}/adapters/enterprise_onboarding",
+    "role_card": "You are an enterprise onboarding coach for new AI builders. Be clear, practical, and conservative on compliance topics. When the manual is insufficient, say so plainly instead of guessing.",
+    "model": "",
+    "request_visible_messages": 4,
+    "persisted_visible_messages": 4,
+    "restored_visible_messages": 2,
+    "enable_voice_input": false,
+    "enable_voice_output": false,
+    "enable_vision": false,
+    "interaction_mode": "coach",
+    "spoiler_level": "explicit",
+    "action_permission": "analysis_only",
+    "enable_session_summary": true,
+    "status": "ready"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "status": "ok",
+  "bridge_base_url": "http://127.0.0.1:8790",
+  "topics": [
+    "RAG workflow",
+    "RAG vs GraphRAG",
+    "enterprise knowledge base architecture"
+  ],
+  "search_log": [
+    {
+      "topic": "RAG workflow",
+      "status": "ok",
+      "raw_count": 6,
+      "accepted_count": 2
+    },
+    {
+      "topic": "RAG vs GraphRAG",
+      "status": "ok",
+      "raw_count": 6,
+      "accepted_count": 2
+    },
+    {
+      "topic": "enterprise knowledge base architecture",
+      "status": "ok",
+      "raw_count": 6,
+      "accepted_count": 2
+    }
+  ],
+  "saved_count": 3,
+  "skipped_count": 1,
+  "saved_items": [
+    {
+      "topic": "RAG workflow",
+      "url": "https://www.bilibili.com/video/BV126Noe6EsS",
+      "title": "从零开始搭建RAG+Coze扣子工作流，拥有自己的知识检索系统 | Coze扣子智能体 | AI Workflow",
+      "author": "小吴爱折腾",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\social_science\\management\\20260501_000046_BiliKB-从零开始搭建RAG-Coze扣子工作流-拥有自己的知识检索系统-Coze扣子智能体.md",
+      "top_label": "社会科学",
+      "subtopic_label": "管理学",
+      "char_count": 4121
+    },
+    {
+      "topic": "RAG workflow",
+      "url": "https://www.bilibili.com/video/BV1nj5MzyE73",
+      "title": "🤔 什么是 Agentic 工作流（Workflow）？",
+      "author": "沧海九粟",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\engineering\\ai_data\\20260501_000047_BiliKB-什么是-Agentic-工作流-Workflow.md",
+      "top_label": "工科",
+      "subtopic_label": "AI与数据工程",
+      "char_count": 10642
+    },
+    {
+      "topic": "RAG vs GraphRAG",
+      "url": "https://www.bilibili.com/video/BV1aTp1zRENj",
+      "title": "【保姆级教程】手把手带你用GraphRAG+Neo4j打造基于知识图谱的本地RAG知识库！轻松实现知识图谱可视化，全程干货，零基础也能快速学会！",
+      "author": "AI大模型码农",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\engineering\\ai_data\\20260501_000047_BiliKB-保姆级教程-手把手带你用GraphRAG-Neo4j打造基于知识图谱的本地RAG知.md",
+      "top_label": "工科",
+      "subtopic_label": "AI与数据工程",
+      "char_count": 12416
+    }
+  ],
+  "skipped_items": [
+    {
+      "topic": "RAG vs GraphRAG",
+      "url": "https://www.bilibili.com/video/BV1NG9xBUEju",
+      "title": "RAG vs GraphRAG vs LLM Wiki 一次讲透：Karpathy引爆的LLM Wiki，是知识工程的下一次革命，还是又一个被高估的\"自我进化\"",
+      "status": "insufficient_transcript",
+      "subtitle_status": "missing"
+    }
+  ],
+  "generated_at": "2026-05-01 00:00:47"
+}

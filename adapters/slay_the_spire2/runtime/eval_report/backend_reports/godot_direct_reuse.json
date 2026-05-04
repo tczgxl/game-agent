@@ -1,0 +1,146 @@
+{
+  "backend_info": {
+    "backend_name": "godot_upstream",
+    "backend_mode": "native_full_run",
+    "base_url": "http://127.0.0.1:15526",
+    "backend_label": "godot_upstream:native_full_run",
+    "transport_kind": "godot_upstream_direct_http",
+    "state_path": "/api/v2/full_run_env/state",
+    "step_path": "/api/v2/full_run_env/step"
+  },
+  "connectivity": {
+    "base_url": "http://127.0.0.1:15526",
+    "scheme": "http",
+    "host": "127.0.0.1",
+    "port": 15526,
+    "reachable": true
+  },
+  "status": "ok",
+  "screen": "MENU",
+  "available_actions": [
+    "select_character"
+  ],
+  "available_action_details": [
+    {
+      "name": "select_character",
+      "requires_target": false,
+      "requires_index": true,
+      "option_indices": [
+        0,
+        1,
+        2
+      ],
+      "card_indices": [],
+      "target_indices": [],
+      "raw_actions": [
+        "select_character"
+      ]
+    }
+  ],
+  "diagnostics": [
+    [
+      "ok",
+      "STS2 adapter health ready: http://127.0.0.1:15526/health (status=ready) | backend=godot_upstream:native_full_run"
+    ]
+  ],
+  "scene_state": {
+    "phase": "UNKNOWN",
+    "screen": "MENU",
+    "floor": null,
+    "character_id": "",
+    "character_name": "",
+    "available_actions": [
+      {
+        "action_name": "select_character",
+        "label": "",
+        "enabled": true,
+        "card_index": null,
+        "option_index": null,
+        "target_index": null,
+        "source_phase": "UNKNOWN",
+        "metadata": {}
+      }
+    ],
+    "pending_choice": {
+      "prompt": "Select Character",
+      "options": [
+        {
+          "option_id": "IRONCLAD",
+          "label": "铁甲战士",
+          "enabled": true,
+          "index": 0,
+          "card": null,
+          "metadata": {
+            "character_id": "IRONCLAD"
+          }
+        },
+        {
+          "option_id": "SILENT",
+          "label": "静默猎手",
+          "enabled": true,
+          "index": 1,
+          "card": null,
+          "metadata": {
+            "character_id": "SILENT"
+          }
+        },
+        {
+          "option_id": "REGENT",
+          "label": "储君",
+          "enabled": true,
+          "index": 2,
+          "card": null,
+          "metadata": {
+            "character_id": "REGENT"
+          }
+        },
+        {
+          "option_id": "NECROBINDER",
+          "label": "亡灵契约师",
+          "enabled": false,
+          "index": 3,
+          "card": null,
+          "metadata": {
+            "character_id": "NECROBINDER"
+          }
+        },
+        {
+          "option_id": "DEFECT",
+          "label": "故障机器人",
+          "enabled": false,
+          "index": 4,
+          "card": null,
+          "metadata": {
+            "character_id": "DEFECT"
+          }
+        }
+      ],
+      "allow_skip": false,
+      "min_count": 1,
+      "max_count": 1,
+      "resolver_action": "select_character",
+      "source_phase": "UNKNOWN"
+    },
+    "deck_summary": {
+      "total_cards": 0,
+      "unique_cards": 0,
+      "counts": {}
+    },
+    "metadata": {
+      "screen": "MENU",
+      "floor": null,
+      "character_id": "",
+      "character_name": "",
+      "deck_size": 0
+    }
+  },
+  "probe": {
+    "name": "collect_adapter_diagnostics",
+    "args": {},
+    "quality": "ok",
+    "result_summary": {
+      "type": "list",
+      "preview": "[('ok', 'STS2 adapter health ready: http://127.0.0.1:15526/health (status=ready) | backend=godot_upstream:native_full_run')]"
+    }
+  }
+}

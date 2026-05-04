@@ -1,0 +1,249 @@
+{
+  "generated_at": "2026-04-16T01:22:47",
+  "title": "STS2 Auto Climb Outcome Dashboard - auto_loop_20260416_010812",
+  "input_files": [
+    "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260416_010812\\live_training_runs\\run_0004_20260416_011625\\artifacts\\combat_transition_dataset.jsonl",
+    "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260416_010812\\live_training_runs\\run_0005_20260416_011946\\artifacts\\combat_transition_dataset.jsonl"
+  ],
+  "source_database": null,
+  "overall": {
+    "samples": 17,
+    "encounters": 9,
+    "win": 0,
+    "loss": 2,
+    "truncated": 15,
+    "win_rate": 0.0,
+    "loss_rate": 0.117647,
+    "truncated_rate": 0.882353,
+    "encounter_rows": [
+      {
+        "name": "噬尸蛞蝓 + 噬尸蛞蝓",
+        "samples": 3,
+        "win": 0,
+        "loss": 0,
+        "truncated": 3,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "化石追踪者",
+        "samples": 2,
+        "win": 0,
+        "loss": 1,
+        "truncated": 1,
+        "win_rate": 0.0,
+        "loss_rate": 0.5,
+        "truncated_rate": 0.5
+      },
+      {
+        "name": "小啃兽",
+        "samples": 2,
+        "win": 0,
+        "loss": 0,
+        "truncated": 2,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "异蛙寄生虫",
+        "samples": 2,
+        "win": 0,
+        "loss": 1,
+        "truncated": 1,
+        "win_rate": 0.0,
+        "loss_rate": 0.5,
+        "truncated_rate": 0.5
+      },
+      {
+        "name": "毛绒伏地虫",
+        "samples": 2,
+        "win": 0,
+        "loss": 0,
+        "truncated": 2,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "海洋混混",
+        "samples": 2,
+        "win": 0,
+        "loss": 0,
+        "truncated": 2,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "蟾蜍蝌蚪 + 蟾蜍蝌蚪",
+        "samples": 2,
+        "win": 0,
+        "loss": 0,
+        "truncated": 2,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "树叶史莱姆（小） + 树枝史莱姆（中）",
+        "samples": 1,
+        "win": 0,
+        "loss": 0,
+        "truncated": 1,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "树叶史莱姆（小） + 树枝史莱姆（中） + 树枝史莱姆（小）",
+        "samples": 1,
+        "win": 0,
+        "loss": 0,
+        "truncated": 1,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      }
+    ]
+  },
+  "tiers": {
+    "weak": {
+      "samples": 4,
+      "encounters": 3,
+      "win": 0,
+      "loss": 0,
+      "truncated": 4,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 1.0,
+      "encounter_rows": [
+        {
+          "name": "蟾蜍蝌蚪 + 蟾蜍蝌蚪",
+          "samples": 2,
+          "win": 0,
+          "loss": 0,
+          "truncated": 2,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "树叶史莱姆（小） + 树枝史莱姆（中）",
+          "samples": 1,
+          "win": 0,
+          "loss": 0,
+          "truncated": 1,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "树叶史莱姆（小） + 树枝史莱姆（中） + 树枝史莱姆（小）",
+          "samples": 1,
+          "win": 0,
+          "loss": 0,
+          "truncated": 1,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        }
+      ]
+    },
+    "normal": {
+      "samples": 13,
+      "encounters": 6,
+      "win": 0,
+      "loss": 2,
+      "truncated": 11,
+      "win_rate": 0.0,
+      "loss_rate": 0.153846,
+      "truncated_rate": 0.846154,
+      "encounter_rows": [
+        {
+          "name": "噬尸蛞蝓 + 噬尸蛞蝓",
+          "samples": 3,
+          "win": 0,
+          "loss": 0,
+          "truncated": 3,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "化石追踪者",
+          "samples": 2,
+          "win": 0,
+          "loss": 1,
+          "truncated": 1,
+          "win_rate": 0.0,
+          "loss_rate": 0.5,
+          "truncated_rate": 0.5
+        },
+        {
+          "name": "小啃兽",
+          "samples": 2,
+          "win": 0,
+          "loss": 0,
+          "truncated": 2,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "异蛙寄生虫",
+          "samples": 2,
+          "win": 0,
+          "loss": 1,
+          "truncated": 1,
+          "win_rate": 0.0,
+          "loss_rate": 0.5,
+          "truncated_rate": 0.5
+        },
+        {
+          "name": "毛绒伏地虫",
+          "samples": 2,
+          "win": 0,
+          "loss": 0,
+          "truncated": 2,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "海洋混混",
+          "samples": 2,
+          "win": 0,
+          "loss": 0,
+          "truncated": 2,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        }
+      ]
+    },
+    "elite": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    },
+    "boss": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    }
+  }
+}

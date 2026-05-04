@@ -1,0 +1,18 @@
+{
+    "Official: Xiaoxiao": {
+        "type": "edge",
+        "id": "zh-CN-XiaoxiaoNeural"
+    },
+    "Official: Yunxi": {
+        "type": "edge",
+        "id": "zh-CN-YunxiNeural"
+    },
+    "Official: Xiaoyi": {
+        "type": "edge",
+        "id": "zh-CN-XiaoyiNeural"
+    },
+    "Local API Voice": {
+        "type": "api",
+        "url": "http://127.0.0.1:9880/tts?text={text}&text_lang=zh&ref_audio_path={ref_audio_path}&prompt_lang=zh&prompt_text=%E6%94%B6%E5%88%B0%E6%94%B6%E5%88%B0%EF%BC%81"
+    }
+}

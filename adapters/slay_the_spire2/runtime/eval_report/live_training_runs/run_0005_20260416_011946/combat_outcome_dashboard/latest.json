@@ -1,0 +1,148 @@
+{
+  "generated_at": "2026-04-16T01:22:33",
+  "title": "STS2 Live Run Outcome Dashboard - run_0005_20260416_011946",
+  "input_files": [
+    "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0005_20260416_011946\\combat_transition_dataset.jsonl"
+  ],
+  "source_database": null,
+  "overall": {
+    "samples": 9,
+    "encounters": 4,
+    "win": 0,
+    "loss": 1,
+    "truncated": 8,
+    "win_rate": 0.0,
+    "loss_rate": 0.111111,
+    "truncated_rate": 0.888889,
+    "encounter_rows": [
+      {
+        "name": "噬尸蛞蝓 + 噬尸蛞蝓",
+        "samples": 3,
+        "win": 0,
+        "loss": 0,
+        "truncated": 3,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "化石追踪者",
+        "samples": 2,
+        "win": 0,
+        "loss": 1,
+        "truncated": 1,
+        "win_rate": 0.0,
+        "loss_rate": 0.5,
+        "truncated_rate": 0.5
+      },
+      {
+        "name": "海洋混混",
+        "samples": 2,
+        "win": 0,
+        "loss": 0,
+        "truncated": 2,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "蟾蜍蝌蚪 + 蟾蜍蝌蚪",
+        "samples": 2,
+        "win": 0,
+        "loss": 0,
+        "truncated": 2,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      }
+    ]
+  },
+  "tiers": {
+    "weak": {
+      "samples": 2,
+      "encounters": 1,
+      "win": 0,
+      "loss": 0,
+      "truncated": 2,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 1.0,
+      "encounter_rows": [
+        {
+          "name": "蟾蜍蝌蚪 + 蟾蜍蝌蚪",
+          "samples": 2,
+          "win": 0,
+          "loss": 0,
+          "truncated": 2,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        }
+      ]
+    },
+    "normal": {
+      "samples": 7,
+      "encounters": 3,
+      "win": 0,
+      "loss": 1,
+      "truncated": 6,
+      "win_rate": 0.0,
+      "loss_rate": 0.142857,
+      "truncated_rate": 0.857143,
+      "encounter_rows": [
+        {
+          "name": "噬尸蛞蝓 + 噬尸蛞蝓",
+          "samples": 3,
+          "win": 0,
+          "loss": 0,
+          "truncated": 3,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "化石追踪者",
+          "samples": 2,
+          "win": 0,
+          "loss": 1,
+          "truncated": 1,
+          "win_rate": 0.0,
+          "loss_rate": 0.5,
+          "truncated_rate": 0.5
+        },
+        {
+          "name": "海洋混混",
+          "samples": 2,
+          "win": 0,
+          "loss": 0,
+          "truncated": 2,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        }
+      ]
+    },
+    "elite": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    },
+    "boss": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    }
+  }
+}

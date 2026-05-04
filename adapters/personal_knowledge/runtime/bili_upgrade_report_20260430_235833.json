@@ -1,0 +1,90 @@
+{
+  "status": "ok",
+  "bridge_base_url": "http://127.0.0.1:8790",
+  "topics": [
+    "personal knowledge management",
+    "enterprise knowledge base",
+    "RAG knowledge base"
+  ],
+  "search_log": [
+    {
+      "topic": "personal knowledge management",
+      "status": "ok",
+      "raw_count": 6,
+      "accepted_count": 2
+    },
+    {
+      "topic": "enterprise knowledge base",
+      "status": "ok",
+      "raw_count": 6,
+      "accepted_count": 2
+    },
+    {
+      "topic": "RAG knowledge base",
+      "status": "ok",
+      "raw_count": 6,
+      "accepted_count": 2
+    }
+  ],
+  "saved_count": 5,
+  "skipped_count": 0,
+  "saved_items": [
+    {
+      "topic": "personal knowledge management",
+      "url": "https://www.bilibili.com/video/BV1fi4y1A7ao",
+      "title": "『Linking Your Thinking』01-What is Personal Knowledge Management",
+      "author": "DigitalResearch",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\social_science\\management\\20260430_235832_BiliKB-Linking-Your-Thinking-01-What-is-Personal.md",
+      "top_label": "社会科学",
+      "subtopic_label": "管理学",
+      "char_count": 3540
+    },
+    {
+      "topic": "personal knowledge management",
+      "url": "https://www.bilibili.com/video/BV1TL4y1v7c7",
+      "title": "Personal Knowledge Management System with GPT-3 AI",
+      "author": "黑_叶",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\applied_life\\career\\20260430_235832_BiliKB-Personal-Knowledge-Management-System-with.md",
+      "top_label": "应用与生活",
+      "subtopic_label": "职业与成长",
+      "char_count": 18699
+    },
+    {
+      "topic": "enterprise knowledge base",
+      "url": "https://www.bilibili.com/video/BV14rDWBgE9Q",
+      "title": "颠覆 RAG！本地 Markdown 知识库，AI 自动维护不遗忘，基于Karpathy 4月的LLM Knowledge Base 推文",
+      "author": "镇渊AI",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\social_science\\management\\20260430_235833_BiliKB-颠覆-RAG-本地-Markdown-知识库-AI-自动维护不遗忘-基于Karpa.md",
+      "top_label": "社会科学",
+      "subtopic_label": "管理学",
+      "char_count": 5280
+    },
+    {
+      "topic": "enterprise knowledge base",
+      "url": "https://www.bilibili.com/video/BV1PdoYBVEfF",
+      "title": "【2026最新】扔掉 Obsidian！Knowledge Base国产本地AI知识库，保姆级安装教程，小白也能轻松学会，提高99%的效率！",
+      "author": "Agent搭建教程",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\social_science\\management\\20260430_235833_BiliKB-2026最新-扔掉-Obsidian-Knowledge-Base国产本地AI知识.md",
+      "top_label": "社会科学",
+      "subtopic_label": "管理学",
+      "char_count": 4839
+    },
+    {
+      "topic": "RAG knowledge base",
+      "url": "https://www.bilibili.com/video/BV1pb4y1A7C8",
+      "title": "YouTrack：Knowledge Base （知识库）功能介绍",
+      "author": "JetBrains中国",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\applied_life\\career\\20260430_235833_BiliKB-YouTrack-Knowledge-Base-知识库-功能介绍.md",
+      "top_label": "应用与生活",
+      "subtopic_label": "职业与成长",
+      "char_count": 512
+    }
+  ],
+  "skipped_items": [],
+  "generated_at": "2026-04-30 23:58:33"
+}

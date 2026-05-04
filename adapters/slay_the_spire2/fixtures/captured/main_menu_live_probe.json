@@ -1,0 +1,3626 @@
+﻿{
+  "name": "main_menu_live_probe",
+  "captured_at": "2026-04-13T10:57:52",
+  "screen": "MAP",
+  "source": "live_api",
+  "source_file": "",
+  "tags": [
+    "live",
+    "map",
+    "screen_map"
+  ],
+  "notes": [
+    "Use template mode if you only want a frozen bug scene.",
+    "Use freeze mode only after confirming the current output is the behavior you want to lock in."
+  ],
+  "state": {
+    "state_version": 6,
+    "run_id": "6AXLHTNXPV",
+    "screen": "MAP",
+    "session": {
+      "mode": "singleplayer",
+      "phase": "run",
+      "control_scope": "local_player"
+    },
+    "in_combat": false,
+    "turn": null,
+    "available_actions": [
+      "choose_map_node"
+    ],
+    "combat": null,
+    "run": {
+      "character_id": "IRONCLAD",
+      "character_name": "铁甲战士",
+      "current_hp": 64,
+      "max_hp": 80,
+      "gold": 99,
+      "max_energy": 3,
+      "base_orb_slots": 0,
+      "deck": [
+        {
+          "index": 0,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 1,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 2,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 3,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 4,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 5,
+          "card_id": "DEFEND_IRONCLAD",
+          "name": "防御",
+          "upgraded": false,
+          "card_type": "Skill",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 6,
+          "card_id": "DEFEND_IRONCLAD",
+          "name": "防御",
+          "upgraded": false,
+          "card_type": "Skill",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 7,
+          "card_id": "DEFEND_IRONCLAD",
+          "name": "防御",
+          "upgraded": false,
+          "card_type": "Skill",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 8,
+          "card_id": "DEFEND_IRONCLAD",
+          "name": "防御",
+          "upgraded": false,
+          "card_type": "Skill",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 9,
+          "card_id": "BASH",
+          "name": "痛击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 2,
+          "star_cost": 0
+        },
+        {
+          "index": 10,
+          "card_id": "ASCENDERS_BANE",
+          "name": "进阶之灾",
+          "upgraded": false,
+          "card_type": "Curse",
+          "rarity": "Curse",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": -1,
+          "star_cost": 0
+        },
+        {
+          "index": 11,
+          "card_id": "VOLLEY",
+          "name": "连射",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Uncommon",
+          "costs_x": true,
+          "star_costs_x": false,
+          "energy_cost": 0,
+          "star_cost": 0
+        }
+      ],
+      "relics": [
+        {
+          "index": 0,
+          "relic_id": "BURNING_BLOOD",
+          "name": "燃烧之血",
+          "description": "在战斗结束时，回复[green]6[/green]点生命。",
+          "stack": null,
+          "is_melted": false
+        },
+        {
+          "index": 1,
+          "relic_id": "LEAD_PAPERWEIGHT",
+          "name": "铅制镇纸",
+          "description": "拾起时，从[blue]2[/blue]张无色牌中选择[blue]1张[/blue]加入你的[gold]牌组[/gold]。",
+          "stack": null,
+          "is_melted": false
+        }
+      ],
+      "players": [
+        {
+          "player_id": "1",
+          "slot_index": 0,
+          "is_local": true,
+          "is_connected": true,
+          "character_id": "IRONCLAD",
+          "character_name": "铁甲战士",
+          "current_hp": 64,
+          "max_hp": 80,
+          "gold": 99,
+          "is_alive": true
+        }
+      ],
+      "potions": [
+        {
+          "index": 0,
+          "potion_id": null,
+          "name": null,
+          "description": null,
+          "rarity": null,
+          "occupied": false,
+          "usage": null,
+          "target_type": null,
+          "is_queued": false,
+          "requires_target": false,
+          "target_index_space": null,
+          "valid_target_indices": [],
+          "can_use": false,
+          "can_discard": false
+        },
+        {
+          "index": 1,
+          "potion_id": null,
+          "name": null,
+          "description": null,
+          "rarity": null,
+          "occupied": false,
+          "usage": null,
+          "target_type": null,
+          "is_queued": false,
+          "requires_target": false,
+          "target_index_space": null,
+          "valid_target_indices": [],
+          "can_use": false,
+          "can_discard": false
+        }
+      ]
+    },
+    "multiplayer": null,
+    "multiplayer_lobby": null,
+    "map": {
+      "current_node": {
+        "row": 0,
+        "col": 3
+      },
+      "is_travel_enabled": true,
+      "is_traveling": false,
+      "map_generation_count": 1,
+      "rows": 16,
+      "cols": 7,
+      "starting_node": {
+        "row": 0,
+        "col": 3
+      },
+      "boss_node": {
+        "row": 16,
+        "col": 3
+      },
+      "second_boss_node": null,
+      "nodes": [
+        {
+          "row": 0,
+          "col": 3,
+          "node_type": "Ancient",
+          "state": "Traveled",
+          "visited": true,
+          "is_current": true,
+          "is_available": false,
+          "is_start": true,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [],
+          "children": [
+            {
+              "row": 1,
+              "col": 2
+            },
+            {
+              "row": 1,
+              "col": 4
+            },
+            {
+              "row": 1,
+              "col": 6
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 2,
+          "node_type": "Monster",
+          "state": "Travelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": true,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 0,
+              "col": 3
+            }
+          ],
+          "children": [
+            {
+              "row": 2,
+              "col": 2
+            },
+            {
+              "row": 2,
+              "col": 3
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 4,
+          "node_type": "Monster",
+          "state": "Travelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": true,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 0,
+              "col": 3
+            }
+          ],
+          "children": [
+            {
+              "row": 2,
+              "col": 4
+            }
+          ]
+        },
+        {
+          "row": 1,
+          "col": 6,
+          "node_type": "Monster",
+          "state": "Travelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": true,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 0,
+              "col": 3
+            }
+          ],
+          "children": [
+            {
+              "row": 2,
+              "col": 6
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 2,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "children": [
+            {
+              "row": 3,
+              "col": 2
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 3,
+          "node_type": "Unknown",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 1,
+              "col": 2
+            }
+          ],
+          "children": [
+            {
+              "row": 3,
+              "col": 2
+            },
+            {
+              "row": 3,
+              "col": 4
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 4,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 1,
+              "col": 4
+            }
+          ],
+          "children": [
+            {
+              "row": 3,
+              "col": 4
+            }
+          ]
+        },
+        {
+          "row": 2,
+          "col": 6,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 1,
+              "col": 6
+            }
+          ],
+          "children": [
+            {
+              "row": 3,
+              "col": 6
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "col": 2,
+          "node_type": "Shop",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 2,
+              "col": 2
+            },
+            {
+              "row": 2,
+              "col": 3
+            }
+          ],
+          "children": [
+            {
+              "row": 4,
+              "col": 3
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "col": 4,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 2,
+              "col": 3
+            },
+            {
+              "row": 2,
+              "col": 4
+            }
+          ],
+          "children": [
+            {
+              "row": 4,
+              "col": 3
+            },
+            {
+              "row": 4,
+              "col": 5
+            }
+          ]
+        },
+        {
+          "row": 3,
+          "col": 6,
+          "node_type": "Unknown",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 2,
+              "col": 6
+            }
+          ],
+          "children": [
+            {
+              "row": 4,
+              "col": 6
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "col": 3,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 3,
+              "col": 2
+            },
+            {
+              "row": 3,
+              "col": 4
+            }
+          ],
+          "children": [
+            {
+              "row": 5,
+              "col": 2
+            },
+            {
+              "row": 5,
+              "col": 3
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "col": 5,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 3,
+              "col": 4
+            }
+          ],
+          "children": [
+            {
+              "row": 5,
+              "col": 5
+            }
+          ]
+        },
+        {
+          "row": 4,
+          "col": 6,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 3,
+              "col": 6
+            }
+          ],
+          "children": [
+            {
+              "row": 5,
+              "col": 6
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "col": 2,
+          "node_type": "RestSite",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 4,
+              "col": 3
+            }
+          ],
+          "children": [
+            {
+              "row": 6,
+              "col": 2
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "col": 3,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 4,
+              "col": 3
+            }
+          ],
+          "children": [
+            {
+              "row": 6,
+              "col": 3
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "col": 5,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 4,
+              "col": 5
+            }
+          ],
+          "children": [
+            {
+              "row": 6,
+              "col": 5
+            }
+          ]
+        },
+        {
+          "row": 5,
+          "col": 6,
+          "node_type": "Elite",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 4,
+              "col": 6
+            }
+          ],
+          "children": [
+            {
+              "row": 6,
+              "col": 6
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "col": 2,
+          "node_type": "Elite",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 5,
+              "col": 2
+            }
+          ],
+          "children": [
+            {
+              "row": 7,
+              "col": 3
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "col": 3,
+          "node_type": "Elite",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 5,
+              "col": 3
+            }
+          ],
+          "children": [
+            {
+              "row": 7,
+              "col": 3
+            },
+            {
+              "row": 7,
+              "col": 4
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "col": 5,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 5,
+              "col": 5
+            }
+          ],
+          "children": [
+            {
+              "row": 7,
+              "col": 4
+            }
+          ]
+        },
+        {
+          "row": 6,
+          "col": 6,
+          "node_type": "RestSite",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 5,
+              "col": 6
+            }
+          ],
+          "children": [
+            {
+              "row": 7,
+              "col": 6
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "col": 3,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 6,
+              "col": 2
+            },
+            {
+              "row": 6,
+              "col": 3
+            }
+          ],
+          "children": [
+            {
+              "row": 8,
+              "col": 2
+            },
+            {
+              "row": 8,
+              "col": 4
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "col": 4,
+          "node_type": "RestSite",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 6,
+              "col": 3
+            },
+            {
+              "row": 6,
+              "col": 5
+            }
+          ],
+          "children": [
+            {
+              "row": 8,
+              "col": 4
+            },
+            {
+              "row": 8,
+              "col": 5
+            }
+          ]
+        },
+        {
+          "row": 7,
+          "col": 6,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 6,
+              "col": 6
+            }
+          ],
+          "children": [
+            {
+              "row": 8,
+              "col": 6
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "col": 2,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 7,
+              "col": 3
+            }
+          ],
+          "children": [
+            {
+              "row": 9,
+              "col": 2
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "col": 4,
+          "node_type": "Shop",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 7,
+              "col": 3
+            },
+            {
+              "row": 7,
+              "col": 4
+            }
+          ],
+          "children": [
+            {
+              "row": 9,
+              "col": 4
+            },
+            {
+              "row": 9,
+              "col": 5
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "col": 5,
+          "node_type": "Elite",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 7,
+              "col": 4
+            }
+          ],
+          "children": [
+            {
+              "row": 9,
+              "col": 6
+            }
+          ]
+        },
+        {
+          "row": 8,
+          "col": 6,
+          "node_type": "Elite",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 7,
+              "col": 6
+            }
+          ],
+          "children": [
+            {
+              "row": 9,
+              "col": 6
+            }
+          ]
+        },
+        {
+          "row": 9,
+          "col": 2,
+          "node_type": "Treasure",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 8,
+              "col": 2
+            }
+          ],
+          "children": [
+            {
+              "row": 10,
+              "col": 1
+            },
+            {
+              "row": 10,
+              "col": 3
+            }
+          ]
+        },
+        {
+          "row": 9,
+          "col": 4,
+          "node_type": "Treasure",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 8,
+              "col": 4
+            }
+          ],
+          "children": [
+            {
+              "row": 10,
+              "col": 4
+            }
+          ]
+        },
+        {
+          "row": 9,
+          "col": 5,
+          "node_type": "Treasure",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 8,
+              "col": 4
+            }
+          ],
+          "children": [
+            {
+              "row": 10,
+              "col": 6
+            }
+          ]
+        },
+        {
+          "row": 9,
+          "col": 6,
+          "node_type": "Treasure",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 8,
+              "col": 5
+            },
+            {
+              "row": 8,
+              "col": 6
+            }
+          ],
+          "children": [
+            {
+              "row": 10,
+              "col": 6
+            }
+          ]
+        },
+        {
+          "row": 10,
+          "col": 1,
+          "node_type": "Elite",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 9,
+              "col": 2
+            }
+          ],
+          "children": [
+            {
+              "row": 11,
+              "col": 0
+            }
+          ]
+        },
+        {
+          "row": 10,
+          "col": 3,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 9,
+              "col": 2
+            }
+          ],
+          "children": [
+            {
+              "row": 11,
+              "col": 3
+            }
+          ]
+        },
+        {
+          "row": 10,
+          "col": 4,
+          "node_type": "Unknown",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 9,
+              "col": 4
+            }
+          ],
+          "children": [
+            {
+              "row": 11,
+              "col": 4
+            }
+          ]
+        },
+        {
+          "row": 10,
+          "col": 6,
+          "node_type": "Unknown",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 9,
+              "col": 5
+            },
+            {
+              "row": 9,
+              "col": 6
+            }
+          ],
+          "children": [
+            {
+              "row": 11,
+              "col": 6
+            }
+          ]
+        },
+        {
+          "row": 11,
+          "col": 0,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 10,
+              "col": 1
+            }
+          ],
+          "children": [
+            {
+              "row": 12,
+              "col": 0
+            }
+          ]
+        },
+        {
+          "row": 11,
+          "col": 3,
+          "node_type": "Unknown",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 10,
+              "col": 3
+            }
+          ],
+          "children": [
+            {
+              "row": 12,
+              "col": 2
+            },
+            {
+              "row": 12,
+              "col": 4
+            }
+          ]
+        },
+        {
+          "row": 11,
+          "col": 4,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 10,
+              "col": 4
+            }
+          ],
+          "children": [
+            {
+              "row": 12,
+              "col": 4
+            }
+          ]
+        },
+        {
+          "row": 11,
+          "col": 6,
+          "node_type": "Unknown",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 10,
+              "col": 6
+            }
+          ],
+          "children": [
+            {
+              "row": 12,
+              "col": 5
+            },
+            {
+              "row": 12,
+              "col": 6
+            }
+          ]
+        },
+        {
+          "row": 12,
+          "col": 0,
+          "node_type": "Unknown",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 11,
+              "col": 0
+            }
+          ],
+          "children": [
+            {
+              "row": 13,
+              "col": 1
+            }
+          ]
+        },
+        {
+          "row": 12,
+          "col": 2,
+          "node_type": "Elite",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 11,
+              "col": 3
+            }
+          ],
+          "children": [
+            {
+              "row": 13,
+              "col": 2
+            }
+          ]
+        },
+        {
+          "row": 12,
+          "col": 4,
+          "node_type": "RestSite",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 11,
+              "col": 3
+            },
+            {
+              "row": 11,
+              "col": 4
+            }
+          ],
+          "children": [
+            {
+              "row": 13,
+              "col": 4
+            }
+          ]
+        },
+        {
+          "row": 12,
+          "col": 5,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 11,
+              "col": 6
+            }
+          ],
+          "children": [
+            {
+              "row": 13,
+              "col": 5
+            }
+          ]
+        },
+        {
+          "row": 12,
+          "col": 6,
+          "node_type": "RestSite",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 11,
+              "col": 6
+            }
+          ],
+          "children": [
+            {
+              "row": 13,
+              "col": 5
+            }
+          ]
+        },
+        {
+          "row": 13,
+          "col": 1,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 12,
+              "col": 0
+            }
+          ],
+          "children": [
+            {
+              "row": 14,
+              "col": 1
+            }
+          ]
+        },
+        {
+          "row": 13,
+          "col": 2,
+          "node_type": "Unknown",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 12,
+              "col": 2
+            }
+          ],
+          "children": [
+            {
+              "row": 14,
+              "col": 3
+            }
+          ]
+        },
+        {
+          "row": 13,
+          "col": 4,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 12,
+              "col": 4
+            }
+          ],
+          "children": [
+            {
+              "row": 14,
+              "col": 3
+            }
+          ]
+        },
+        {
+          "row": 13,
+          "col": 5,
+          "node_type": "Monster",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 12,
+              "col": 5
+            },
+            {
+              "row": 12,
+              "col": 6
+            }
+          ],
+          "children": [
+            {
+              "row": 14,
+              "col": 4
+            },
+            {
+              "row": 14,
+              "col": 6
+            }
+          ]
+        },
+        {
+          "row": 14,
+          "col": 1,
+          "node_type": "Unknown",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 13,
+              "col": 1
+            }
+          ],
+          "children": [
+            {
+              "row": 15,
+              "col": 2
+            }
+          ]
+        },
+        {
+          "row": 14,
+          "col": 3,
+          "node_type": "Elite",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 13,
+              "col": 2
+            },
+            {
+              "row": 13,
+              "col": 4
+            }
+          ],
+          "children": [
+            {
+              "row": 15,
+              "col": 2
+            }
+          ]
+        },
+        {
+          "row": 14,
+          "col": 4,
+          "node_type": "Shop",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 13,
+              "col": 5
+            }
+          ],
+          "children": [
+            {
+              "row": 15,
+              "col": 4
+            }
+          ]
+        },
+        {
+          "row": 14,
+          "col": 6,
+          "node_type": "Unknown",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 13,
+              "col": 5
+            }
+          ],
+          "children": [
+            {
+              "row": 15,
+              "col": 6
+            }
+          ]
+        },
+        {
+          "row": 15,
+          "col": 2,
+          "node_type": "RestSite",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 14,
+              "col": 1
+            },
+            {
+              "row": 14,
+              "col": 3
+            }
+          ],
+          "children": [
+            {
+              "row": 16,
+              "col": 3
+            }
+          ]
+        },
+        {
+          "row": 15,
+          "col": 4,
+          "node_type": "RestSite",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 14,
+              "col": 4
+            }
+          ],
+          "children": [
+            {
+              "row": 16,
+              "col": 3
+            }
+          ]
+        },
+        {
+          "row": 15,
+          "col": 6,
+          "node_type": "RestSite",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": false,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 14,
+              "col": 6
+            }
+          ],
+          "children": [
+            {
+              "row": 16,
+              "col": 3
+            }
+          ]
+        },
+        {
+          "row": 16,
+          "col": 3,
+          "node_type": "Boss",
+          "state": "Untravelable",
+          "visited": false,
+          "is_current": false,
+          "is_available": false,
+          "is_start": false,
+          "is_boss": true,
+          "is_second_boss": false,
+          "parents": [
+            {
+              "row": 15,
+              "col": 2
+            },
+            {
+              "row": 15,
+              "col": 4
+            },
+            {
+              "row": 15,
+              "col": 6
+            }
+          ],
+          "children": []
+        }
+      ],
+      "available_nodes": [
+        {
+          "index": 0,
+          "row": 1,
+          "col": 2,
+          "node_type": "Monster",
+          "state": "Travelable"
+        },
+        {
+          "index": 1,
+          "row": 1,
+          "col": 4,
+          "node_type": "Monster",
+          "state": "Travelable"
+        },
+        {
+          "index": 2,
+          "row": 1,
+          "col": 6,
+          "node_type": "Monster",
+          "state": "Travelable"
+        }
+      ]
+    },
+    "selection": null,
+    "character_select": null,
+    "timeline": null,
+    "chest": null,
+    "event": null,
+    "shop": null,
+    "rest": null,
+    "reward": null,
+    "modal": null,
+    "game_over": null
+  },
+  "scene_summary": {
+    "screen": "MAP",
+    "available_action_count": 1,
+    "available_actions": [
+      "choose_map_node"
+    ]
+  },
+  "suggested_smoke_case": {
+    "name": "main_menu_live_probe",
+    "builder": "_build_map_fast_decision",
+    "builder_expect": {},
+    "user_text": "which path",
+    "state": {
+      "state_version": 6,
+      "run_id": "6AXLHTNXPV",
+      "screen": "MAP",
+      "session": {
+        "mode": "singleplayer",
+        "phase": "run",
+        "control_scope": "local_player"
+      },
+      "in_combat": false,
+      "turn": null,
+      "available_actions": [
+        "choose_map_node"
+      ],
+      "combat": null,
+      "run": {
+        "character_id": "IRONCLAD",
+        "character_name": "铁甲战士",
+        "current_hp": 64,
+        "max_hp": 80,
+        "gold": 99,
+        "max_energy": 3,
+        "base_orb_slots": 0,
+        "deck": [
+          {
+            "index": 0,
+            "card_id": "STRIKE_IRONCLAD",
+            "name": "打击",
+            "upgraded": false,
+            "card_type": "Attack",
+            "rarity": "Basic",
+            "costs_x": false,
+            "star_costs_x": false,
+            "energy_cost": 1,
+            "star_cost": 0
+          },
+          {
+            "index": 1,
+            "card_id": "STRIKE_IRONCLAD",
+            "name": "打击",
+            "upgraded": false,
+            "card_type": "Attack",
+            "rarity": "Basic",
+            "costs_x": false,
+            "star_costs_x": false,
+            "energy_cost": 1,
+            "star_cost": 0
+          },
+          {
+            "index": 2,
+            "card_id": "STRIKE_IRONCLAD",
+            "name": "打击",
+            "upgraded": false,
+            "card_type": "Attack",
+            "rarity": "Basic",
+            "costs_x": false,
+            "star_costs_x": false,
+            "energy_cost": 1,
+            "star_cost": 0
+          },
+          {
+            "index": 3,
+            "card_id": "STRIKE_IRONCLAD",
+            "name": "打击",
+            "upgraded": false,
+            "card_type": "Attack",
+            "rarity": "Basic",
+            "costs_x": false,
+            "star_costs_x": false,
+            "energy_cost": 1,
+            "star_cost": 0
+          },
+          {
+            "index": 4,
+            "card_id": "STRIKE_IRONCLAD",
+            "name": "打击",
+            "upgraded": false,
+            "card_type": "Attack",
+            "rarity": "Basic",
+            "costs_x": false,
+            "star_costs_x": false,
+            "energy_cost": 1,
+            "star_cost": 0
+          },
+          {
+            "index": 5,
+            "card_id": "DEFEND_IRONCLAD",
+            "name": "防御",
+            "upgraded": false,
+            "card_type": "Skill",
+            "rarity": "Basic",
+            "costs_x": false,
+            "star_costs_x": false,
+            "energy_cost": 1,
+            "star_cost": 0
+          },
+          {
+            "index": 6,
+            "card_id": "DEFEND_IRONCLAD",
+            "name": "防御",
+            "upgraded": false,
+            "card_type": "Skill",
+            "rarity": "Basic",
+            "costs_x": false,
+            "star_costs_x": false,
+            "energy_cost": 1,
+            "star_cost": 0
+          },
+          {
+            "index": 7,
+            "card_id": "DEFEND_IRONCLAD",
+            "name": "防御",
+            "upgraded": false,
+            "card_type": "Skill",
+            "rarity": "Basic",
+            "costs_x": false,
+            "star_costs_x": false,
+            "energy_cost": 1,
+            "star_cost": 0
+          },
+          {
+            "index": 8,
+            "card_id": "DEFEND_IRONCLAD",
+            "name": "防御",
+            "upgraded": false,
+            "card_type": "Skill",
+            "rarity": "Basic",
+            "costs_x": false,
+            "star_costs_x": false,
+            "energy_cost": 1,
+            "star_cost": 0
+          },
+          {
+            "index": 9,
+            "card_id": "BASH",
+            "name": "痛击",
+            "upgraded": false,
+            "card_type": "Attack",
+            "rarity": "Basic",
+            "costs_x": false,
+            "star_costs_x": false,
+            "energy_cost": 2,
+            "star_cost": 0
+          },
+          {
+            "index": 10,
+            "card_id": "ASCENDERS_BANE",
+            "name": "进阶之灾",
+            "upgraded": false,
+            "card_type": "Curse",
+            "rarity": "Curse",
+            "costs_x": false,
+            "star_costs_x": false,
+            "energy_cost": -1,
+            "star_cost": 0
+          },
+          {
+            "index": 11,
+            "card_id": "VOLLEY",
+            "name": "连射",
+            "upgraded": false,
+            "card_type": "Attack",
+            "rarity": "Uncommon",
+            "costs_x": true,
+            "star_costs_x": false,
+            "energy_cost": 0,
+            "star_cost": 0
+          }
+        ],
+        "relics": [
+          {
+            "index": 0,
+            "relic_id": "BURNING_BLOOD",
+            "name": "燃烧之血",
+            "description": "在战斗结束时，回复[green]6[/green]点生命。",
+            "stack": null,
+            "is_melted": false
+          },
+          {
+            "index": 1,
+            "relic_id": "LEAD_PAPERWEIGHT",
+            "name": "铅制镇纸",
+            "description": "拾起时，从[blue]2[/blue]张无色牌中选择[blue]1张[/blue]加入你的[gold]牌组[/gold]。",
+            "stack": null,
+            "is_melted": false
+          }
+        ],
+        "players": [
+          {
+            "player_id": "1",
+            "slot_index": 0,
+            "is_local": true,
+            "is_connected": true,
+            "character_id": "IRONCLAD",
+            "character_name": "铁甲战士",
+            "current_hp": 64,
+            "max_hp": 80,
+            "gold": 99,
+            "is_alive": true
+          }
+        ],
+        "potions": [
+          {
+            "index": 0,
+            "potion_id": null,
+            "name": null,
+            "description": null,
+            "rarity": null,
+            "occupied": false,
+            "usage": null,
+            "target_type": null,
+            "is_queued": false,
+            "requires_target": false,
+            "target_index_space": null,
+            "valid_target_indices": [],
+            "can_use": false,
+            "can_discard": false
+          },
+          {
+            "index": 1,
+            "potion_id": null,
+            "name": null,
+            "description": null,
+            "rarity": null,
+            "occupied": false,
+            "usage": null,
+            "target_type": null,
+            "is_queued": false,
+            "requires_target": false,
+            "target_index_space": null,
+            "valid_target_indices": [],
+            "can_use": false,
+            "can_discard": false
+          }
+        ]
+      },
+      "multiplayer": null,
+      "multiplayer_lobby": null,
+      "map": {
+        "current_node": {
+          "row": 0,
+          "col": 3
+        },
+        "is_travel_enabled": true,
+        "is_traveling": false,
+        "map_generation_count": 1,
+        "rows": 16,
+        "cols": 7,
+        "starting_node": {
+          "row": 0,
+          "col": 3
+        },
+        "boss_node": {
+          "row": 16,
+          "col": 3
+        },
+        "second_boss_node": null,
+        "nodes": [
+          {
+            "row": 0,
+            "col": 3,
+            "node_type": "Ancient",
+            "state": "Traveled",
+            "visited": true,
+            "is_current": true,
+            "is_available": false,
+            "is_start": true,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [],
+            "children": [
+              {
+                "row": 1,
+                "col": 2
+              },
+              {
+                "row": 1,
+                "col": 4
+              },
+              {
+                "row": 1,
+                "col": 6
+              }
+            ]
+          },
+          {
+            "row": 1,
+            "col": 2,
+            "node_type": "Monster",
+            "state": "Travelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": true,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 0,
+                "col": 3
+              }
+            ],
+            "children": [
+              {
+                "row": 2,
+                "col": 2
+              },
+              {
+                "row": 2,
+                "col": 3
+              }
+            ]
+          },
+          {
+            "row": 1,
+            "col": 4,
+            "node_type": "Monster",
+            "state": "Travelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": true,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 0,
+                "col": 3
+              }
+            ],
+            "children": [
+              {
+                "row": 2,
+                "col": 4
+              }
+            ]
+          },
+          {
+            "row": 1,
+            "col": 6,
+            "node_type": "Monster",
+            "state": "Travelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": true,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 0,
+                "col": 3
+              }
+            ],
+            "children": [
+              {
+                "row": 2,
+                "col": 6
+              }
+            ]
+          },
+          {
+            "row": 2,
+            "col": 2,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 1,
+                "col": 2
+              }
+            ],
+            "children": [
+              {
+                "row": 3,
+                "col": 2
+              }
+            ]
+          },
+          {
+            "row": 2,
+            "col": 3,
+            "node_type": "Unknown",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 1,
+                "col": 2
+              }
+            ],
+            "children": [
+              {
+                "row": 3,
+                "col": 2
+              },
+              {
+                "row": 3,
+                "col": 4
+              }
+            ]
+          },
+          {
+            "row": 2,
+            "col": 4,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 1,
+                "col": 4
+              }
+            ],
+            "children": [
+              {
+                "row": 3,
+                "col": 4
+              }
+            ]
+          },
+          {
+            "row": 2,
+            "col": 6,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 1,
+                "col": 6
+              }
+            ],
+            "children": [
+              {
+                "row": 3,
+                "col": 6
+              }
+            ]
+          },
+          {
+            "row": 3,
+            "col": 2,
+            "node_type": "Shop",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 2,
+                "col": 2
+              },
+              {
+                "row": 2,
+                "col": 3
+              }
+            ],
+            "children": [
+              {
+                "row": 4,
+                "col": 3
+              }
+            ]
+          },
+          {
+            "row": 3,
+            "col": 4,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 2,
+                "col": 3
+              },
+              {
+                "row": 2,
+                "col": 4
+              }
+            ],
+            "children": [
+              {
+                "row": 4,
+                "col": 3
+              },
+              {
+                "row": 4,
+                "col": 5
+              }
+            ]
+          },
+          {
+            "row": 3,
+            "col": 6,
+            "node_type": "Unknown",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 2,
+                "col": 6
+              }
+            ],
+            "children": [
+              {
+                "row": 4,
+                "col": 6
+              }
+            ]
+          },
+          {
+            "row": 4,
+            "col": 3,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 3,
+                "col": 2
+              },
+              {
+                "row": 3,
+                "col": 4
+              }
+            ],
+            "children": [
+              {
+                "row": 5,
+                "col": 2
+              },
+              {
+                "row": 5,
+                "col": 3
+              }
+            ]
+          },
+          {
+            "row": 4,
+            "col": 5,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 3,
+                "col": 4
+              }
+            ],
+            "children": [
+              {
+                "row": 5,
+                "col": 5
+              }
+            ]
+          },
+          {
+            "row": 4,
+            "col": 6,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 3,
+                "col": 6
+              }
+            ],
+            "children": [
+              {
+                "row": 5,
+                "col": 6
+              }
+            ]
+          },
+          {
+            "row": 5,
+            "col": 2,
+            "node_type": "RestSite",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 4,
+                "col": 3
+              }
+            ],
+            "children": [
+              {
+                "row": 6,
+                "col": 2
+              }
+            ]
+          },
+          {
+            "row": 5,
+            "col": 3,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 4,
+                "col": 3
+              }
+            ],
+            "children": [
+              {
+                "row": 6,
+                "col": 3
+              }
+            ]
+          },
+          {
+            "row": 5,
+            "col": 5,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 4,
+                "col": 5
+              }
+            ],
+            "children": [
+              {
+                "row": 6,
+                "col": 5
+              }
+            ]
+          },
+          {
+            "row": 5,
+            "col": 6,
+            "node_type": "Elite",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 4,
+                "col": 6
+              }
+            ],
+            "children": [
+              {
+                "row": 6,
+                "col": 6
+              }
+            ]
+          },
+          {
+            "row": 6,
+            "col": 2,
+            "node_type": "Elite",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 5,
+                "col": 2
+              }
+            ],
+            "children": [
+              {
+                "row": 7,
+                "col": 3
+              }
+            ]
+          },
+          {
+            "row": 6,
+            "col": 3,
+            "node_type": "Elite",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 5,
+                "col": 3
+              }
+            ],
+            "children": [
+              {
+                "row": 7,
+                "col": 3
+              },
+              {
+                "row": 7,
+                "col": 4
+              }
+            ]
+          },
+          {
+            "row": 6,
+            "col": 5,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 5,
+                "col": 5
+              }
+            ],
+            "children": [
+              {
+                "row": 7,
+                "col": 4
+              }
+            ]
+          },
+          {
+            "row": 6,
+            "col": 6,
+            "node_type": "RestSite",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 5,
+                "col": 6
+              }
+            ],
+            "children": [
+              {
+                "row": 7,
+                "col": 6
+              }
+            ]
+          },
+          {
+            "row": 7,
+            "col": 3,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 6,
+                "col": 2
+              },
+              {
+                "row": 6,
+                "col": 3
+              }
+            ],
+            "children": [
+              {
+                "row": 8,
+                "col": 2
+              },
+              {
+                "row": 8,
+                "col": 4
+              }
+            ]
+          },
+          {
+            "row": 7,
+            "col": 4,
+            "node_type": "RestSite",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 6,
+                "col": 3
+              },
+              {
+                "row": 6,
+                "col": 5
+              }
+            ],
+            "children": [
+              {
+                "row": 8,
+                "col": 4
+              },
+              {
+                "row": 8,
+                "col": 5
+              }
+            ]
+          },
+          {
+            "row": 7,
+            "col": 6,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 6,
+                "col": 6
+              }
+            ],
+            "children": [
+              {
+                "row": 8,
+                "col": 6
+              }
+            ]
+          },
+          {
+            "row": 8,
+            "col": 2,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 7,
+                "col": 3
+              }
+            ],
+            "children": [
+              {
+                "row": 9,
+                "col": 2
+              }
+            ]
+          },
+          {
+            "row": 8,
+            "col": 4,
+            "node_type": "Shop",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 7,
+                "col": 3
+              },
+              {
+                "row": 7,
+                "col": 4
+              }
+            ],
+            "children": [
+              {
+                "row": 9,
+                "col": 4
+              },
+              {
+                "row": 9,
+                "col": 5
+              }
+            ]
+          },
+          {
+            "row": 8,
+            "col": 5,
+            "node_type": "Elite",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 7,
+                "col": 4
+              }
+            ],
+            "children": [
+              {
+                "row": 9,
+                "col": 6
+              }
+            ]
+          },
+          {
+            "row": 8,
+            "col": 6,
+            "node_type": "Elite",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 7,
+                "col": 6
+              }
+            ],
+            "children": [
+              {
+                "row": 9,
+                "col": 6
+              }
+            ]
+          },
+          {
+            "row": 9,
+            "col": 2,
+            "node_type": "Treasure",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 8,
+                "col": 2
+              }
+            ],
+            "children": [
+              {
+                "row": 10,
+                "col": 1
+              },
+              {
+                "row": 10,
+                "col": 3
+              }
+            ]
+          },
+          {
+            "row": 9,
+            "col": 4,
+            "node_type": "Treasure",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 8,
+                "col": 4
+              }
+            ],
+            "children": [
+              {
+                "row": 10,
+                "col": 4
+              }
+            ]
+          },
+          {
+            "row": 9,
+            "col": 5,
+            "node_type": "Treasure",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 8,
+                "col": 4
+              }
+            ],
+            "children": [
+              {
+                "row": 10,
+                "col": 6
+              }
+            ]
+          },
+          {
+            "row": 9,
+            "col": 6,
+            "node_type": "Treasure",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 8,
+                "col": 5
+              },
+              {
+                "row": 8,
+                "col": 6
+              }
+            ],
+            "children": [
+              {
+                "row": 10,
+                "col": 6
+              }
+            ]
+          },
+          {
+            "row": 10,
+            "col": 1,
+            "node_type": "Elite",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 9,
+                "col": 2
+              }
+            ],
+            "children": [
+              {
+                "row": 11,
+                "col": 0
+              }
+            ]
+          },
+          {
+            "row": 10,
+            "col": 3,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 9,
+                "col": 2
+              }
+            ],
+            "children": [
+              {
+                "row": 11,
+                "col": 3
+              }
+            ]
+          },
+          {
+            "row": 10,
+            "col": 4,
+            "node_type": "Unknown",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 9,
+                "col": 4
+              }
+            ],
+            "children": [
+              {
+                "row": 11,
+                "col": 4
+              }
+            ]
+          },
+          {
+            "row": 10,
+            "col": 6,
+            "node_type": "Unknown",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 9,
+                "col": 5
+              },
+              {
+                "row": 9,
+                "col": 6
+              }
+            ],
+            "children": [
+              {
+                "row": 11,
+                "col": 6
+              }
+            ]
+          },
+          {
+            "row": 11,
+            "col": 0,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 10,
+                "col": 1
+              }
+            ],
+            "children": [
+              {
+                "row": 12,
+                "col": 0
+              }
+            ]
+          },
+          {
+            "row": 11,
+            "col": 3,
+            "node_type": "Unknown",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 10,
+                "col": 3
+              }
+            ],
+            "children": [
+              {
+                "row": 12,
+                "col": 2
+              },
+              {
+                "row": 12,
+                "col": 4
+              }
+            ]
+          },
+          {
+            "row": 11,
+            "col": 4,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 10,
+                "col": 4
+              }
+            ],
+            "children": [
+              {
+                "row": 12,
+                "col": 4
+              }
+            ]
+          },
+          {
+            "row": 11,
+            "col": 6,
+            "node_type": "Unknown",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 10,
+                "col": 6
+              }
+            ],
+            "children": [
+              {
+                "row": 12,
+                "col": 5
+              },
+              {
+                "row": 12,
+                "col": 6
+              }
+            ]
+          },
+          {
+            "row": 12,
+            "col": 0,
+            "node_type": "Unknown",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 11,
+                "col": 0
+              }
+            ],
+            "children": [
+              {
+                "row": 13,
+                "col": 1
+              }
+            ]
+          },
+          {
+            "row": 12,
+            "col": 2,
+            "node_type": "Elite",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 11,
+                "col": 3
+              }
+            ],
+            "children": [
+              {
+                "row": 13,
+                "col": 2
+              }
+            ]
+          },
+          {
+            "row": 12,
+            "col": 4,
+            "node_type": "RestSite",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 11,
+                "col": 3
+              },
+              {
+                "row": 11,
+                "col": 4
+              }
+            ],
+            "children": [
+              {
+                "row": 13,
+                "col": 4
+              }
+            ]
+          },
+          {
+            "row": 12,
+            "col": 5,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 11,
+                "col": 6
+              }
+            ],
+            "children": [
+              {
+                "row": 13,
+                "col": 5
+              }
+            ]
+          },
+          {
+            "row": 12,
+            "col": 6,
+            "node_type": "RestSite",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 11,
+                "col": 6
+              }
+            ],
+            "children": [
+              {
+                "row": 13,
+                "col": 5
+              }
+            ]
+          },
+          {
+            "row": 13,
+            "col": 1,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 12,
+                "col": 0
+              }
+            ],
+            "children": [
+              {
+                "row": 14,
+                "col": 1
+              }
+            ]
+          },
+          {
+            "row": 13,
+            "col": 2,
+            "node_type": "Unknown",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 12,
+                "col": 2
+              }
+            ],
+            "children": [
+              {
+                "row": 14,
+                "col": 3
+              }
+            ]
+          },
+          {
+            "row": 13,
+            "col": 4,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 12,
+                "col": 4
+              }
+            ],
+            "children": [
+              {
+                "row": 14,
+                "col": 3
+              }
+            ]
+          },
+          {
+            "row": 13,
+            "col": 5,
+            "node_type": "Monster",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 12,
+                "col": 5
+              },
+              {
+                "row": 12,
+                "col": 6
+              }
+            ],
+            "children": [
+              {
+                "row": 14,
+                "col": 4
+              },
+              {
+                "row": 14,
+                "col": 6
+              }
+            ]
+          },
+          {
+            "row": 14,
+            "col": 1,
+            "node_type": "Unknown",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 13,
+                "col": 1
+              }
+            ],
+            "children": [
+              {
+                "row": 15,
+                "col": 2
+              }
+            ]
+          },
+          {
+            "row": 14,
+            "col": 3,
+            "node_type": "Elite",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 13,
+                "col": 2
+              },
+              {
+                "row": 13,
+                "col": 4
+              }
+            ],
+            "children": [
+              {
+                "row": 15,
+                "col": 2
+              }
+            ]
+          },
+          {
+            "row": 14,
+            "col": 4,
+            "node_type": "Shop",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 13,
+                "col": 5
+              }
+            ],
+            "children": [
+              {
+                "row": 15,
+                "col": 4
+              }
+            ]
+          },
+          {
+            "row": 14,
+            "col": 6,
+            "node_type": "Unknown",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 13,
+                "col": 5
+              }
+            ],
+            "children": [
+              {
+                "row": 15,
+                "col": 6
+              }
+            ]
+          },
+          {
+            "row": 15,
+            "col": 2,
+            "node_type": "RestSite",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 14,
+                "col": 1
+              },
+              {
+                "row": 14,
+                "col": 3
+              }
+            ],
+            "children": [
+              {
+                "row": 16,
+                "col": 3
+              }
+            ]
+          },
+          {
+            "row": 15,
+            "col": 4,
+            "node_type": "RestSite",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 14,
+                "col": 4
+              }
+            ],
+            "children": [
+              {
+                "row": 16,
+                "col": 3
+              }
+            ]
+          },
+          {
+            "row": 15,
+            "col": 6,
+            "node_type": "RestSite",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": false,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 14,
+                "col": 6
+              }
+            ],
+            "children": [
+              {
+                "row": 16,
+                "col": 3
+              }
+            ]
+          },
+          {
+            "row": 16,
+            "col": 3,
+            "node_type": "Boss",
+            "state": "Untravelable",
+            "visited": false,
+            "is_current": false,
+            "is_available": false,
+            "is_start": false,
+            "is_boss": true,
+            "is_second_boss": false,
+            "parents": [
+              {
+                "row": 15,
+                "col": 2
+              },
+              {
+                "row": 15,
+                "col": 4
+              },
+              {
+                "row": 15,
+                "col": 6
+              }
+            ],
+            "children": []
+          }
+        ],
+        "available_nodes": [
+          {
+            "index": 0,
+            "row": 1,
+            "col": 2,
+            "node_type": "Monster",
+            "state": "Travelable"
+          },
+          {
+            "index": 1,
+            "row": 1,
+            "col": 4,
+            "node_type": "Monster",
+            "state": "Travelable"
+          },
+          {
+            "index": 2,
+            "row": 1,
+            "col": 6,
+            "node_type": "Monster",
+            "state": "Travelable"
+          }
+        ]
+      },
+      "selection": null,
+      "character_select": null,
+      "timeline": null,
+      "chest": null,
+      "event": null,
+      "shop": null,
+      "rest": null,
+      "reward": null,
+      "modal": null,
+      "game_over": null
+    },
+    "fast_path_expect": {
+      "meta": {
+        "screen": "MAP"
+      },
+      "reply_nonempty": true
+    }
+  },
+  "capture_notes": [
+    "Captured from local_http backend at main menu during STS2 test run."
+  ],
+  "live_meta": {
+    "api_health_ready": true,
+    "api_health_check_error": null,
+    "action_details_error": null,
+    "available_action_details": [
+      {
+        "name": "choose_map_node",
+        "requires_target": false,
+        "requires_index": true
+      }
+    ]
+  }
+}

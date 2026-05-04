@@ -1,0 +1,670 @@
+[
+  {
+    "case_id": "case-1777275785805",
+    "timestamp": "2026-04-27 15:43:05",
+    "request_id": "req-1777275780707",
+    "screen": "EVENT",
+    "request_path": "llm",
+    "response_path": "second_pass_after_tool_calls",
+    "tool_execution_mode": "llm_tool_calls",
+    "second_pass_reason": "llm_tool_calls",
+    "used_second_pass": true,
+    "severity": "high",
+    "summary": "EVENT high 冲突：工具选择与画面不匹配",
+    "conflict_count": 1,
+    "conflict_kinds": [
+      "screen_tool_mismatch"
+    ],
+    "conflict_titles": [
+      "工具选择与画面不匹配"
+    ],
+    "conflict_summaries": [
+      "EVENT 画面选择了不匹配的工具：get_shared_scene_snapshot, get_phase_snapshot, get_structured_scene_state, get_..."
+    ],
+    "suggested_followup": [
+      "检查工具筛选逻辑和当前 screen 对应关系。"
+    ],
+    "conflicts": [
+      {
+        "kind": "screen_tool_mismatch",
+        "summary": "EVENT 画面选择了不匹配的工具：get_shared_scene_snapshot, get_phase_snapshot, get_structured_scene_state, get_pending_choice, get_planner_context, create_planner_handoff, append_event_knowledge, complete_event_handoff",
+        "expected_tools": [
+          "query_event_decision"
+        ],
+        "actual_tools": [
+          "get_shared_scene_snapshot",
+          "get_phase_snapshot",
+          "get_structured_scene_state",
+          "get_pending_choice",
+          "get_planner_context",
+          "create_planner_handoff",
+          "append_event_knowledge",
+          "complete_event_handoff"
+        ],
+        "title": "工具选择与画面不匹配",
+        "followup": "检查工具筛选逻辑和当前 screen 对应关系。"
+      }
+    ],
+    "user_text": "事件",
+    "assistant_reply_preview": "选**铅制镇纸**。当前金币99离商店节点还有距离，但路线不排斥商店，拿一张无色牌补牌组比药水栏位或诅咒换金币更稳定——贪婪会污染牌组，而药水是消耗品。",
+    "scene_snapshot": "Live scene: EVENT Run: HP 64/80 | Gold 99 | Deck 11 | Relics 1 Event: 涅奥 Options: 0:铅制镇纸 - 从[blue]2[/blue]张无色牌中选择[blue]1张[/blue]加入你的[gold]... [open] ; 1:药瓶皮套 - 获得[blue]1[/blue]个药水栏位并获得[blue]2[/blue]瓶随机药水。 [open] ; 2:诅咒珍珠 - 获得一张[red]贪婪[/red]，获得[blue]333[/blue][gold]金币[/g... [op...",
+    "player_state": {
+      "floor": 1,
+      "hp": 64,
+      "max_hp": 80,
+      "gold": 99,
+      "deck_size": 11
+    },
+    "baseline": {
+      "type": "event_choice",
+      "label": "铅制镇纸",
+      "confidence": 0.9,
+      "source": "visible_event_heuristic",
+      "action_name": "choose_event_option",
+      "option_index": 0,
+      "card_index": null,
+      "target_index": null,
+      "aliases": [
+        "铅制镇纸",
+        "从[blue]2[/blue]张无色牌中选择[blue]1张[/blue]加入你的[gold]牌组[/gold]。"
+      ],
+      "reasons": [
+        "金币可以转化成后续商店收益。",
+        "当前路线并不排斥商店，所以金币的后续价值不低。"
+      ]
+    },
+    "local_prompt_hints": {},
+    "local_prompt_hint_shown": false,
+    "tool_reply_locks": [],
+    "fast_path_meta": {},
+    "selected_tool_names": [
+      "get_shared_scene_snapshot",
+      "get_phase_snapshot",
+      "get_structured_scene_state",
+      "get_pending_choice",
+      "get_planner_context",
+      "create_planner_handoff",
+      "append_event_knowledge",
+      "complete_event_handoff",
+      "query_event_decision"
+    ],
+    "successful_tool_names": [
+      "get_shared_scene_snapshot",
+      "query_event_decision"
+    ],
+    "forced_tool_plan": null,
+    "tool_results": [
+      {
+        "name": "get_shared_scene_snapshot",
+        "status": "ok",
+        "args_preview": "{}",
+        "output_preview": "{\"scene_kind\": \"event\", \"title\": \"涅奥\", \"summary\": \"\", \"focus\": \"涅奥\", \"available_actions\": [{\"name\": \"choose_event_opt..."
+      },
+      {
+        "name": "query_event_decision",
+        "status": "ok",
+        "args_preview": "{\"event_name\": \"涅奥\"}",
+        "output_preview": "最佳事件选项：铅制镇纸 （序号 0，置信度 0.90）。理由：金币可以转化成后续商店收益。 当前路线并不排斥商店，所以金币的后续价值不低。"
+      }
+    ],
+    "runtime_metrics": {
+      "fast_path": false,
+      "response_path": "second_pass_after_tool_calls",
+      "tool_execution_mode": "llm_tool_calls",
+      "second_pass_reason": "llm_tool_calls",
+      "used_second_pass": true,
+      "first_model_ms": 2275.2,
+      "tool_total_ms": 2.7,
+      "second_model_ms": 2802.7,
+      "total_ms": 5161.6,
+      "selected_tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff"
+      ],
+      "successful_tool_names": [
+        "get_shared_scene_snapshot",
+        "query_event_decision"
+      ],
+      "tool_calls": [
+        "get_shared_scene_snapshot",
+        "query_event_decision"
+      ],
+      "scene_meta": {
+        "screen": "EVENT",
+        "hp": 64,
+        "max_hp": 80,
+        "gold": 99,
+        "deck_size": 11,
+        "relic_count": 1
+      },
+      "tool_timings": [
+        {
+          "name": "get_shared_scene_snapshot",
+          "ms": 0.9,
+          "status": "ok"
+        },
+        {
+          "name": "query_event_decision",
+          "ms": 1.8,
+          "status": "ok"
+        }
+      ],
+      "tool_results": [
+        {
+          "name": "get_shared_scene_snapshot",
+          "status": "ok",
+          "args_preview": "{}",
+          "output_preview": "{\"scene_kind\": \"event\", \"title\": \"涅奥\", \"summary\": \"\", \"focus\": \"涅奥\", \"available_actions\": [{\"name\": \"choose_event_opt..."
+        },
+        {
+          "name": "query_event_decision",
+          "status": "ok",
+          "args_preview": "{\"event_name\": \"涅奥\"}",
+          "output_preview": "最佳事件选项：铅制镇纸 （序号 0，置信度 0.90）。理由：金币可以转化成后续商店收益。 当前路线并不排斥商店，所以金币的后续价值不低。"
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "case-1777276634119",
+    "timestamp": "2026-04-27 15:57:14",
+    "request_id": "req-1777276631479",
+    "screen": "CARD_SELECTION",
+    "request_path": "llm",
+    "response_path": "second_pass_after_forced_tools",
+    "tool_execution_mode": "forced_tool_plan",
+    "second_pass_reason": "forced_tool_plan_without_direct_reply",
+    "used_second_pass": true,
+    "severity": "high",
+    "summary": "CARD_SELECTION high 冲突：工具选择与画面不匹配",
+    "conflict_count": 1,
+    "conflict_kinds": [
+      "screen_tool_mismatch"
+    ],
+    "conflict_titles": [
+      "工具选择与画面不匹配"
+    ],
+    "conflict_summaries": [
+      "CARD_SELECTION 画面选择了不匹配的工具：get_shared_scene_snapshot, get_phase_snapshot, get_structured_scene_st..."
+    ],
+    "suggested_followup": [
+      "检查工具筛选逻辑和当前 screen 对应关系。"
+    ],
+    "conflicts": [
+      {
+        "kind": "screen_tool_mismatch",
+        "summary": "CARD_SELECTION 画面选择了不匹配的工具：get_shared_scene_snapshot, get_phase_snapshot, get_structured_scene_state, get_pending_choice, get_planner_context, create_planner_handoff",
+        "expected_tools": [
+          "query_card_pick",
+          "query_card_remove"
+        ],
+        "actual_tools": [
+          "get_shared_scene_snapshot",
+          "get_phase_snapshot",
+          "get_structured_scene_state",
+          "get_pending_choice",
+          "get_planner_context",
+          "create_planner_handoff"
+        ],
+        "title": "工具选择与画面不匹配",
+        "followup": "检查工具筛选逻辑和当前 screen 对应关系。"
+      }
+    ],
+    "user_text": "选牌",
+    "assistant_reply_preview": "推荐：闪电霹雳。 理由：当前卡组缺稳定群伤，这张群体易伤+少量AOE正好补上缺口，配合你已有的痛击和剑柄打击，能大幅提升前期清怪效率。 操作：点击【闪电霹雳】即可。",
+    "scene_snapshot": "Live scene: CARD_SELECTION Run: HP 55/80 | Gold 149 | Deck 19 | Relics 4 Selection: [center]对所有敌人造成4点伤害，给予1层[gold]易伤[/gold]。[/center] Cards: 0:突破 - Attack ; 1:头槌 - Attack ; 2:闪电霹雳 - Attack Legal actions: collect_rewards_and_proceed, choose_reward_card(card_index/option_index),...",
+    "player_state": {
+      "floor": 1,
+      "hp": 55,
+      "max_hp": 80,
+      "gold": 149,
+      "deck_size": 19
+    },
+    "baseline": null,
+    "local_prompt_hints": {},
+    "local_prompt_hint_shown": false,
+    "tool_reply_locks": [
+      {
+        "tool_name": "query_card_pick",
+        "decision_kind": "card_pick",
+        "recommended_label": "闪电霹雳",
+        "reason_summary": "当前卡组还缺稳定群伤，这条缺口优先级很高，这张正好在补 AOE。 群体易伤加少量群伤很适合铁甲前期提速，也能为后续的多段攻击和旋风斩铺路。 它补的是当前阶段最缺的群伤、易伤覆盖。",
+        "action_name": "select_deck_card",
+        "option_index": 2,
+        "card_index": null,
+        "target_index": null,
+        "aliases": [
+          "闪电霹雳"
+        ]
+      }
+    ],
+    "fast_path_meta": {},
+    "selected_tool_names": [
+      "get_shared_scene_snapshot",
+      "get_phase_snapshot",
+      "get_structured_scene_state",
+      "get_pending_choice",
+      "get_planner_context",
+      "create_planner_handoff",
+      "query_card_pick"
+    ],
+    "successful_tool_names": [
+      "query_card_pick"
+    ],
+    "forced_tool_plan": {
+      "reason": "deck_card_pick",
+      "tools": [
+        {
+          "name": "query_card_pick",
+          "arguments": {}
+        }
+      ]
+    },
+    "tool_results": [
+      {
+        "name": "query_card_pick",
+        "status": "ok",
+        "args_preview": "{}",
+        "output_preview": "{\"sys_msg\": \"【当前构筑判断】\\n阶段：前期发育\\n主轴：中速稳健\\n主轴说明：还没完全定型，靠高质量单卡、易伤和稳健防御过渡。\\n当前要务：优先精简牌库，尽早处理低质量基础牌；先补过牌、能量、稳定防御，再谈慢速终局\\n已..."
+      }
+    ],
+    "runtime_metrics": {
+      "fast_path": false,
+      "response_path": "second_pass_after_forced_tools",
+      "tool_execution_mode": "forced_tool_plan",
+      "second_pass_reason": "forced_tool_plan_without_direct_reply",
+      "used_second_pass": true,
+      "first_model_ms": 0.0,
+      "tool_total_ms": 13.4,
+      "second_model_ms": 2578.7,
+      "total_ms": 2757.1,
+      "selected_tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff"
+      ],
+      "successful_tool_names": [
+        "query_card_pick"
+      ],
+      "tool_calls": [
+        "query_card_pick"
+      ],
+      "scene_meta": {
+        "screen": "CARD_SELECTION",
+        "hp": 55,
+        "max_hp": 80,
+        "gold": 149,
+        "deck_size": 19,
+        "relic_count": 4
+      },
+      "tool_timings": [
+        {
+          "name": "query_card_pick",
+          "ms": 13.4,
+          "status": "ok"
+        }
+      ],
+      "tool_results": [
+        {
+          "name": "query_card_pick",
+          "status": "ok",
+          "args_preview": "{}",
+          "output_preview": "{\"sys_msg\": \"【当前构筑判断】\\n阶段：前期发育\\n主轴：中速稳健\\n主轴说明：还没完全定型，靠高质量单卡、易伤和稳健防御过渡。\\n当前要务：优先精简牌库，尽早处理低质量基础牌；先补过牌、能量、稳定防御，再谈慢速终局\\n已..."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "case-1777276826740",
+    "timestamp": "2026-04-27 16:00:26",
+    "request_id": "req-1777276818490",
+    "screen": "CARD_SELECTION",
+    "request_path": "llm",
+    "response_path": "second_pass_after_tool_calls",
+    "tool_execution_mode": "llm_tool_calls",
+    "second_pass_reason": "llm_tool_calls",
+    "used_second_pass": true,
+    "severity": "high",
+    "summary": "CARD_SELECTION high 冲突：工具选择与画面不匹配",
+    "conflict_count": 1,
+    "conflict_kinds": [
+      "screen_tool_mismatch"
+    ],
+    "conflict_titles": [
+      "工具选择与画面不匹配"
+    ],
+    "conflict_summaries": [
+      "CARD_SELECTION 画面选择了不匹配的工具：get_shared_scene_snapshot, get_phase_snapshot, get_structured_scene_st..."
+    ],
+    "suggested_followup": [
+      "检查工具筛选逻辑和当前 screen 对应关系。"
+    ],
+    "conflicts": [
+      {
+        "kind": "screen_tool_mismatch",
+        "summary": "CARD_SELECTION 画面选择了不匹配的工具：get_shared_scene_snapshot, get_phase_snapshot, get_structured_scene_state, get_pending_choice, get_planner_context, create_planner_handoff",
+        "expected_tools": [
+          "query_card_pick",
+          "query_card_remove"
+        ],
+        "actual_tools": [
+          "get_shared_scene_snapshot",
+          "get_phase_snapshot",
+          "get_structured_scene_state",
+          "get_pending_choice",
+          "get_planner_context",
+          "create_planner_handoff"
+        ],
+        "title": "工具选择与画面不匹配",
+        "followup": "检查工具筛选逻辑和当前 screen 对应关系。"
+      }
+    ],
+    "user_text": "锻造",
+    "assistant_reply_preview": "推荐：升级 **战斗专注**。 理由：战斗专注是你当前中速稳健牌组的关键过牌核心，升级后能多抽1张牌，大幅提升运转流畅度，比升级打击或防御的收益高得多。 操作：选择第15张牌（战斗专注），点击升级即可。",
+    "scene_snapshot": "Live scene: CARD_SELECTION Run: HP 43/80 | Gold 182 | Deck 21 | Relics 5 Selection: 选择[blue]1[/blue]张牌来[gold]升级[/gold]。 Cards: 0:打击 - Attack ; 1:打击 - Attack ; 2:打击 - Attack ; 3:打击 - Attack ; 4:打击 - Attack ; 5:防御 - Skill ; 6:防御 - Skill ; 7:防御 - Skill ; ... Legal actions: select...",
+    "player_state": {
+      "floor": 1,
+      "hp": 43,
+      "max_hp": 80,
+      "gold": 182,
+      "deck_size": 21
+    },
+    "baseline": {
+      "type": "upgrade_card",
+      "label": "升级 战斗专注",
+      "confidence": 0.9,
+      "source": "local_upgrade_rules",
+      "action_name": "select_deck_card",
+      "option_index": 14,
+      "card_index": null,
+      "target_index": null,
+      "aliases": [
+        "升级 战斗专注",
+        "战斗专注"
+      ],
+      "reasons": [
+        "升级后通常更顺手，常常值得篝火处理。 它也是当前【中速稳健】的关键升级位。",
+        "升级核心牌的即时收益通常最稳定。"
+      ]
+    },
+    "local_prompt_hints": {},
+    "local_prompt_hint_shown": false,
+    "tool_reply_locks": [],
+    "fast_path_meta": {},
+    "selected_tool_names": [
+      "get_shared_scene_snapshot",
+      "get_phase_snapshot",
+      "get_structured_scene_state",
+      "get_pending_choice",
+      "get_planner_context",
+      "create_planner_handoff",
+      "query_card_pick"
+    ],
+    "successful_tool_names": [
+      "get_structured_scene_state",
+      "get_planner_context"
+    ],
+    "forced_tool_plan": null,
+    "tool_results": [
+      {
+        "name": "get_structured_scene_state",
+        "status": "ok",
+        "args_preview": "{}",
+        "output_preview": "{\"phase\": \"CARD_SELECTION\", \"screen\": \"CARD_SELECTION\", \"floor\": null, \"character_id\": \"IRONCLAD\", \"character_name\":..."
+      },
+      {
+        "name": "get_planner_context",
+        "status": "ok",
+        "args_preview": "{}",
+        "output_preview": "{\"profile\": \"full\", \"screen\": \"CARD_SELECTION\", \"state_revision\": \"2c10c1746cda\", \"scene_summary\": \"选择[blue]1[/blue]张..."
+      }
+    ],
+    "runtime_metrics": {
+      "fast_path": false,
+      "response_path": "second_pass_after_tool_calls",
+      "tool_execution_mode": "llm_tool_calls",
+      "second_pass_reason": "llm_tool_calls",
+      "used_second_pass": true,
+      "first_model_ms": 4054.8,
+      "tool_total_ms": 20.3,
+      "second_model_ms": 4124.4,
+      "total_ms": 8335.6,
+      "selected_tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff"
+      ],
+      "successful_tool_names": [
+        "get_structured_scene_state",
+        "get_planner_context"
+      ],
+      "tool_calls": [
+        "get_structured_scene_state",
+        "get_planner_context"
+      ],
+      "scene_meta": {
+        "screen": "CARD_SELECTION",
+        "hp": 43,
+        "max_hp": 80,
+        "gold": 182,
+        "deck_size": 21,
+        "relic_count": 5
+      },
+      "tool_timings": [
+        {
+          "name": "get_structured_scene_state",
+          "ms": 2.7,
+          "status": "ok"
+        },
+        {
+          "name": "get_planner_context",
+          "ms": 17.6,
+          "status": "ok"
+        }
+      ],
+      "tool_results": [
+        {
+          "name": "get_structured_scene_state",
+          "status": "ok",
+          "args_preview": "{}",
+          "output_preview": "{\"phase\": \"CARD_SELECTION\", \"screen\": \"CARD_SELECTION\", \"floor\": null, \"character_id\": \"IRONCLAD\", \"character_name\":..."
+        },
+        {
+          "name": "get_planner_context",
+          "status": "ok",
+          "args_preview": "{}",
+          "output_preview": "{\"profile\": \"full\", \"screen\": \"CARD_SELECTION\", \"state_revision\": \"2c10c1746cda\", \"scene_summary\": \"选择[blue]1[/blue]张..."
+        }
+      ]
+    }
+  },
+  {
+    "case_id": "case-1777349709252",
+    "timestamp": "2026-04-28 12:15:09",
+    "request_id": "req-1777349700888",
+    "screen": "EVENT",
+    "request_path": "llm",
+    "response_path": "second_pass_after_tool_calls",
+    "tool_execution_mode": "llm_tool_calls",
+    "second_pass_reason": "llm_tool_calls",
+    "used_second_pass": true,
+    "severity": "high",
+    "summary": "EVENT high 冲突：工具选择与画面不匹配",
+    "conflict_count": 1,
+    "conflict_kinds": [
+      "screen_tool_mismatch"
+    ],
+    "conflict_titles": [
+      "工具选择与画面不匹配"
+    ],
+    "conflict_summaries": [
+      "EVENT 画面选择了不匹配的工具：get_shared_scene_snapshot, get_phase_snapshot, get_structured_scene_state, get_..."
+    ],
+    "suggested_followup": [
+      "检查工具筛选逻辑和当前 screen 对应关系。"
+    ],
+    "conflicts": [
+      {
+        "kind": "screen_tool_mismatch",
+        "summary": "EVENT 画面选择了不匹配的工具：get_shared_scene_snapshot, get_phase_snapshot, get_structured_scene_state, get_pending_choice, get_planner_context, create_planner_handoff, append_event_knowledge, complete_event_handoff",
+        "expected_tools": [
+          "query_event_decision"
+        ],
+        "actual_tools": [
+          "get_shared_scene_snapshot",
+          "get_phase_snapshot",
+          "get_structured_scene_state",
+          "get_pending_choice",
+          "get_planner_context",
+          "create_planner_handoff",
+          "append_event_knowledge",
+          "complete_event_handoff"
+        ],
+        "title": "工具选择与画面不匹配",
+        "followup": "检查工具筛选逻辑和当前 screen 对应关系。"
+      }
+    ],
+    "user_text": "事件选择",
+    "assistant_reply_preview": "推荐：**松动羊毛剪**。 理由：当前牌组11张，有大量基础打击和防御，移除2张能直接精简牌库，让痛击和未来优质牌更容易上手。16点血换前期运转流畅度，非常划算。轰鸣海螺只对精英生效，前期不确定性高；新叶随机变化不如定向移除稳定。 操作：选择 **松动羊毛剪**（选项2），确认扣除16点生命后即可移除两张牌。",
+    "scene_snapshot": "Live scene: EVENT Run: HP 64/80 | Gold 99 | Deck 11 | Relics 1 Event: 涅奥 Options: 0:轰鸣海螺 - 在[gold]精英[/gold]战的战斗开始时，额外抽[blue]2[/blue]张牌。 [open] ; 1:新叶 - [gold]变化[/gold][blue]1[/blue]张牌。 [open] ; 2:松动羊毛剪 - 从你的[gold]牌组[/gold]中移除[blue]2[/blue]张牌，然后失去[red]... [open] Legal actions:...",
+    "player_state": {
+      "floor": 1,
+      "hp": 64,
+      "max_hp": 80,
+      "gold": 99,
+      "deck_size": 11
+    },
+    "baseline": {
+      "type": "event_choice",
+      "label": "松动羊毛剪",
+      "confidence": 0.8,
+      "source": "visible_event_heuristic",
+      "action_name": "choose_event_option",
+      "option_index": 2,
+      "card_index": null,
+      "target_index": null,
+      "aliases": [
+        "松动羊毛剪",
+        "从你的[gold]牌组[/gold]中移除[blue]2[/blue]张牌，然后失去[red]16[/red]点生命。"
+      ],
+      "reasons": [
+        "直接精简牌库，前期收益很高。",
+        "当前【中速稳健】本来就很吃牌库精简。"
+      ]
+    },
+    "local_prompt_hints": {},
+    "local_prompt_hint_shown": false,
+    "tool_reply_locks": [],
+    "fast_path_meta": {},
+    "selected_tool_names": [
+      "get_shared_scene_snapshot",
+      "get_phase_snapshot",
+      "get_structured_scene_state",
+      "get_pending_choice",
+      "get_planner_context",
+      "create_planner_handoff",
+      "append_event_knowledge",
+      "complete_event_handoff",
+      "query_event_decision"
+    ],
+    "successful_tool_names": [
+      "get_structured_scene_state",
+      "get_phase_snapshot"
+    ],
+    "forced_tool_plan": {
+      "reason": "event_decision",
+      "tool_choice": "required",
+      "tools": [
+        {
+          "name": "query_event_decision",
+          "arguments": {}
+        }
+      ]
+    },
+    "tool_results": [
+      {
+        "name": "get_structured_scene_state",
+        "status": "ok",
+        "args_preview": "{}",
+        "output_preview": "{\"phase\": \"EVENT\", \"screen\": \"EVENT\", \"floor\": null, \"character_id\": \"IRONCLAD\", \"character_name\": \"铁甲战士\", \"available..."
+      },
+      {
+        "name": "get_phase_snapshot",
+        "status": "ok",
+        "args_preview": "{}",
+        "output_preview": "{\"phase\": \"EVENT\", \"available_actions\": [{\"action_name\": \"choose_event_option\", \"label\": \"\", \"enabled\": true, \"card_i..."
+      }
+    ],
+    "runtime_metrics": {
+      "fast_path": false,
+      "response_path": "second_pass_after_tool_calls",
+      "tool_execution_mode": "llm_tool_calls",
+      "second_pass_reason": "llm_tool_calls",
+      "used_second_pass": true,
+      "first_model_ms": 2139.0,
+      "tool_total_ms": 0.8,
+      "second_model_ms": 6178.8,
+      "total_ms": 8427.5,
+      "selected_tool_names": [
+        "get_shared_scene_snapshot",
+        "get_phase_snapshot",
+        "get_structured_scene_state",
+        "get_pending_choice",
+        "get_planner_context",
+        "create_planner_handoff"
+      ],
+      "successful_tool_names": [
+        "get_structured_scene_state",
+        "get_phase_snapshot"
+      ],
+      "tool_calls": [
+        "get_structured_scene_state",
+        "get_phase_snapshot"
+      ],
+      "scene_meta": {
+        "screen": "EVENT",
+        "hp": 64,
+        "max_hp": 80,
+        "gold": 99,
+        "deck_size": 11,
+        "relic_count": 1
+      },
+      "tool_timings": [
+        {
+          "name": "get_structured_scene_state",
+          "ms": 0.7,
+          "status": "ok"
+        },
+        {
+          "name": "get_phase_snapshot",
+          "ms": 0.1,
+          "status": "ok"
+        }
+      ],
+      "tool_results": [
+        {
+          "name": "get_structured_scene_state",
+          "status": "ok",
+          "args_preview": "{}",
+          "output_preview": "{\"phase\": \"EVENT\", \"screen\": \"EVENT\", \"floor\": null, \"character_id\": \"IRONCLAD\", \"character_name\": \"铁甲战士\", \"available..."
+        },
+        {
+          "name": "get_phase_snapshot",
+          "status": "ok",
+          "args_preview": "{}",
+          "output_preview": "{\"phase\": \"EVENT\", \"available_actions\": [{\"action_name\": \"choose_event_option\", \"label\": \"\", \"enabled\": true, \"card_i..."
+        }
+      ]
+    }
+  }
+]

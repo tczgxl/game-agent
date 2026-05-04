@@ -1,0 +1,56 @@
+{
+  "backend_info": {
+    "backend_name": "godot_upstream",
+    "backend_mode": "native_full_run",
+    "base_url": "http://127.0.0.1:15526",
+    "backend_label": "godot_upstream:native_full_run",
+    "transport_kind": "godot_upstream_direct_http",
+    "state_path": "/api/v2/full_run_env/state",
+    "step_path": "/api/v2/full_run_env/step"
+  },
+  "status": "ok",
+  "connectivity": {
+    "base_url": "http://127.0.0.1:15526",
+    "scheme": "http",
+    "host": "127.0.0.1",
+    "port": 15526,
+    "reachable": true
+  },
+  "health": {
+    "status": "ready",
+    "backend_kind": "spectator",
+    "coverage_tier": "visible",
+    "upstream_state_type": "menu",
+    "backend_name": "godot_upstream",
+    "backend_mode": "native_full_run",
+    "base_url": "http://127.0.0.1:15526"
+  },
+  "summary": {
+    "screen": "MENU",
+    "state_type": "menu",
+    "floor": null,
+    "act": null,
+    "available_actions": [
+      "select_character"
+    ],
+    "available_action_details": [
+      {
+        "name": "select_character",
+        "requires_target": false,
+        "requires_index": true,
+        "option_indices": [
+          0,
+          1,
+          2
+        ],
+        "card_indices": [],
+        "target_indices": [],
+        "raw_actions": [
+          "select_character"
+        ]
+      }
+    ],
+    "terminal": false,
+    "run_outcome": ""
+  }
+}

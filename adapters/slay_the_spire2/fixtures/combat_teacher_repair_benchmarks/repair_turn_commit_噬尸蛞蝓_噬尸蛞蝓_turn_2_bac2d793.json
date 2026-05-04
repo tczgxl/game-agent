@@ -1,0 +1,966 @@
+﻿{
+  "schema_version": "combat_benchmark_v1",
+  "benchmark_name": "turn_commit__噬尸蛞蝓_噬尸蛞蝓__turn_2__bac2d793",
+  "benchmark_tag": "turn_commit",
+  "source": {
+    "transition_id": "bac2d7931e9f50984066026359be682ccaa4255d",
+    "session_id": "combat_transitions_20260419_171921",
+    "session_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\combat_transition_sessions\\combat_transitions_20260419_171921.json",
+    "transition_index": 158,
+    "mode": "replay",
+    "source_type": "transition_dataset"
+  },
+  "identity": {
+    "screen": "COMBAT",
+    "scene_key": "681d9d983dc8a8db03aa49e06cee04e3c49055cf",
+    "state_id": "f873fc7eb1f7b876e5c7c881c9ae06aed0d342ac",
+    "turn": 2,
+    "character_id": "IRONCLAD",
+    "player_hp": 36,
+    "player_block": 0,
+    "player_energy": 0,
+    "enemy_count": 2,
+    "encounter_signature": "噬尸蛞蝓__噬尸蛞蝓"
+  },
+  "encounter_context": {
+    "profile_id": "generic_visible_rollout",
+    "display_name": "Generic Visible Rollout",
+    "active_tags": [],
+    "notes": [
+      "No encounter-specific profile matched; using generic visible-rollout ranking."
+    ],
+    "source": "matchup_tags"
+  },
+  "encounter_profile": {
+    "profile_id": "generic_visible_rollout",
+    "display_name": "Generic Visible Rollout",
+    "active_tags": [],
+    "notes": [
+      "No encounter-specific profile matched; using generic visible-rollout ranking."
+    ],
+    "source": "matchup_tags"
+  },
+  "state": {
+    "state_version": 6,
+    "run_id": "26LJWGFMG6",
+    "screen": "COMBAT",
+    "session": {
+      "mode": "singleplayer",
+      "phase": "run",
+      "control_scope": "local_player"
+    },
+    "in_combat": true,
+    "turn": 2,
+    "available_actions": [
+      "end_turn"
+    ],
+    "combat": {
+      "player": {
+        "current_hp": 36,
+        "max_hp": 70,
+        "block": 0,
+        "energy": 0,
+        "stars": 0,
+        "focus": 0,
+        "powers": [],
+        "base_orb_slots": 0,
+        "orb_capacity": 0,
+        "empty_orb_slots": 0,
+        "orbs": []
+      },
+      "players": [
+        {
+          "player_id": "1",
+          "slot_index": 0,
+          "is_local": true,
+          "is_connected": true,
+          "character_id": "IRONCLAD",
+          "character_name": "铁甲战士",
+          "current_hp": 36,
+          "max_hp": 70,
+          "block": 0,
+          "energy": 0,
+          "stars": 0,
+          "focus": 0,
+          "is_alive": true
+        }
+      ],
+      "hand": [
+        {
+          "index": 0,
+          "card_id": "IMPERVIOUS",
+          "name": "岿然不动",
+          "upgraded": false,
+          "target_type": "Self",
+          "requires_target": false,
+          "target_index_space": null,
+          "valid_target_indices": [],
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 2,
+          "star_cost": 0,
+          "playable": false,
+          "unplayable_reason": "not_enough_energy"
+        },
+        {
+          "index": 1,
+          "card_id": "CINDER",
+          "name": "余烬",
+          "upgraded": false,
+          "target_type": "AnyEnemy",
+          "requires_target": true,
+          "target_index_space": "enemies",
+          "valid_target_indices": [
+            0,
+            1
+          ],
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 2,
+          "star_cost": 0,
+          "playable": false,
+          "unplayable_reason": "not_enough_energy"
+        },
+        {
+          "index": 2,
+          "card_id": "ASCENDERS_BANE",
+          "name": "进阶之灾",
+          "upgraded": false,
+          "target_type": "None",
+          "requires_target": false,
+          "target_index_space": null,
+          "valid_target_indices": [],
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": -1,
+          "star_cost": 0,
+          "playable": false,
+          "unplayable_reason": "unplayable"
+        }
+      ],
+      "enemies": [
+        {
+          "index": 0,
+          "enemy_id": "CORPSE_SLUG",
+          "name": "噬尸蛞蝓",
+          "current_hp": 14,
+          "max_hp": 28,
+          "block": 0,
+          "is_alive": true,
+          "is_hittable": true,
+          "powers": [
+            {
+              "index": 0,
+              "power_id": "RAVENOUS_POWER",
+              "name": "饥饿",
+              "amount": 5,
+              "is_debuff": false
+            },
+            {
+              "index": 1,
+              "power_id": "VULNERABLE_POWER",
+              "name": "易伤",
+              "amount": 2,
+              "is_debuff": true
+            }
+          ],
+          "intent": "GLOMP_MOVE",
+          "move_id": "GLOMP_MOVE",
+          "intents": [
+            {
+              "index": 0,
+              "intent_type": "Attack",
+              "label": "9",
+              "damage": 9,
+              "hits": 1,
+              "total_damage": 9,
+              "status_card_count": null
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "enemy_id": "CORPSE_SLUG",
+          "name": "噬尸蛞蝓",
+          "current_hp": 11,
+          "max_hp": 29,
+          "block": 0,
+          "is_alive": true,
+          "is_hittable": true,
+          "powers": [
+            {
+              "index": 0,
+              "power_id": "RAVENOUS_POWER",
+              "name": "饥饿",
+              "amount": 5,
+              "is_debuff": false
+            }
+          ],
+          "intent": "GOOP_MOVE",
+          "move_id": "GOOP_MOVE",
+          "intents": [
+            {
+              "index": 0,
+              "intent_type": "Debuff",
+              "label": null,
+              "damage": null,
+              "hits": null,
+              "total_damage": null,
+              "status_card_count": null
+            }
+          ]
+        }
+      ]
+    },
+    "run": {
+      "character_id": "IRONCLAD",
+      "character_name": "铁甲战士",
+      "current_hp": 36,
+      "max_hp": 70,
+      "gold": 48,
+      "max_energy": 3,
+      "base_orb_slots": 0,
+      "deck": [
+        {
+          "index": 0,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 1,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 2,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 3,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 4,
+          "card_id": "DEFEND_IRONCLAD",
+          "name": "防御",
+          "upgraded": false,
+          "card_type": "Skill",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 5,
+          "card_id": "DEFEND_IRONCLAD",
+          "name": "防御",
+          "upgraded": false,
+          "card_type": "Skill",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 6,
+          "card_id": "DEFEND_IRONCLAD",
+          "name": "防御",
+          "upgraded": false,
+          "card_type": "Skill",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 7,
+          "card_id": "BASH",
+          "name": "痛击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 2,
+          "star_cost": 0
+        },
+        {
+          "index": 8,
+          "card_id": "ASCENDERS_BANE",
+          "name": "进阶之灾",
+          "upgraded": false,
+          "card_type": "Curse",
+          "rarity": "Curse",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": -1,
+          "star_cost": 0
+        },
+        {
+          "index": 9,
+          "card_id": "BLOODLETTING",
+          "name": "放血",
+          "upgraded": false,
+          "card_type": "Skill",
+          "rarity": "Common",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 0,
+          "star_cost": 0
+        },
+        {
+          "index": 10,
+          "card_id": "IMPERVIOUS",
+          "name": "岿然不动",
+          "upgraded": false,
+          "card_type": "Skill",
+          "rarity": "Rare",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 2,
+          "star_cost": 0
+        },
+        {
+          "index": 11,
+          "card_id": "CINDER",
+          "name": "余烬",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Common",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 2,
+          "star_cost": 0
+        },
+        {
+          "index": 12,
+          "card_id": "POMMEL_STRIKE",
+          "name": "剑柄打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Common",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 13,
+          "card_id": "BLOOD_WALL",
+          "name": "血墙",
+          "upgraded": false,
+          "card_type": "Skill",
+          "rarity": "Common",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 2,
+          "star_cost": 0
+        }
+      ],
+      "relics": [
+        {
+          "index": 0,
+          "relic_id": "BURNING_BLOOD",
+          "name": "燃烧之血",
+          "description": "在战斗结束时，回复[green]6[/green]点生命。",
+          "stack": null,
+          "is_melted": false
+        },
+        {
+          "index": 1,
+          "relic_id": "LEAFY_POULTICE",
+          "name": "树叶药膏",
+          "description": "拾起时，[gold]变化[/gold]你的[blue]1[/blue]张[gold]打击[/gold]和[blue]1[/blue]张[gold]防御[/gold]，然后失去[blue]10[/blue]点最大生命。",
+          "stack": null,
+          "is_melted": false
+        },
+        {
+          "index": 2,
+          "relic_id": "AMETHYST_AUBERGINE",
+          "name": "紫水晶茄子",
+          "description": "敌人额外掉落[blue]10[/blue][gold]金币[/gold]。",
+          "stack": null,
+          "is_melted": false
+        }
+      ],
+      "players": [
+        {
+          "player_id": "1",
+          "slot_index": 0,
+          "is_local": true,
+          "is_connected": true,
+          "character_id": "IRONCLAD",
+          "character_name": "铁甲战士",
+          "current_hp": 36,
+          "max_hp": 70,
+          "gold": 48,
+          "is_alive": true
+        }
+      ],
+      "potions": [
+        {
+          "index": 0,
+          "potion_id": null,
+          "name": null,
+          "description": null,
+          "rarity": null,
+          "occupied": false,
+          "usage": null,
+          "target_type": null,
+          "is_queued": false,
+          "requires_target": false,
+          "target_index_space": null,
+          "valid_target_indices": [],
+          "can_use": false,
+          "can_discard": false
+        },
+        {
+          "index": 1,
+          "potion_id": null,
+          "name": null,
+          "description": null,
+          "rarity": null,
+          "occupied": false,
+          "usage": null,
+          "target_type": null,
+          "is_queued": false,
+          "requires_target": false,
+          "target_index_space": null,
+          "valid_target_indices": [],
+          "can_use": false,
+          "can_discard": false
+        }
+      ]
+    },
+    "multiplayer": null,
+    "multiplayer_lobby": null,
+    "map": null,
+    "selection": null,
+    "character_select": null,
+    "timeline": null,
+    "chest": null,
+    "event": null,
+    "shop": null,
+    "rest": null,
+    "reward": null,
+    "modal": null,
+    "game_over": null,
+    "_ow_true_rl_capture": {
+      "schema_version": "true_rl_combat_v1",
+      "identity": {
+        "run_id": "26LJWGFMG6",
+        "turn": 2,
+        "character_id": "IRONCLAD",
+        "screen": "COMBAT"
+      },
+      "readiness": {
+        "step_policy_ready": true,
+        "lookahead_ready": false,
+        "training_stage": "step_policy_ready",
+        "blocking_issues": [],
+        "warnings": [
+          "pile_tracking_not_exact"
+        ]
+      },
+      "piles": {
+        "draw_count": 0,
+        "discard_count": 0,
+        "exhaust_count": 0,
+        "draw_cards": [
+          {
+            "index": 0,
+            "zone": "draw_pile",
+            "card_id": "BLOODLETTING",
+            "name": "放血",
+            "card_type": "Skill",
+            "target_type": "",
+            "rarity": "Common",
+            "cost": 0,
+            "upgraded": false,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          },
+          {
+            "index": 1,
+            "zone": "draw_pile",
+            "card_id": "BLOOD_WALL",
+            "name": "血墙",
+            "card_type": "Skill",
+            "target_type": "",
+            "rarity": "Common",
+            "cost": 2,
+            "upgraded": false,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          },
+          {
+            "index": 2,
+            "zone": "draw_pile",
+            "card_id": "DEFEND_IRONCLAD",
+            "name": "防御",
+            "card_type": "Skill",
+            "target_type": "",
+            "rarity": "Basic",
+            "cost": 1,
+            "upgraded": false,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          },
+          {
+            "index": 3,
+            "zone": "draw_pile",
+            "card_id": "DEFEND_IRONCLAD",
+            "name": "防御",
+            "card_type": "Skill",
+            "target_type": "",
+            "rarity": "Basic",
+            "cost": 1,
+            "upgraded": false,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          },
+          {
+            "index": 4,
+            "zone": "draw_pile",
+            "card_id": "DEFEND_IRONCLAD",
+            "name": "防御",
+            "card_type": "Skill",
+            "target_type": "",
+            "rarity": "Basic",
+            "cost": 1,
+            "upgraded": false,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          },
+          {
+            "index": 5,
+            "zone": "draw_pile",
+            "card_id": "POMMEL_STRIKE",
+            "name": "剑柄打击",
+            "card_type": "Attack",
+            "target_type": "",
+            "rarity": "Common",
+            "cost": 1,
+            "upgraded": false,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          },
+          {
+            "index": 6,
+            "zone": "draw_pile",
+            "card_id": "STRIKE_IRONCLAD",
+            "name": "打击",
+            "card_type": "Attack",
+            "target_type": "",
+            "rarity": "Basic",
+            "cost": 1,
+            "upgraded": false,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          },
+          {
+            "index": 7,
+            "zone": "draw_pile",
+            "card_id": "STRIKE_IRONCLAD",
+            "name": "打击",
+            "card_type": "Attack",
+            "target_type": "",
+            "rarity": "Basic",
+            "cost": 1,
+            "upgraded": false,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          }
+        ],
+        "discard_cards": [
+          {
+            "index": 0,
+            "zone": "discard_pile",
+            "card_id": "BASH",
+            "name": "痛击",
+            "card_type": "Attack",
+            "target_type": "",
+            "rarity": "Basic",
+            "cost": 2,
+            "upgraded": false,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          },
+          {
+            "index": 1,
+            "zone": "discard_pile",
+            "card_id": "BASH",
+            "name": "痛击",
+            "card_type": "Attack",
+            "target_type": "",
+            "rarity": "Basic",
+            "cost": 2,
+            "upgraded": false,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          },
+          {
+            "index": 2,
+            "zone": "discard_pile",
+            "card_id": "STRIKE_IRONCLAD",
+            "name": "打击",
+            "card_type": "Attack",
+            "target_type": "",
+            "rarity": "Basic",
+            "cost": 1,
+            "upgraded": false,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          },
+          {
+            "index": 3,
+            "zone": "discard_pile",
+            "card_id": "STRIKE_IRONCLAD",
+            "name": "打击",
+            "card_type": "Attack",
+            "target_type": "",
+            "rarity": "Basic",
+            "cost": 1,
+            "upgraded": false,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          }
+        ],
+        "exhaust_cards": [],
+        "source": "combat_pile_memory_tracker",
+        "exact": false,
+        "cold_start": true,
+        "history_depth": 5,
+        "notes": [
+          "session_started_without_visible_hand",
+          "observed_draw_not_found_in_known_draw_pile"
+        ]
+      },
+      "candidate_count": 1
+    }
+  },
+  "expected_action": {
+    "action_name": "end_turn",
+    "candidate_id": "end_turn|-|-",
+    "card_id": "",
+    "card_name": "结束回合",
+    "card_index": null,
+    "target_name": null,
+    "target_index": null,
+    "confidence": 0.95,
+    "decision_tags": [
+      "turn_commit",
+      "accept_damage_end_turn"
+    ]
+  },
+  "expected_candidate": {
+    "candidate_id": "end_turn|-|-",
+    "action_name": "end_turn",
+    "card_index": null,
+    "target_index": null,
+    "label": "结束回合",
+    "card_name": "结束回合",
+    "card_id": "",
+    "card_type": "",
+    "enabled": true,
+    "reason": "当前可见信息下没有更好的出牌线，结束回合更稳。",
+    "headline": "",
+    "teaching": "",
+    "matchup_note": "",
+    "target_name": "",
+    "target_reason": "",
+    "notes": [
+      "仅基于当前可见信息的预估。"
+    ],
+    "matchup_tags": [],
+    "action": {
+      "action_name": "end_turn"
+    },
+    "features": {
+      "is_end_turn": 1.0,
+      "is_play_card": 0.0,
+      "card_cost": 0.0,
+      "card_damage": 0.0,
+      "card_block": 0.0,
+      "projected_damage": 0.0,
+      "projected_block_delta": 0.0,
+      "projected_self_damage": 0.0,
+      "projected_unblocked_after": 9.0,
+      "gap_reduction": 0.0,
+      "gap_remaining_ratio": 1.0,
+      "post_gap_leq_one": 0.0,
+      "post_gap_zero": 0.0,
+      "projected_kill_count": 0.0,
+      "projected_prevented_damage": 0.0,
+      "remaining_energy": 0.0,
+      "local_confidence": 0.9,
+      "targets_all_enemies": 0.0,
+      "requires_target": 0.0,
+      "is_attack": 0.0,
+      "is_skill": 0.0,
+      "is_power": 0.0,
+      "target_current_hp": 0.0,
+      "target_remaining_hp_after": 0.0,
+      "target_damage_ratio": 0.0,
+      "target_intent_damage": 0.0,
+      "target_is_attacker": 0.0,
+      "projected_split_triggered": 0.0,
+      "skill_tax_attack": 0.0,
+      "skill_tax_skill": 0.0
+    },
+    "feature_vector": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      9.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.9,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "preview": {
+      "phase": "COMBAT",
+      "action_name": "end_turn",
+      "label": "结束回合",
+      "enabled": true,
+      "energy_cost": 0,
+      "projected_damage": 0,
+      "projected_block_delta": 0,
+      "projected_self_damage": 0,
+      "projected_block_after": 0,
+      "projected_incoming_after": 9,
+      "projected_unblocked_after": 9,
+      "projected_kill_count": 0,
+      "projected_prevented_damage": 0,
+      "remaining_energy": 0,
+      "confidence": 0.9,
+      "reason": "当前可见信息下没有更好的出牌线，结束回合更稳。",
+      "notes": [
+        "仅基于当前可见信息的预估。"
+      ],
+      "projected_enemies": [
+        {
+          "index": 0,
+          "name": "噬尸蛞蝓",
+          "enemy_id": "CORPSE_SLUG",
+          "current_hp": 14,
+          "max_hp": 28,
+          "is_alive": true,
+          "is_hittable": true,
+          "intents": [
+            {
+              "index": 0,
+              "intent_type": "Attack",
+              "label": "9",
+              "damage": 9,
+              "hits": 1,
+              "total_damage": 9,
+              "status_card_count": null
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "name": "噬尸蛞蝓",
+          "enemy_id": "CORPSE_SLUG",
+          "current_hp": 11,
+          "max_hp": 29,
+          "is_alive": true,
+          "is_hittable": true,
+          "intents": [
+            {
+              "index": 0,
+              "intent_type": "Debuff",
+              "label": null,
+              "damage": null,
+              "hits": null,
+              "total_damage": null,
+              "status_card_count": null
+            }
+          ]
+        }
+      ],
+      "targets_all_enemies": false
+    },
+    "candidate_index": 0
+  },
+  "transition_summary": {
+    "screen_transition": "COMBAT->COMBAT",
+    "previous_turn": 2,
+    "next_turn": 3,
+    "turn_advanced": true,
+    "same_turn": false,
+    "player_delta": {
+      "hp_before": 36,
+      "hp_after": 27,
+      "block_before": 0,
+      "block_after": 0,
+      "energy_before": 0,
+      "energy_after": 3,
+      "hp_delta": -9,
+      "block_delta": 0,
+      "energy_delta": 3
+    },
+    "hand_delta": {
+      "cards_removed": [
+        {
+          "card_id": "ASCENDERS_BANE",
+          "count": 1
+        },
+        {
+          "card_id": "IMPERVIOUS",
+          "count": 1
+        }
+      ],
+      "cards_added": [
+        {
+          "card_id": "BLOOD_WALL",
+          "count": 1
+        },
+        {
+          "card_id": "DEFEND_IRONCLAD",
+          "count": 2
+        },
+        {
+          "card_id": "POMMEL_STRIKE",
+          "count": 1
+        }
+      ]
+    },
+    "enemy_deltas": [],
+    "state_changed": true
+  },
+  "notes": {
+    "label_quality": "high",
+    "summary": "Inferred `end_turn` from the previous combat state with best transition score 5.50."
+  },
+  "repair_context": {
+    "source": "teacher_eval_weak_tag_repair",
+    "weak_tag": "turn_commit",
+    "eval_accuracy": 0.1667,
+    "eval_total": 6,
+    "matched_failure_encounter": true,
+    "failure_benchmark_names": [
+      "turn_commit__噬尸蛞蝓_噬尸蛞蝓__turn_1__d8a2965b",
+      "turn_commit__淤泥旋螺__turn_2__63925d92",
+      "turn_commit__淤泥旋螺__turn_3__b0d8c7a9",
+      "turn_commit__蟾蜍蝌蚪_蟾蜍蝌蚪__turn_1__9a1ca05c",
+      "turn_commit__蟾蜍蝌蚪_蟾蜍蝌蚪__turn_2__6896d1a7"
+    ]
+  }
+}

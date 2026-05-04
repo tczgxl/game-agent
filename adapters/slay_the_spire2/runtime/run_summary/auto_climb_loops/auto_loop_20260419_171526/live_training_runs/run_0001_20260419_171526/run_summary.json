@@ -1,0 +1,237 @@
+{
+  "started_at": "2026-04-19T17:15:26",
+  "run_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260419_171526\\live_training_runs\\run_0001_20260419_171526",
+  "capture_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured\\live_training_runs\\run_0001_20260419_171526",
+  "session_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260419_171526\\live_training_runs\\run_0001_20260419_171526\\transition_sessions",
+  "transition_output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0001_20260419_171526\\combat_transition_dataset.jsonl",
+  "teacher_label_output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0001_20260419_171526\\combat_teacher_labels.jsonl",
+  "dataset_output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_rl_samples.jsonl",
+  "policy_output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\live_training_runs\\run_0001_20260419_171526\\combat_mlp_ranker_policy_candidate.json",
+  "candidate_policy_output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\live_training_runs\\run_0001_20260419_171526\\combat_mlp_ranker_policy_candidate.json",
+  "runtime_policy_output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\promoted_policy\\combat_mlp_ranker_policy.json",
+  "eval_report_output": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\live_training_runs\\run_0001_20260419_171526\\candidate_eval_report.json",
+  "high_disagreement_output_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\queue\\combat_high_disagreement_review_queue",
+  "outcome_dashboard_output_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\live_training_runs\\run_0001_20260419_171526\\combat_outcome_dashboard",
+  "combat_mode": "rl",
+  "autoplay_policy_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\promoted_policy\\combat_policy_router.py",
+  "dry_run": false,
+  "skip_postprocess": false,
+  "skip_train": true,
+  "skip_eval": false,
+  "skip_smoke_validation": false,
+  "skip_promote": false,
+  "promoted": false,
+  "overall_status": "completed_with_live_loop_failure",
+  "commands": {
+    "coach": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\live_combat_coach.py --auto-capture --poll-seconds 0.3 --capture-dir C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured\\live_training_runs\\run_0001_20260419_171526 --capture-tag auto_climb_loop --capture-tag auto_loop_20260419_171526 --capture-tag autoplay_training_loop",
+    "autoplay": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\run_live_autoplayer.py --combat-mode rl --poll-seconds 0.6 --post-action-timeout 2.0 --repeat-guard-seconds 1.2 --combat-policy-min-confidence 0.65 --combat-teacher-max-candidates 6 --combat-teacher-min-preview-confidence 0.72 --combat-teacher-max-uncertainty 0.4 --max-steps 600 --combat-policy C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\promoted_policy\\combat_policy_router.py",
+    "record_transitions": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\record_combat_transitions.py --state-dir C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured\\live_training_runs\\run_0001_20260419_171526 --output-dir C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260419_171526\\live_training_runs\\run_0001_20260419_171526\\transition_sessions",
+    "export_transition_dataset": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\export_combat_transition_dataset.py --session C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260419_171526\\live_training_runs\\run_0001_20260419_171526\\transition_sessions --output C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0001_20260419_171526\\combat_transition_dataset.jsonl --combat-only",
+    "render_outcome_dashboard": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\render_combat_outcome_dashboard.py --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0001_20260419_171526\\combat_transition_dataset.jsonl --output-dir C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\live_training_runs\\run_0001_20260419_171526\\combat_outcome_dashboard --title \"STS2 Live Run Outcome Dashboard - run_0001_20260419_171526\"",
+    "export_teacher_labels": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\export_combat_teacher_labels.py --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0001_20260419_171526\\combat_transition_dataset.jsonl --output C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0001_20260419_171526\\combat_teacher_labels.jsonl --min-confidence 0.6",
+    "export_rl_samples": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\export_combat_rl_samples.py --output C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_rl_samples.jsonl --drop-rows-without-candidates --drop-rows-without-teacher-candidate --include-smoke --merge-existing-output --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured\\live_training_runs\\run_0001_20260419_171526 --include-latest-label-queue --teacher-labels C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_live_capture_encounter_labels_training.jsonl --teacher-labels C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_high_disagreement_review_labels.jsonl",
+    "build_high_disagreement_queue": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\build_combat_high_disagreement_review_queue.py --transition-dataset C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0001_20260419_171526\\combat_transition_dataset.jsonl --output-dir C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\queue\\combat_high_disagreement_review_queue --capture-dir C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured --global-policy C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\promoted_policy\\combat_mlp_ranker_policy.json --router-policy C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\promoted_policy\\combat_policy_router.py --max-items 40 --per-encounter-limit 16"
+  },
+  "autoplay_return_code": 1,
+  "stages": {
+    "live_loop": {
+      "status": "failed",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\run_live_autoplayer.py --combat-mode rl --poll-seconds 0.6 --post-action-timeout 2.0 --repeat-guard-seconds 1.2 --combat-policy-min-confidence 0.65 --combat-teacher-max-candidates 6 --combat-teacher-min-preview-confidence 0.72 --combat-teacher-max-uncertainty 0.4 --max-steps 600 --combat-policy C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\promoted_policy\\combat_policy_router.py",
+      "return_code": 1
+    },
+    "capture_scan": {
+      "status": "succeeded",
+      "capture_file_count": 58
+    },
+    "record_transitions": {
+      "status": "succeeded",
+      "title": "Replay Captures Into Transition Sessions",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\record_combat_transitions.py --state-dir C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured\\live_training_runs\\run_0001_20260419_171526 --output-dir C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260419_171526\\live_training_runs\\run_0001_20260419_171526\\transition_sessions"
+    },
+    "export_transition_dataset": {
+      "status": "succeeded",
+      "title": "Export Transition Dataset",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\export_combat_transition_dataset.py --session C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260419_171526\\live_training_runs\\run_0001_20260419_171526\\transition_sessions --output C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0001_20260419_171526\\combat_transition_dataset.jsonl --combat-only",
+      "rows_written": 35,
+      "encounter_count": 8,
+      "complete_encounter_count": 3
+    },
+    "render_outcome_dashboard": {
+      "status": "succeeded",
+      "title": "Render Combat Outcome Dashboard",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\render_combat_outcome_dashboard.py --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0001_20260419_171526\\combat_transition_dataset.jsonl --output-dir C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\live_training_runs\\run_0001_20260419_171526\\combat_outcome_dashboard --title \"STS2 Live Run Outcome Dashboard - run_0001_20260419_171526\"",
+      "sample_count": 8,
+      "summary_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\live_training_runs\\run_0001_20260419_171526\\combat_outcome_dashboard\\latest.json"
+    },
+    "export_teacher_labels": {
+      "status": "succeeded",
+      "title": "Export Teacher Labels",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\export_combat_teacher_labels.py --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0001_20260419_171526\\combat_transition_dataset.jsonl --output C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0001_20260419_171526\\combat_teacher_labels.jsonl --min-confidence 0.6",
+      "teacher_labels_written": 34,
+      "teacher_match_rate": 0.529412
+    },
+    "export_rl_samples": {
+      "status": "succeeded",
+      "title": "Export RL Samples",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\export_combat_rl_samples.py --output C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_rl_samples.jsonl --drop-rows-without-candidates --drop-rows-without-teacher-candidate --include-smoke --merge-existing-output --input C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured\\live_training_runs\\run_0001_20260419_171526 --include-latest-label-queue --teacher-labels C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_live_capture_encounter_labels_training.jsonl --teacher-labels C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_high_disagreement_review_labels.jsonl",
+      "rl_sample_rows": 952,
+      "play_card_rows": 688
+    },
+    "dataset_gate": {
+      "status": "ok",
+      "reason": "",
+      "row_count": 952,
+      "play_card_count": 688
+    },
+    "build_high_disagreement_queue": {
+      "status": "succeeded",
+      "title": "Build High-Disagreement Review Queue",
+      "command": "C:\\Users\\Fog\\AppData\\Local\\Programs\\Python\\Python314\\python.exe C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\scripts\\build_combat_high_disagreement_review_queue.py --transition-dataset C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0001_20260419_171526\\combat_transition_dataset.jsonl --output-dir C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\queue\\combat_high_disagreement_review_queue --capture-dir C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured --global-policy C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\promoted_policy\\combat_mlp_ranker_policy.json --router-policy C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\promoted_policy\\combat_policy_router.py --max-items 40 --per-encounter-limit 16"
+    },
+    "policy_backup": {
+      "status": "skipped",
+      "reason": "--skip-train"
+    },
+    "train_policy": {
+      "status": "skipped",
+      "reason": "--skip-train"
+    },
+    "evaluate_policy": {
+      "status": "skipped",
+      "reason": "--skip-train"
+    },
+    "smoke_baseline": {
+      "status": "skipped",
+      "reason": "--skip-train"
+    },
+    "smoke_rl_enabled": {
+      "status": "skipped",
+      "reason": "--skip-train"
+    },
+    "smoke_forced_rl": {
+      "status": "skipped",
+      "reason": "--skip-train"
+    },
+    "policy_gate": {
+      "status": "skipped",
+      "reason": "--skip-train"
+    },
+    "promotion_gate": {
+      "status": "skipped",
+      "reason": "--skip-train"
+    },
+    "promote_policy": {
+      "status": "skipped",
+      "reason": "--skip-train"
+    },
+    "snapshot_artifacts": {
+      "status": "succeeded",
+      "artifacts_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\auto_climb_loops\\auto_loop_20260419_171526\\live_training_runs\\run_0001_20260419_171526\\artifacts"
+    }
+  },
+  "capture_file_count": 58,
+  "transition_summary": {
+    "rows_written": 35,
+    "action_counts": {
+      "play_card": 21,
+      "unknown": 1,
+      "end_turn": 13
+    },
+    "encounter_count": 8,
+    "complete_encounter_count": 3,
+    "complete_encounters": [
+      {
+        "result": "victory",
+        "encounter_signature": "小啃兽",
+        "normalized_hp_loss": 0.0625,
+        "start_hp": 64,
+        "final_hp": 59,
+        "steps": 10
+      },
+      {
+        "result": "victory",
+        "encounter_signature": "树叶史莱姆（中）__树叶史莱姆（小）__树枝史莱姆（小）",
+        "normalized_hp_loss": 0.025,
+        "start_hp": 59,
+        "final_hp": 57,
+        "steps": 10
+      },
+      {
+        "result": "victory",
+        "encounter_signature": "缩小甲虫",
+        "normalized_hp_loss": 0.1125,
+        "start_hp": 57,
+        "final_hp": 48,
+        "steps": 10
+      }
+    ]
+  },
+  "outcome_dashboard": {
+    "output_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\live_training_runs\\run_0001_20260419_171526\\combat_outcome_dashboard",
+    "summary_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\live_training_runs\\run_0001_20260419_171526\\combat_outcome_dashboard\\latest.json",
+    "svg_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\live_training_runs\\run_0001_20260419_171526\\combat_outcome_dashboard\\latest.svg",
+    "html_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\eval_report\\live_training_runs\\run_0001_20260419_171526\\combat_outcome_dashboard\\index.html",
+    "sample_count": 8,
+    "win_rate": 0.375,
+    "loss_rate": 0.0,
+    "truncated_rate": 0.625
+  },
+  "teacher_summary": {
+    "teacher_labels_written": 34,
+    "teacher_match_count": 18,
+    "teacher_match_rate": 0.529412,
+    "decision_tag_counts": {
+      "play_card": 21,
+      "engine_setup": 21,
+      "turn_commit": 13,
+      "accept_damage_end_turn": 9,
+      "clean_end_turn": 4
+    }
+  },
+  "rl_summary": {
+    "rl_sample_rows": 952,
+    "teacher_source_counts": {
+      "local_teacher": 450,
+      "teacher_label_asset": 502
+    },
+    "teacher_action_counts": {
+      "play_card": 688,
+      "end_turn": 264
+    },
+    "target_source_counts": {
+      "none": 882,
+      "encounter_outcome": 70
+    },
+    "encounter_outcome_rows": 490,
+    "reviewed_encounter_rows": 502
+  },
+  "dataset_gate": {
+    "status": "ok",
+    "reason": "",
+    "errors": [],
+    "row_count": 952,
+    "play_card_count": 688,
+    "min_samples": 128,
+    "min_play_card_samples": 64,
+    "allow_small_dataset": false
+  },
+  "high_disagreement_summary": {
+    "queue_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\queue\\combat_high_disagreement_review_queue\\latest_queue.json",
+    "item_count": 198,
+    "written_category_counts": {
+      "teacher_actual_disagreement": 77,
+      "teacher_uncertain_review": 20,
+      "combat_high_disagreement_review": 5,
+      "defeat_review": 81,
+      "severe_hp_loss_review": 15
+    },
+    "total_category_counts": {
+      "teacher_actual_disagreement": 17,
+      "teacher_uncertain_review": 10,
+      "combat_high_disagreement_review": 1
+    },
+    "capture_matches": 198,
+    "rows_seen": 35
+  },
+  "finished_at": "2026-04-19T17:18:33"
+}

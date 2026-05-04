@@ -1,0 +1,912 @@
+{
+  "dataset": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\combat_rl_samples.jsonl",
+  "policy": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\candidate_policy\\combat_mlp_ranker_policy_candidate.json",
+  "policy_name": "combat_mlp_ranker_v1",
+  "policy_type": "mlp_candidate_ranker",
+  "rows": 1047,
+  "evaluated": 1047,
+  "correct": 698,
+  "accuracy": 0.666667,
+  "top3_accuracy": 0.911175,
+  "pairwise_accuracy": 0.88775,
+  "avg_regret_weighted_error": 3.314432,
+  "skipped": 0,
+  "invalid_scores": 0,
+  "expected_action_distribution": {
+    "play_card": 724,
+    "end_turn": 323
+  },
+  "predicted_action_distribution": {
+    "play_card": 798,
+    "end_turn": 249
+  },
+  "accuracy_by_expected_action": [
+    {
+      "key": "play_card",
+      "correct": 509,
+      "total": 724,
+      "accuracy": 0.703039
+    },
+    {
+      "key": "end_turn",
+      "correct": 189,
+      "total": 323,
+      "accuracy": 0.585139
+    }
+  ],
+  "accuracy_by_encounter_signature": [
+    {
+      "key": "unknown",
+      "correct": 541,
+      "total": 733,
+      "accuracy": 0.738063
+    },
+    {
+      "key": "captured_state",
+      "correct": 102,
+      "total": 170,
+      "accuracy": 0.6
+    },
+    {
+      "key": "captured_state__captured_state",
+      "correct": 43,
+      "total": 115,
+      "accuracy": 0.373913
+    },
+    {
+      "key": "captured_state__captured_state__captured_state",
+      "correct": 8,
+      "total": 17,
+      "accuracy": 0.470588
+    },
+    {
+      "key": "captured_state__captured_state__captured_state__captured_state",
+      "correct": 4,
+      "total": 12,
+      "accuracy": 0.333333
+    }
+  ],
+  "accuracy_by_turn_intent_class": [
+    {
+      "key": "output_mid_loss",
+      "correct": 310,
+      "total": 550,
+      "accuracy": 0.563636
+    },
+    {
+      "key": "output_zero_loss",
+      "correct": 170,
+      "total": 201,
+      "accuracy": 0.845771
+    },
+    {
+      "key": "transition_setup",
+      "correct": 123,
+      "total": 175,
+      "accuracy": 0.702857
+    },
+    {
+      "key": "output_low_loss",
+      "correct": 81,
+      "total": 94,
+      "accuracy": 0.861702
+    },
+    {
+      "key": "cycle_setup",
+      "correct": 11,
+      "total": 23,
+      "accuracy": 0.478261
+    },
+    {
+      "key": "output_all_in",
+      "correct": 3,
+      "total": 4,
+      "accuracy": 0.75
+    }
+  ],
+  "accuracy_by_capture_tag": [
+    {
+      "key": "play_card",
+      "correct": 280,
+      "total": 394,
+      "accuracy": 0.71066
+    },
+    {
+      "key": "engine_setup",
+      "correct": 280,
+      "total": 394,
+      "accuracy": 0.71066
+    },
+    {
+      "key": "screen_combat",
+      "correct": 157,
+      "total": 314,
+      "accuracy": 0.5
+    },
+    {
+      "key": "relics_present",
+      "correct": 157,
+      "total": 314,
+      "accuracy": 0.5
+    },
+    {
+      "key": "live_coach",
+      "correct": 157,
+      "total": 314,
+      "accuracy": 0.5
+    },
+    {
+      "key": "enemy_captured_state",
+      "correct": 157,
+      "total": 314,
+      "accuracy": 0.5
+    },
+    {
+      "key": "combat",
+      "correct": 157,
+      "total": 314,
+      "accuracy": 0.5
+    },
+    {
+      "key": "auto_capture",
+      "correct": 157,
+      "total": 314,
+      "accuracy": 0.5
+    },
+    {
+      "key": "powers_present",
+      "correct": 132,
+      "total": 257,
+      "accuracy": 0.513619
+    },
+    {
+      "key": "pressure_high",
+      "correct": 121,
+      "total": 212,
+      "accuracy": 0.570755
+    },
+    {
+      "key": "no_tag",
+      "correct": 120,
+      "total": 187,
+      "accuracy": 0.641711
+    },
+    {
+      "key": "single_enemy",
+      "correct": 102,
+      "total": 170,
+      "accuracy": 0.6
+    },
+    {
+      "key": "encounter_captured_state",
+      "correct": 102,
+      "total": 170,
+      "accuracy": 0.6
+    },
+    {
+      "key": "turn_commit",
+      "correct": 141,
+      "total": 152,
+      "accuracy": 0.927632
+    },
+    {
+      "key": "multi_enemy",
+      "correct": 55,
+      "total": 144,
+      "accuracy": 0.381944
+    },
+    {
+      "key": "encounter_captured_state_captured_state",
+      "correct": 43,
+      "total": 115,
+      "accuracy": 0.373913
+    },
+    {
+      "key": "accept_damage_end_turn",
+      "correct": 77,
+      "total": 87,
+      "accuracy": 0.885057
+    },
+    {
+      "key": "autoplay_training_loop",
+      "correct": 48,
+      "total": 81,
+      "accuracy": 0.592593
+    },
+    {
+      "key": "auto_climb_loop",
+      "correct": 48,
+      "total": 81,
+      "accuracy": 0.592593
+    },
+    {
+      "key": "auto_loop_20260416_010812",
+      "correct": 44,
+      "total": 74,
+      "accuracy": 0.594595
+    },
+    {
+      "key": "clean_end_turn",
+      "correct": 64,
+      "total": 65,
+      "accuracy": 0.984615
+    },
+    {
+      "key": "pressure_medium",
+      "correct": 19,
+      "total": 55,
+      "accuracy": 0.345455
+    },
+    {
+      "key": "piles_present",
+      "correct": 13,
+      "total": 41,
+      "accuracy": 0.317073
+    },
+    {
+      "key": "pressure_none",
+      "correct": 8,
+      "total": 25,
+      "accuracy": 0.32
+    },
+    {
+      "key": "pressure_low",
+      "correct": 9,
+      "total": 22,
+      "accuracy": 0.409091
+    }
+  ],
+  "action_confusion": [
+    {
+      "expected_action": "play_card",
+      "predicted_action": "play_card",
+      "count": 664
+    },
+    {
+      "expected_action": "end_turn",
+      "predicted_action": "end_turn",
+      "count": 189
+    },
+    {
+      "expected_action": "end_turn",
+      "predicted_action": "play_card",
+      "count": 134
+    },
+    {
+      "expected_action": "play_card",
+      "predicted_action": "end_turn",
+      "count": 60
+    }
+  ],
+  "top_mistakes": [
+    {
+      "scenario_name": "combat_multi_target_safe_attack_picks_highest_visible_threat",
+      "expected_candidate_id": "play_card|0|1",
+      "predicted_candidate_id": "play_card|1|0",
+      "expected_label": "play_card|0|1",
+      "predicted_label": "play_card|1|0",
+      "encounter_signature": "unknown",
+      "tags": [],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.31446301292647283
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|1|0",
+          "label": "痛殴",
+          "action_name": "play_card",
+          "score": 2.865
+        },
+        {
+          "candidate_id": "play_card|0|1",
+          "label": "Bash",
+          "action_name": "play_card",
+          "score": 2.85187
+        },
+        {
+          "candidate_id": "play_card|1|1",
+          "label": "痛殴",
+          "action_name": "play_card",
+          "score": 2.61805
+        }
+      ]
+    },
+    {
+      "scenario_name": "combat_elite_skill_tax_prefers_attack_over_defend",
+      "expected_candidate_id": "play_card|1|0",
+      "predicted_candidate_id": "play_card|0|-",
+      "expected_label": "play_card|1|0",
+      "predicted_label": "play_card|0|None",
+      "encounter_signature": "unknown",
+      "tags": [],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.4541215376960834
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|0|-",
+          "label": "Defend",
+          "action_name": "play_card",
+          "score": 0.36817
+        },
+        {
+          "candidate_id": "play_card|1|0",
+          "label": "Pommel Strike",
+          "action_name": "play_card",
+          "score": -0.03751
+        },
+        {
+          "candidate_id": "end_turn|-|-",
+          "label": "结束回合",
+          "action_name": "end_turn",
+          "score": -0.25633
+        }
+      ]
+    },
+    {
+      "scenario_name": "combat_slime_boss_split_window_prefers_attack",
+      "expected_candidate_id": "play_card|0|0",
+      "predicted_candidate_id": "play_card|1|-",
+      "expected_label": "play_card|0|0",
+      "predicted_label": "play_card|1|None",
+      "encounter_signature": "unknown",
+      "tags": [],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.3878730717759034
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|1|-",
+          "label": "Defend",
+          "action_name": "play_card",
+          "score": -4.80208
+        },
+        {
+          "candidate_id": "play_card|0|0",
+          "label": "Bash",
+          "action_name": "play_card",
+          "score": -4.91694
+        },
+        {
+          "candidate_id": "end_turn|-|-",
+          "label": "结束回合",
+          "action_name": "end_turn",
+          "score": -5.17799
+        }
+      ]
+    },
+    {
+      "scenario_name": "combat_teacher_labels_1",
+      "expected_candidate_id": "play_card|2|0",
+      "predicted_candidate_id": "play_card|2|1",
+      "expected_label": "play_card|2|0",
+      "predicted_label": "play_card|2|1",
+      "encounter_signature": "unknown",
+      "tags": [
+        "play_card",
+        "engine_setup"
+      ],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.2651318309663747
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|2|1",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 3.87843
+        },
+        {
+          "candidate_id": "play_card|2|2",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 3.80963
+        },
+        {
+          "candidate_id": "play_card|2|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 3.71104
+        }
+      ]
+    },
+    {
+      "scenario_name": "live_combat_floorx_turn1_20260416_013619",
+      "expected_candidate_id": "play_card|1|2",
+      "predicted_candidate_id": "play_card|1|1",
+      "expected_label": "play_card|1|2",
+      "predicted_label": "play_card|1|1",
+      "encounter_signature": "captured_state__captured_state__captured_state",
+      "tags": [
+        "live_coach",
+        "auto_capture",
+        "combat",
+        "screen_combat",
+        "encounter_captured_state_captured_state_captured_state",
+        "enemy_captured_state",
+        "multi_enemy",
+        "pressure_low",
+        "piles_present",
+        "relics_present"
+      ],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.11894548311042824
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|1|1",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 3.90566
+        },
+        {
+          "candidate_id": "play_card|2|1",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 3.90566
+        },
+        {
+          "candidate_id": "play_card|3|1",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 3.90566
+        }
+      ]
+    },
+    {
+      "scenario_name": "combat_teacher_labels_223",
+      "expected_candidate_id": "play_card|1|0",
+      "predicted_candidate_id": "play_card|1|1",
+      "expected_label": "play_card|1|0",
+      "predicted_label": "play_card|1|1",
+      "encounter_signature": "unknown",
+      "tags": [
+        "play_card",
+        "engine_setup"
+      ],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.30386740892814795
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|1|1",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": -0.81681
+        },
+        {
+          "candidate_id": "play_card|1|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": -0.89839
+        },
+        {
+          "candidate_id": "play_card|0|-",
+          "label": "防御",
+          "action_name": "play_card",
+          "score": -1.10457
+        }
+      ]
+    },
+    {
+      "scenario_name": "live_combat_floorx_turn1_20260416_013932",
+      "expected_candidate_id": "play_card|0|-",
+      "predicted_candidate_id": "end_turn|-|-",
+      "expected_label": "play_card|0|None",
+      "predicted_label": "end_turn|None|None",
+      "encounter_signature": "captured_state",
+      "tags": [
+        "live_coach",
+        "auto_capture",
+        "combat",
+        "screen_combat",
+        "encounter_captured_state",
+        "enemy_captured_state",
+        "single_enemy",
+        "pressure_high",
+        "powers_present",
+        "piles_present",
+        "relics_present"
+      ],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.2862794736295115
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "end_turn|-|-",
+          "label": "结束回合",
+          "action_name": "end_turn",
+          "score": -2.27437
+        },
+        {
+          "candidate_id": "play_card|0|-",
+          "label": "突破",
+          "action_name": "play_card",
+          "score": -2.46064
+        },
+        {
+          "candidate_id": "play_card|4|0",
+          "label": "痛击",
+          "action_name": "play_card",
+          "score": -2.80282
+        }
+      ]
+    },
+    {
+      "scenario_name": "live_combat_floorx_turn1_20260416_013940",
+      "expected_candidate_id": "play_card|0|-",
+      "predicted_candidate_id": "end_turn|-|-",
+      "expected_label": "play_card|0|None",
+      "predicted_label": "end_turn|None|None",
+      "encounter_signature": "captured_state",
+      "tags": [
+        "live_coach",
+        "auto_capture",
+        "combat",
+        "screen_combat",
+        "encounter_captured_state",
+        "enemy_captured_state",
+        "single_enemy",
+        "pressure_high",
+        "powers_present",
+        "relics_present"
+      ],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.3647217958220188
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "end_turn|-|-",
+          "label": "结束回合",
+          "action_name": "end_turn",
+          "score": -1.89177
+        },
+        {
+          "candidate_id": "play_card|0|-",
+          "label": "突破",
+          "action_name": "play_card",
+          "score": -1.94069
+        },
+        {
+          "candidate_id": "play_card|1|-",
+          "label": "被遗忘的仪式",
+          "action_name": "play_card",
+          "score": -2.12805
+        }
+      ]
+    },
+    {
+      "scenario_name": "live_combat_floorx_turn1_20260416_014241",
+      "expected_candidate_id": "play_card|2|-",
+      "predicted_candidate_id": "play_card|1|0",
+      "expected_label": "play_card|2|None",
+      "predicted_label": "play_card|1|0",
+      "encounter_signature": "captured_state__captured_state",
+      "tags": [
+        "live_coach",
+        "auto_capture",
+        "combat",
+        "screen_combat",
+        "encounter_captured_state_captured_state",
+        "enemy_captured_state",
+        "multi_enemy",
+        "pressure_low",
+        "piles_present",
+        "relics_present"
+      ],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.20717760706499033
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|1|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 2.25121
+        },
+        {
+          "candidate_id": "play_card|3|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 2.25121
+        },
+        {
+          "candidate_id": "play_card|2|-",
+          "label": "突破",
+          "action_name": "play_card",
+          "score": 2.00981
+        }
+      ]
+    },
+    {
+      "scenario_name": "live_combat_floorx_turn1_20260416_014352",
+      "expected_candidate_id": "play_card|0|1",
+      "predicted_candidate_id": "play_card|0|0",
+      "expected_label": "play_card|0|1",
+      "predicted_label": "play_card|0|0",
+      "encounter_signature": "captured_state__captured_state",
+      "tags": [
+        "live_coach",
+        "auto_capture",
+        "combat",
+        "screen_combat",
+        "encounter_captured_state_captured_state",
+        "enemy_captured_state",
+        "multi_enemy",
+        "pressure_medium",
+        "piles_present",
+        "relics_present"
+      ],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.2127956702175837
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|0|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 2.18746
+        },
+        {
+          "candidate_id": "play_card|4|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 2.18746
+        },
+        {
+          "candidate_id": "play_card|0|1",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 2.11114
+        }
+      ]
+    },
+    {
+      "scenario_name": "live_combat_floorx_turn1_20260416_014526",
+      "expected_candidate_id": "play_card|0|1",
+      "predicted_candidate_id": "play_card|0|0",
+      "expected_label": "play_card|0|1",
+      "predicted_label": "play_card|0|0",
+      "encounter_signature": "captured_state__captured_state",
+      "tags": [
+        "live_coach",
+        "auto_capture",
+        "combat",
+        "screen_combat",
+        "encounter_captured_state_captured_state",
+        "enemy_captured_state",
+        "multi_enemy",
+        "pressure_medium",
+        "piles_present",
+        "relics_present"
+      ],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.23788958847988642
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|0|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 1.06717
+        },
+        {
+          "candidate_id": "play_card|3|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 1.06717
+        },
+        {
+          "candidate_id": "play_card|0|1",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 0.796
+        }
+      ]
+    },
+    {
+      "scenario_name": "live_combat_floorx_turn1_20260416_014640",
+      "expected_candidate_id": "play_card|0|1",
+      "predicted_candidate_id": "play_card|0|0",
+      "expected_label": "play_card|0|1",
+      "predicted_label": "play_card|0|0",
+      "encounter_signature": "captured_state__captured_state",
+      "tags": [
+        "live_coach",
+        "auto_capture",
+        "combat",
+        "screen_combat",
+        "encounter_captured_state_captured_state",
+        "enemy_captured_state",
+        "multi_enemy",
+        "pressure_low",
+        "powers_present",
+        "piles_present",
+        "relics_present"
+      ],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.19188678179200697
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|0|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 2.15232
+        },
+        {
+          "candidate_id": "play_card|1|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 2.15232
+        },
+        {
+          "candidate_id": "play_card|2|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 2.15232
+        }
+      ]
+    },
+    {
+      "scenario_name": "live_combat_floorx_turn1_20260416_014647",
+      "expected_candidate_id": "play_card|0|1",
+      "predicted_candidate_id": "play_card|0|0",
+      "expected_label": "play_card|0|1",
+      "predicted_label": "play_card|0|0",
+      "encounter_signature": "captured_state__captured_state",
+      "tags": [
+        "live_coach",
+        "auto_capture",
+        "combat",
+        "screen_combat",
+        "encounter_captured_state_captured_state",
+        "enemy_captured_state",
+        "multi_enemy",
+        "pressure_low",
+        "powers_present",
+        "relics_present"
+      ],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.224093127470866
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|0|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 0.79772
+        },
+        {
+          "candidate_id": "play_card|1|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 0.79772
+        },
+        {
+          "candidate_id": "play_card|2|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 0.79772
+        }
+      ]
+    },
+    {
+      "scenario_name": "live_combat_floorx_turn1_20260416_014722",
+      "expected_candidate_id": "play_card|1|1",
+      "predicted_candidate_id": "play_card|1|0",
+      "expected_label": "play_card|1|1",
+      "predicted_label": "play_card|1|0",
+      "encounter_signature": "captured_state__captured_state",
+      "tags": [
+        "live_coach",
+        "auto_capture",
+        "combat",
+        "screen_combat",
+        "encounter_captured_state_captured_state",
+        "enemy_captured_state",
+        "multi_enemy",
+        "pressure_medium",
+        "piles_present",
+        "relics_present"
+      ],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.35918603112886627
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "play_card|1|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 2.1237
+        },
+        {
+          "candidate_id": "play_card|1|1",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": 1.66673
+        },
+        {
+          "candidate_id": "play_card|3|0",
+          "label": "完美打击",
+          "action_name": "play_card",
+          "score": 1.06976
+        }
+      ]
+    },
+    {
+      "scenario_name": "live_combat_floorx_turn1_20260416_015253",
+      "expected_candidate_id": "play_card|3|-",
+      "predicted_candidate_id": "end_turn|-|-",
+      "expected_label": "play_card|3|None",
+      "predicted_label": "end_turn|None|None",
+      "encounter_signature": "captured_state__captured_state",
+      "tags": [
+        "live_coach",
+        "auto_capture",
+        "combat",
+        "screen_combat",
+        "encounter_captured_state_captured_state",
+        "enemy_captured_state",
+        "multi_enemy",
+        "pressure_high",
+        "powers_present",
+        "piles_present",
+        "relics_present"
+      ],
+      "policy_meta": {
+        "policy_name": "combat_mlp_ranker_v1",
+        "policy_type": "mlp_candidate_ranker",
+        "confidence": 0.27676507042280457
+      },
+      "top_candidates": [
+        {
+          "candidate_id": "end_turn|-|-",
+          "label": "结束回合",
+          "action_name": "end_turn",
+          "score": -0.84953
+        },
+        {
+          "candidate_id": "play_card|3|-",
+          "label": "破灭",
+          "action_name": "play_card",
+          "score": -1.18712
+        },
+        {
+          "candidate_id": "play_card|1|0",
+          "label": "打击",
+          "action_name": "play_card",
+          "score": -1.23234
+        }
+      ]
+    }
+  ]
+}

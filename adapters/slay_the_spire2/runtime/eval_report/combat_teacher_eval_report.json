@@ -1,0 +1,1159 @@
+﻿{
+  "generated_at": "2026-04-19T17:31:21",
+  "benchmark_dir": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\combat_benchmarks",
+  "encounter_profile_filter": [],
+  "benchmarks_run": 28,
+  "passed": 4,
+  "accuracy": 0.1429,
+  "by_tag": {
+    "draw_cycle": {
+      "passed": 1,
+      "total": 6,
+      "accuracy": 0.1667
+    },
+    "exhaust_setup": {
+      "passed": 0,
+      "total": 6,
+      "accuracy": 0.0
+    },
+    "general_play": {
+      "passed": 2,
+      "total": 6,
+      "accuracy": 0.3333
+    },
+    "loop_setup": {
+      "passed": 0,
+      "total": 4,
+      "accuracy": 0.0
+    },
+    "turn_commit": {
+      "passed": 1,
+      "total": 6,
+      "accuracy": 0.1667
+    }
+  },
+  "by_benchmark_encounter_profile": {
+    "generic_visible_rollout": {
+      "passed": 4,
+      "total": 27,
+      "accuracy": 0.1481
+    },
+    "lagavulin_setup_window": {
+      "passed": 0,
+      "total": 1,
+      "accuracy": 0.0
+    }
+  },
+  "solver_counts": {
+    "phase4_visible_rollout": 28
+  },
+  "encounter_profile_match_counts": {
+    "matched": 28
+  },
+  "failures": [
+    {
+      "benchmark_name": "draw_cycle__多尼斯异鸟__turn_3__932bc784",
+      "benchmark_tag": "draw_cycle",
+      "encounter_signature": "多尼斯异鸟",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|2|-",
+        "card_name": "战斗专注",
+        "card_index": 2,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "end_turn",
+        "candidate_id": "end_turn|-|-",
+        "card_name": "结束回合",
+        "card_index": null,
+        "target_index": null,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 4,
+        "max_candidates": 4,
+        "expanded_nodes": 3,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "draw_cycle__多尼斯异鸟__turn_6__005f7f07",
+      "benchmark_tag": "draw_cycle",
+      "encounter_signature": "多尼斯异鸟",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|0|-",
+        "card_name": "战斗专注",
+        "card_index": 0,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "end_turn",
+        "candidate_id": "end_turn|-|-",
+        "card_name": "结束回合",
+        "card_index": null,
+        "target_index": null,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 4,
+        "max_candidates": 4,
+        "expanded_nodes": 3,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "draw_cycle__毛绒伏地虫__turn_1__42c9b752",
+      "benchmark_tag": "draw_cycle",
+      "encounter_signature": "毛绒伏地虫",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|2|-",
+        "card_name": "战斗专注",
+        "card_index": 2,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|0|0",
+        "card_name": "打击",
+        "card_index": 0,
+        "target_index": 0,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 6,
+        "max_candidates": 6,
+        "expanded_nodes": 5,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "draw_cycle__潮湿邪教徒_钙化邪教徒__turn_2__dd15730c",
+      "benchmark_tag": "draw_cycle",
+      "encounter_signature": "潮湿邪教徒__钙化邪教徒",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|0|-",
+        "card_name": "耸肩无视",
+        "card_index": 0,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|1|0",
+        "card_name": "打击",
+        "card_index": 1,
+        "target_index": 0,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 8,
+        "max_candidates": 6,
+        "expanded_nodes": 6,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "draw_cycle__蟾蜍蝌蚪_蟾蜍蝌蚪__turn_3__249179a5",
+      "benchmark_tag": "draw_cycle",
+      "encounter_signature": "蟾蜍蝌蚪__蟾蜍蝌蚪",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|0|0",
+        "card_name": "剑柄打击",
+        "card_index": 0,
+        "target_index": 0
+      },
+      "actual_action": {
+        "action_name": "end_turn",
+        "candidate_id": "end_turn|-|-",
+        "card_name": "结束回合",
+        "card_index": null,
+        "target_index": null,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 9,
+        "max_candidates": 6,
+        "expanded_nodes": 5,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "exhaust_setup__乐加维林族母__turn_1__5659a217",
+      "benchmark_tag": "exhaust_setup",
+      "encounter_signature": "乐加维林族母",
+      "benchmark_encounter_profile": "lagavulin_setup_window",
+      "teacher_encounter_profile": "lagavulin_setup_window",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|2|-",
+        "card_name": "无惧疼痛",
+        "card_index": 2,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|1|-",
+        "card_name": "破灭",
+        "card_index": 1,
+        "target_index": null,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "lagavulin_setup_window",
+        "intent_forecast_summary": "current=SLEEP_MOVE | pressure_in=1 | next=SLASH_MOVE(15-25) -> DISEMBOWEL_MOVE(14-24x2)",
+        "candidate_count": 6,
+        "max_candidates": 6,
+        "expanded_nodes": 5,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Lagavulin Setup Window."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "exhaust_setup__地道虫__turn_3__acfb9b6d",
+      "benchmark_tag": "exhaust_setup",
+      "encounter_signature": "地道虫",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|2|-",
+        "card_name": "无惧疼痛",
+        "card_index": 2,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "end_turn",
+        "candidate_id": "end_turn|-|-",
+        "card_name": "结束回合",
+        "card_index": null,
+        "target_index": null,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 5,
+        "max_candidates": 5,
+        "expanded_nodes": 4,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "exhaust_setup__拳击构装体__turn_1__b0c2119e",
+      "benchmark_tag": "exhaust_setup",
+      "encounter_signature": "拳击构装体",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|2|-",
+        "card_name": "无惧疼痛",
+        "card_index": 2,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|0|-",
+        "card_name": "防御",
+        "card_index": 0,
+        "target_index": null,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 5,
+        "max_candidates": 5,
+        "expanded_nodes": 4,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "exhaust_setup__毛绒伏地虫_缩小甲虫__turn_3__10ca7e00",
+      "benchmark_tag": "exhaust_setup",
+      "encounter_signature": "毛绒伏地虫__缩小甲虫",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|3|-",
+        "card_name": "坚毅",
+        "card_index": 3,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "end_turn",
+        "candidate_id": "end_turn|-|-",
+        "card_name": "结束回合",
+        "card_index": null,
+        "target_index": null,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 11,
+        "max_candidates": 6,
+        "expanded_nodes": 5,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "exhaust_setup__盛碗虫_石__turn_3__539c9a77",
+      "benchmark_tag": "exhaust_setup",
+      "encounter_signature": "盛碗虫（石）",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|3|-",
+        "card_name": "无惧疼痛",
+        "card_index": 3,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "end_turn",
+        "candidate_id": "end_turn|-|-",
+        "card_name": "结束回合",
+        "card_index": null,
+        "target_index": null,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 7,
+        "max_candidates": 6,
+        "expanded_nodes": 5,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "exhaust_setup__藤蔓蹒跚者__turn_1__329f0a07",
+      "benchmark_tag": "exhaust_setup",
+      "encounter_signature": "藤蔓蹒跚者",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|1|-",
+        "card_name": "坚毅",
+        "card_index": 1,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|2|0",
+        "card_name": "打击",
+        "card_index": 2,
+        "target_index": 0,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 7,
+        "max_candidates": 6,
+        "expanded_nodes": 6,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "general_play__树叶史莱姆_中_树叶史莱姆_小_树枝史莱姆_小__turn_1__d17aa714",
+      "benchmark_tag": "general_play",
+      "encounter_signature": "树叶史莱姆（中）__树叶史莱姆（小）__树枝史莱姆（小）",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|1|0",
+        "card_name": "痛击",
+        "card_index": 1,
+        "target_index": 0
+      },
+      "actual_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|2|0",
+        "card_name": "打击",
+        "card_index": 2,
+        "target_index": 0,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 9,
+        "max_candidates": 6,
+        "expanded_nodes": 6,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "general_play__淤泥旋螺__turn_1__18b80421",
+      "benchmark_tag": "general_play",
+      "encounter_signature": "淤泥旋螺",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|3|-",
+        "card_name": "旋风斩",
+        "card_index": 3,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|4|0",
+        "card_name": "愤怒",
+        "card_index": 4,
+        "target_index": 0,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 6,
+        "max_candidates": 6,
+        "expanded_nodes": 5,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "general_play__蟾蜍蝌蚪__turn_3__a43fd70f",
+      "benchmark_tag": "general_play",
+      "encounter_signature": "蟾蜍蝌蚪",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|1|-",
+        "card_name": "防御",
+        "card_index": 1,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|2|0",
+        "card_name": "打击",
+        "card_index": 2,
+        "target_index": 0,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 6,
+        "max_candidates": 6,
+        "expanded_nodes": 5,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "general_play__蟾蜍蝌蚪_蟾蜍蝌蚪__turn_1__f4e429fd",
+      "benchmark_tag": "general_play",
+      "encounter_signature": "蟾蜍蝌蚪__蟾蜍蝌蚪",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|0|-",
+        "card_name": "防御",
+        "card_index": 0,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|1|0",
+        "card_name": "打击",
+        "card_index": 1,
+        "target_index": 0,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 7,
+        "max_candidates": 6,
+        "expanded_nodes": 5,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "loop_setup__啃咬机__turn_3__0b51a986",
+      "benchmark_tag": "loop_setup",
+      "encounter_signature": "啃咬机",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|1|-",
+        "card_name": "无惧疼痛",
+        "card_index": 1,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|0|0",
+        "card_name": "痛击",
+        "card_index": 0,
+        "target_index": 0,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 4,
+        "max_candidates": 4,
+        "expanded_nodes": 3,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "loop_setup__地道虫_盛碗虫_丝__turn_2__5ddeecc7",
+      "benchmark_tag": "loop_setup",
+      "encounter_signature": "地道虫__盛碗虫（丝）",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|2|-",
+        "card_name": "无惧疼痛",
+        "card_index": 2,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|0|0",
+        "card_name": "打击",
+        "card_index": 0,
+        "target_index": 0,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 8,
+        "max_candidates": 6,
+        "expanded_nodes": 5,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "loop_setup__寄生惧魔_胧光怪__turn_3__58d54f9b",
+      "benchmark_tag": "loop_setup",
+      "encounter_signature": "寄生惧魔__胧光怪",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|0|-",
+        "card_name": "无惧疼痛",
+        "card_index": 0,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "end_turn",
+        "candidate_id": "end_turn|-|-",
+        "card_name": "结束回合",
+        "card_index": null,
+        "target_index": null,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 7,
+        "max_candidates": 6,
+        "expanded_nodes": 5,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "loop_setup__直飞产卵虫_结实的卵_结实的卵_结实的卵__turn_2__6be3b78d",
+      "benchmark_tag": "loop_setup",
+      "encounter_signature": "直飞产卵虫__结实的卵__结实的卵__结实的卵",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|1|-",
+        "card_name": "无惧疼痛",
+        "card_index": 1,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "end_turn",
+        "candidate_id": "end_turn|-|-",
+        "card_name": "结束回合",
+        "card_index": null,
+        "target_index": null,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 12,
+        "max_candidates": 6,
+        "expanded_nodes": 5,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "turn_commit__噬尸蛞蝓_噬尸蛞蝓__turn_1__d8a2965b",
+      "benchmark_tag": "turn_commit",
+      "encounter_signature": "噬尸蛞蝓__噬尸蛞蝓",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|0|-",
+        "card_name": "旋风斩",
+        "card_index": 0,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "end_turn",
+        "candidate_id": "end_turn|-|-",
+        "card_name": "结束回合",
+        "card_index": null,
+        "target_index": null,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 6,
+        "max_candidates": 6,
+        "expanded_nodes": 5,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "turn_commit__淤泥旋螺__turn_2__63925d92",
+      "benchmark_tag": "turn_commit",
+      "encounter_signature": "淤泥旋螺",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "end_turn",
+        "candidate_id": "end_turn|-|-",
+        "card_name": "结束回合",
+        "card_index": null,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|0|0",
+        "card_name": "打击",
+        "card_index": 0,
+        "target_index": 0,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 4,
+        "max_candidates": 4,
+        "expanded_nodes": 3,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "turn_commit__淤泥旋螺__turn_3__b0d8c7a9",
+      "benchmark_tag": "turn_commit",
+      "encounter_signature": "淤泥旋螺",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "end_turn",
+        "candidate_id": "end_turn|-|-",
+        "card_name": "结束回合",
+        "card_index": null,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|2|0",
+        "card_name": "打击",
+        "card_index": 2,
+        "target_index": 0,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 2,
+        "max_candidates": 2,
+        "expanded_nodes": 1,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "turn_commit__蟾蜍蝌蚪_蟾蜍蝌蚪__turn_1__9a1ca05c",
+      "benchmark_tag": "turn_commit",
+      "encounter_signature": "蟾蜍蝌蚪__蟾蜍蝌蚪",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "end_turn",
+        "candidate_id": "end_turn|-|-",
+        "card_name": "结束回合",
+        "card_index": null,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|2|0",
+        "card_name": "打击",
+        "card_index": 2,
+        "target_index": 0,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 4,
+        "max_candidates": 4,
+        "expanded_nodes": 3,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    },
+    {
+      "benchmark_name": "turn_commit__蟾蜍蝌蚪_蟾蜍蝌蚪__turn_2__6896d1a7",
+      "benchmark_tag": "turn_commit",
+      "encounter_signature": "蟾蜍蝌蚪__蟾蜍蝌蚪",
+      "benchmark_encounter_profile": "generic_visible_rollout",
+      "teacher_encounter_profile": "generic_visible_rollout",
+      "encounter_profile_match": true,
+      "passed": false,
+      "teacher_solver": "phase4_visible_rollout",
+      "expected_action": {
+        "action_name": "end_turn",
+        "candidate_id": "end_turn|-|-",
+        "card_name": "结束回合",
+        "card_index": null,
+        "target_index": null
+      },
+      "actual_action": {
+        "action_name": "play_card",
+        "candidate_id": "play_card|3|0",
+        "card_name": "愤怒",
+        "card_index": 3,
+        "target_index": 0,
+        "regret": null
+      },
+      "search_metadata": {
+        "method": "beam_search_visible_rollout",
+        "encounter_profile_id": "generic_visible_rollout",
+        "intent_forecast_summary": "",
+        "candidate_count": 10,
+        "max_candidates": 6,
+        "expanded_nodes": 6,
+        "beam_width": 6,
+        "max_depth": 4,
+        "lookahead_depth": 1,
+        "regret_available": true,
+        "sampled_search": true,
+        "notes": [
+          "Public-information one-turn search skeleton using bounded visible-rollout beam expansion.",
+          "Hidden draw is not simulated.",
+          "Discard and exhaust side effects are not fully simulated.",
+          "Powers, relics, status chains, and exact simulator parity remain approximated via the current preview system.",
+          "This is not full MCTS and not simulator-grade parity.",
+          "Encounter profile: Generic Visible Rollout."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+[
+  {
+    "request_id": "req-1776741868011",
+    "timestamp": "2026-04-21 11:24:28",
+    "request_path": "llm",
+    "scene_meta": {
+      "screen": "UNKNOWN"
+    },
+    "payload_meta": {
+      "message_count": 2,
+      "tool_count": 3,
+      "tool_names": [
+        "search_interview_bank",
+        "build_project_priority_set",
+        "build_answer_framework"
+      ],
+      "system_chars": 1777,
+      "user_chars": 4,
+      "vision_enabled": false,
+      "image_attached": false,
+      "vision_error": ""
+    },
+    "exact_payload_sent_to_ai": {
+      "model": "gpt-5.4-mini",
+      "messages": [
+        {
+          "role": "system",
+          "content": "Runtime rules:\n- You are embedded in a game companion runtime.\n- Base your advice on current context first.\n- If a tool exists for a specific game fact, prefer the tool over gue..."
+        },
+        {
+          "role": "user",
+          "content": "事件选择"
+        }
+      ],
+      "tool_names": [
+        "search_interview_bank",
+        "build_project_priority_set",
+        "build_answer_framework"
+      ]
+    },
+    "runtime_metrics": {
+      "fast_path": false,
+      "response_path": "unresolved",
+      "tool_execution_mode": "none",
+      "used_second_pass": false,
+      "first_model_ms": 0.0,
+      "tool_total_ms": 0.0,
+      "second_model_ms": 0.0,
+      "total_ms": 1802.1,
+      "selected_tool_names": [
+        "search_interview_bank",
+        "build_project_priority_set",
+        "build_answer_framework"
+      ],
+      "scene_meta": {
+        "screen": "UNKNOWN"
+      }
+    }
+  }
+]

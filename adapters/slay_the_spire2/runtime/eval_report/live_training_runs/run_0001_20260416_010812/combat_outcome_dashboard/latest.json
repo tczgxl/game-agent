@@ -1,0 +1,148 @@
+{
+  "generated_at": "2026-04-16T01:11:02",
+  "title": "STS2 Live Run Outcome Dashboard - run_0001_20260416_010812",
+  "input_files": [
+    "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\dataset\\live_training_runs\\run_0001_20260416_010812\\combat_transition_dataset.jsonl"
+  ],
+  "source_database": null,
+  "overall": {
+    "samples": 6,
+    "encounters": 4,
+    "win": 0,
+    "loss": 1,
+    "truncated": 5,
+    "win_rate": 0.0,
+    "loss_rate": 0.166667,
+    "truncated_rate": 0.833333,
+    "encounter_rows": [
+      {
+        "name": "淤泥旋螺",
+        "samples": 2,
+        "win": 0,
+        "loss": 0,
+        "truncated": 2,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "蟾蜍蝌蚪 + 蟾蜍蝌蚪",
+        "samples": 2,
+        "win": 0,
+        "loss": 0,
+        "truncated": 2,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "噬尸蛞蝓 + 噬尸蛞蝓",
+        "samples": 1,
+        "win": 0,
+        "loss": 0,
+        "truncated": 1,
+        "win_rate": 0.0,
+        "loss_rate": 0.0,
+        "truncated_rate": 1.0
+      },
+      {
+        "name": "潮湿邪教徒 + 钙化邪教徒",
+        "samples": 1,
+        "win": 0,
+        "loss": 1,
+        "truncated": 0,
+        "win_rate": 0.0,
+        "loss_rate": 1.0,
+        "truncated_rate": 0.0
+      }
+    ]
+  },
+  "tiers": {
+    "weak": {
+      "samples": 3,
+      "encounters": 2,
+      "win": 0,
+      "loss": 1,
+      "truncated": 2,
+      "win_rate": 0.0,
+      "loss_rate": 0.333333,
+      "truncated_rate": 0.666667,
+      "encounter_rows": [
+        {
+          "name": "蟾蜍蝌蚪 + 蟾蜍蝌蚪",
+          "samples": 2,
+          "win": 0,
+          "loss": 0,
+          "truncated": 2,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "潮湿邪教徒 + 钙化邪教徒",
+          "samples": 1,
+          "win": 0,
+          "loss": 1,
+          "truncated": 0,
+          "win_rate": 0.0,
+          "loss_rate": 1.0,
+          "truncated_rate": 0.0
+        }
+      ]
+    },
+    "normal": {
+      "samples": 3,
+      "encounters": 2,
+      "win": 0,
+      "loss": 0,
+      "truncated": 3,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 1.0,
+      "encounter_rows": [
+        {
+          "name": "淤泥旋螺",
+          "samples": 2,
+          "win": 0,
+          "loss": 0,
+          "truncated": 2,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        },
+        {
+          "name": "噬尸蛞蝓 + 噬尸蛞蝓",
+          "samples": 1,
+          "win": 0,
+          "loss": 0,
+          "truncated": 1,
+          "win_rate": 0.0,
+          "loss_rate": 0.0,
+          "truncated_rate": 1.0
+        }
+      ]
+    },
+    "elite": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    },
+    "boss": {
+      "samples": 0,
+      "encounters": 0,
+      "win": 0,
+      "loss": 0,
+      "truncated": 0,
+      "win_rate": 0.0,
+      "loss_rate": 0.0,
+      "truncated_rate": 0.0,
+      "encounter_rows": []
+    }
+  }
+}

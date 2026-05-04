@@ -1,0 +1,934 @@
+﻿{
+  "schema_version": "combat_benchmark_v1",
+  "benchmark_name": "capture__generic_visible_rollout__立柱构造体__turn_3__a36e02ee",
+  "benchmark_tag": "generic_visible_rollout",
+  "source": {
+    "source_type": "live_capture_encounter_queue",
+    "queue_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\queue\\combat_live_capture_encounter_queue\\latest_queue.json",
+    "queue_id": "live_combat_floorx_turn3_20260416_021206__a36e02ee8dcf",
+    "capture_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured\\live_coach\\live_combat_floorx_turn3_20260416_021206.json",
+    "capture_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured\\live_coach\\live_combat_floorx_turn3_20260416_021206.json",
+    "captured_at": "2026-04-16T02:12:06",
+    "scene_key": "a36e02ee8dcf60fae9712862b1af80fc9cff6e43"
+  },
+  "identity": {
+    "screen": "COMBAT",
+    "scene_key": "a36e02ee8dcf60fae9712862b1af80fc9cff6e43",
+    "state_id": "a36e02ee8dcf60fae9712862b1af80fc9cff6e43",
+    "turn": 3,
+    "character_id": "IRONCLAD",
+    "player_hp": 41,
+    "player_block": 0,
+    "player_energy": 3,
+    "enemy_count": 1,
+    "encounter_signature": "立柱构造体"
+  },
+  "encounter_context": {
+    "profile_id": "generic_visible_rollout",
+    "display_name": "Generic Visible Rollout",
+    "active_tags": [],
+    "source": "live_capture_encounter_queue",
+    "review_focus": "Confirm whether the top-ranked line fits Generic Visible Rollout.",
+    "teacher_profile_id": "generic_visible_rollout",
+    "teacher_display_name": "Generic Visible Rollout",
+    "teacher_active_tags": []
+  },
+  "encounter_profile": {
+    "profile_id": "generic_visible_rollout",
+    "display_name": "Generic Visible Rollout",
+    "active_tags": [],
+    "source": "live_capture_encounter_queue"
+  },
+  "state": {
+    "state_version": 6,
+    "run_id": "QU25L29LVG",
+    "screen": "COMBAT",
+    "session": {
+      "mode": "singleplayer",
+      "phase": "run",
+      "control_scope": "local_player"
+    },
+    "in_combat": true,
+    "turn": 3,
+    "available_actions": [
+      "end_turn",
+      "play_card",
+      "use_potion",
+      "discard_potion"
+    ],
+    "combat": {
+      "player": {
+        "current_hp": 41,
+        "max_hp": 80,
+        "block": 0,
+        "energy": 3,
+        "stars": 0,
+        "focus": 0,
+        "powers": [],
+        "base_orb_slots": 0,
+        "orb_capacity": 0,
+        "empty_orb_slots": 0,
+        "orbs": []
+      },
+      "players": [
+        {
+          "player_id": "1",
+          "slot_index": 0,
+          "is_local": true,
+          "is_connected": true,
+          "character_id": "IRONCLAD",
+          "character_name": "铁甲战士",
+          "current_hp": 41,
+          "max_hp": 80,
+          "block": 0,
+          "energy": 3,
+          "stars": 0,
+          "focus": 0,
+          "is_alive": true
+        }
+      ],
+      "hand": [
+        {
+          "index": 0,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "target_type": "AnyEnemy",
+          "requires_target": true,
+          "target_index_space": "enemies",
+          "valid_target_indices": [
+            0
+          ],
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0,
+          "playable": true,
+          "unplayable_reason": null
+        },
+        {
+          "index": 1,
+          "card_id": "DEFEND_IRONCLAD",
+          "name": "防御",
+          "upgraded": false,
+          "target_type": "Self",
+          "requires_target": false,
+          "target_index_space": null,
+          "valid_target_indices": [],
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0,
+          "playable": true,
+          "unplayable_reason": null
+        },
+        {
+          "index": 2,
+          "card_id": "DEFEND_IRONCLAD",
+          "name": "防御",
+          "upgraded": false,
+          "target_type": "Self",
+          "requires_target": false,
+          "target_index_space": null,
+          "valid_target_indices": [],
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0,
+          "playable": true,
+          "unplayable_reason": null
+        },
+        {
+          "index": 3,
+          "card_id": "BODY_SLAM",
+          "name": "全身撞击+",
+          "upgraded": true,
+          "target_type": "AnyEnemy",
+          "requires_target": true,
+          "target_index_space": "enemies",
+          "valid_target_indices": [
+            0
+          ],
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 0,
+          "star_cost": 0,
+          "playable": true,
+          "unplayable_reason": null
+        },
+        {
+          "index": 4,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "target_type": "AnyEnemy",
+          "requires_target": true,
+          "target_index_space": "enemies",
+          "valid_target_indices": [
+            0
+          ],
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0,
+          "playable": true,
+          "unplayable_reason": null
+        }
+      ],
+      "enemies": [
+        {
+          "index": 0,
+          "enemy_id": "CUBEX_CONSTRUCT",
+          "name": "立柱构造体",
+          "current_hp": 9,
+          "max_hp": 70,
+          "block": 0,
+          "is_alive": true,
+          "is_hittable": true,
+          "powers": [
+            {
+              "index": 0,
+              "power_id": "ARTIFACT_POWER",
+              "name": "人工制品",
+              "amount": 1,
+              "is_debuff": false
+            },
+            {
+              "index": 1,
+              "power_id": "STRENGTH_POWER",
+              "name": "力量",
+              "amount": 4,
+              "is_debuff": false
+            }
+          ],
+          "intent": "REPEATER_MOVE_2",
+          "move_id": "REPEATER_MOVE_2",
+          "intents": [
+            {
+              "index": 0,
+              "intent_type": "Attack",
+              "label": "12",
+              "damage": 12,
+              "hits": 1,
+              "total_damage": 12,
+              "status_card_count": null
+            },
+            {
+              "index": 1,
+              "intent_type": "Buff",
+              "label": null,
+              "damage": null,
+              "hits": null,
+              "total_damage": null,
+              "status_card_count": null
+            }
+          ]
+        }
+      ]
+    },
+    "run": {
+      "character_id": "IRONCLAD",
+      "character_name": "铁甲战士",
+      "current_hp": 41,
+      "max_hp": 80,
+      "gold": 39,
+      "max_energy": 3,
+      "base_orb_slots": 0,
+      "deck": [
+        {
+          "index": 0,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 1,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 2,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 3,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 4,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 5,
+          "card_id": "DEFEND_IRONCLAD",
+          "name": "防御",
+          "upgraded": false,
+          "card_type": "Skill",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 6,
+          "card_id": "DEFEND_IRONCLAD",
+          "name": "防御",
+          "upgraded": false,
+          "card_type": "Skill",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 7,
+          "card_id": "DEFEND_IRONCLAD",
+          "name": "防御",
+          "upgraded": false,
+          "card_type": "Skill",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 8,
+          "card_id": "DEFEND_IRONCLAD",
+          "name": "防御",
+          "upgraded": false,
+          "card_type": "Skill",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 9,
+          "card_id": "BASH",
+          "name": "痛击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 2,
+          "star_cost": 0
+        },
+        {
+          "index": 10,
+          "card_id": "ASCENDERS_BANE",
+          "name": "进阶之灾",
+          "upgraded": false,
+          "card_type": "Curse",
+          "rarity": "Curse",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": -1,
+          "star_cost": 0
+        },
+        {
+          "index": 11,
+          "card_id": "BODY_SLAM",
+          "name": "全身撞击+",
+          "upgraded": true,
+          "card_type": "Attack",
+          "rarity": "Common",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 0,
+          "star_cost": 0
+        },
+        {
+          "index": 12,
+          "card_id": "BLOODLETTING",
+          "name": "放血+",
+          "upgraded": true,
+          "card_type": "Skill",
+          "rarity": "Common",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 0,
+          "star_cost": 0
+        },
+        {
+          "index": 13,
+          "card_id": "VOLLEY",
+          "name": "连射+",
+          "upgraded": true,
+          "card_type": "Attack",
+          "rarity": "Uncommon",
+          "costs_x": true,
+          "star_costs_x": false,
+          "energy_cost": 0,
+          "star_cost": 0
+        },
+        {
+          "index": 14,
+          "card_id": "BREAKTHROUGH",
+          "name": "突破+",
+          "upgraded": true,
+          "card_type": "Attack",
+          "rarity": "Common",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        }
+      ],
+      "relics": [
+        {
+          "index": 0,
+          "relic_id": "BURNING_BLOOD",
+          "name": "燃烧之血",
+          "description": "在战斗结束时，回复[green]6[/green]点生命。",
+          "stack": null,
+          "is_melted": false
+        },
+        {
+          "index": 1,
+          "relic_id": "SILVER_CRUCIBLE",
+          "name": "白银熔炉",
+          "description": "你遇到的前[blue]3[/blue]组卡牌奖励将是被[gold]升级[/gold]过的。你打开的第一个宝箱将是[red]空的[/red]",
+          "stack": null,
+          "is_melted": false
+        }
+      ],
+      "players": [
+        {
+          "player_id": "1",
+          "slot_index": 0,
+          "is_local": true,
+          "is_connected": true,
+          "character_id": "IRONCLAD",
+          "character_name": "铁甲战士",
+          "current_hp": 41,
+          "max_hp": 80,
+          "gold": 39,
+          "is_alive": true
+        }
+      ],
+      "potions": [
+        {
+          "index": 0,
+          "potion_id": "WEAK_POTION",
+          "name": "虚弱药水",
+          "description": "给予[blue]3[/blue]层[gold]虚弱[/gold]。",
+          "rarity": "Common",
+          "occupied": true,
+          "usage": "CombatOnly",
+          "target_type": "AnyEnemy",
+          "is_queued": false,
+          "requires_target": true,
+          "target_index_space": "enemies",
+          "valid_target_indices": [
+            0
+          ],
+          "can_use": true,
+          "can_discard": true
+        },
+        {
+          "index": 1,
+          "potion_id": null,
+          "name": null,
+          "description": null,
+          "rarity": null,
+          "occupied": false,
+          "usage": null,
+          "target_type": null,
+          "is_queued": false,
+          "requires_target": false,
+          "target_index_space": null,
+          "valid_target_indices": [],
+          "can_use": false,
+          "can_discard": false
+        }
+      ]
+    },
+    "multiplayer": null,
+    "multiplayer_lobby": null,
+    "map": null,
+    "selection": null,
+    "character_select": null,
+    "timeline": null,
+    "chest": null,
+    "event": null,
+    "shop": null,
+    "rest": null,
+    "reward": null,
+    "modal": null,
+    "game_over": null,
+    "_ow_true_rl_capture": {
+      "schema_version": "true_rl_combat_v1",
+      "identity": {
+        "run_id": "QU25L29LVG",
+        "turn": 3,
+        "character_id": "IRONCLAD",
+        "screen": "COMBAT"
+      },
+      "readiness": {
+        "step_policy_ready": true,
+        "lookahead_ready": false,
+        "training_stage": "step_policy_ready",
+        "blocking_issues": [],
+        "warnings": [
+          "pile_tracking_not_exact"
+        ]
+      },
+      "piles": {
+        "draw_count": 0,
+        "discard_count": 0,
+        "exhaust_count": 0,
+        "draw_cards": [
+          {
+            "index": 0,
+            "zone": "draw_pile",
+            "card_id": "BASH",
+            "name": "痛击",
+            "card_type": "Attack",
+            "target_type": "",
+            "rarity": "Basic",
+            "cost": 2,
+            "upgraded": false,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          },
+          {
+            "index": 1,
+            "zone": "draw_pile",
+            "card_id": "BREAKTHROUGH",
+            "name": "突破",
+            "card_type": "Attack",
+            "target_type": "",
+            "rarity": "Common",
+            "cost": 1,
+            "upgraded": true,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          },
+          {
+            "index": 2,
+            "zone": "draw_pile",
+            "card_id": "DEFEND_IRONCLAD",
+            "name": "防御",
+            "card_type": "",
+            "target_type": "Self",
+            "rarity": "",
+            "cost": 1,
+            "upgraded": false,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          },
+          {
+            "index": 3,
+            "zone": "draw_pile",
+            "card_id": "DEFEND_IRONCLAD",
+            "name": "防御",
+            "card_type": "",
+            "target_type": "Self",
+            "rarity": "",
+            "cost": 1,
+            "upgraded": false,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          },
+          {
+            "index": 4,
+            "zone": "draw_pile",
+            "card_id": "STRIKE_IRONCLAD",
+            "name": "打击",
+            "card_type": "",
+            "target_type": "AnyEnemy",
+            "rarity": "",
+            "cost": 1,
+            "upgraded": false,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          },
+          {
+            "index": 5,
+            "zone": "draw_pile",
+            "card_id": "STRIKE_IRONCLAD",
+            "name": "打击",
+            "card_type": "",
+            "target_type": "AnyEnemy",
+            "rarity": "",
+            "cost": 1,
+            "upgraded": false,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          },
+          {
+            "index": 6,
+            "zone": "draw_pile",
+            "card_id": "STRIKE_IRONCLAD",
+            "name": "打击",
+            "card_type": "",
+            "target_type": "AnyEnemy",
+            "rarity": "",
+            "cost": 1,
+            "upgraded": false,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          },
+          {
+            "index": 7,
+            "zone": "draw_pile",
+            "card_id": "VOLLEY",
+            "name": "连射",
+            "card_type": "Attack",
+            "target_type": "",
+            "rarity": "Uncommon",
+            "cost": 0,
+            "upgraded": true,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          }
+        ],
+        "discard_cards": [
+          {
+            "index": 0,
+            "zone": "discard_pile",
+            "card_id": "ASCENDERS_BANE",
+            "name": "进阶之灾",
+            "card_type": "Curse",
+            "target_type": "",
+            "rarity": "Curse",
+            "cost": -1,
+            "upgraded": false,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          },
+          {
+            "index": 1,
+            "zone": "discard_pile",
+            "card_id": "BLOODLETTING",
+            "name": "放血",
+            "card_type": "Skill",
+            "target_type": "",
+            "rarity": "Common",
+            "cost": 0,
+            "upgraded": true,
+            "base_damage": null,
+            "base_block": null,
+            "playable": false,
+            "requires_target": false,
+            "valid_target_indices": [],
+            "keywords": [],
+            "tags": []
+          }
+        ],
+        "exhaust_cards": [],
+        "source": "combat_pile_memory_tracker",
+        "exact": false,
+        "cold_start": true,
+        "history_depth": 2,
+        "notes": [
+          "session_started_after_turn_one"
+        ]
+      },
+      "candidate_count": 6
+    }
+  },
+  "expected_action": {
+    "action_name": "play_card",
+    "candidate_id": "play_card|3|0",
+    "card_name": "全身撞击",
+    "card_index": 3,
+    "target_name": "立柱构造体",
+    "target_index": 0,
+    "confidence": 0.45,
+    "decision_tags": [
+      "generic_visible_rollout",
+      "encounter_live_capture"
+    ]
+  },
+  "expected_candidate": {
+    "candidate_id": "play_card|3|0",
+    "action_name": "play_card",
+    "card_index": 3,
+    "target_index": 0,
+    "label": "全身撞击",
+    "card_name": "全身撞击",
+    "card_id": "BODY_SLAM",
+    "card_type": "",
+    "enabled": true,
+    "reason": "这一步更多是基于当前可见信息的低置信度功能性预估。",
+    "headline": "局面判断：当前是保命回合。可见伤害 12，当前格挡 0，还差 12。",
+    "teaching": "教学重点：这种回合要先保证能活过这一轮，不要预设下一抽一定能救回来。",
+    "matchup_note": "",
+    "target_name": "立柱构造体",
+    "target_reason": "目标选择：当前按你指定的目标处理【立柱构造体】。",
+    "notes": [
+      "仅基于当前可见信息的预估。",
+      "这张牌当前没有识别到明确的直伤或格挡信号。",
+      "当前血量缓冲较薄；减伤和保命会被提高权重。"
+    ],
+    "matchup_tags": [
+      "survival_critical"
+    ],
+    "action": {
+      "action_name": "play_card",
+      "card_index": 3,
+      "target_index": 0
+    },
+    "features": {
+      "is_end_turn": 0.0,
+      "is_play_card": 1.0,
+      "card_cost": 0.0,
+      "card_damage": 0.0,
+      "card_block": 0.0,
+      "projected_damage": 0.0,
+      "projected_block_delta": 0.0,
+      "projected_self_damage": 0.0,
+      "projected_unblocked_after": 12.0,
+      "gap_reduction": 0.0,
+      "gap_remaining_ratio": 1.0,
+      "post_gap_leq_one": 0.0,
+      "post_gap_zero": 0.0,
+      "projected_kill_count": 0.0,
+      "projected_prevented_damage": 0.0,
+      "remaining_energy": 3.0,
+      "local_confidence": 0.45,
+      "targets_all_enemies": 0.0,
+      "requires_target": 1.0,
+      "is_attack": 0.0,
+      "is_skill": 0.0,
+      "is_power": 0.0,
+      "target_current_hp": 9.0,
+      "target_remaining_hp_after": 9.0,
+      "target_damage_ratio": 0.0,
+      "target_intent_damage": 12.0,
+      "target_is_attacker": 1.0,
+      "projected_split_triggered": 0.0,
+      "skill_tax_attack": 0.0,
+      "skill_tax_skill": 0.0
+    },
+    "feature_vector": [
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      12.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      3.0,
+      0.45,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      9.0,
+      9.0,
+      0.0,
+      12.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "preview": {
+      "phase": "COMBAT",
+      "action_name": "play_card",
+      "label": "全身撞击",
+      "enabled": true,
+      "card_index": 3,
+      "target_index": 0,
+      "target_name": "立柱构造体",
+      "energy_cost": 0,
+      "projected_damage": 0,
+      "projected_block_delta": 0,
+      "projected_self_damage": 0,
+      "projected_block_after": 0,
+      "projected_incoming_after": 12,
+      "projected_unblocked_after": 12,
+      "projected_kill_count": 0,
+      "projected_prevented_damage": 0,
+      "remaining_energy": 3,
+      "confidence": 0.45,
+      "reason": "这一步更多是基于当前可见信息的低置信度功能性预估。",
+      "notes": [
+        "仅基于当前可见信息的预估。",
+        "这张牌当前没有识别到明确的直伤或格挡信号。",
+        "当前血量缓冲较薄；减伤和保命会被提高权重。"
+      ],
+      "matchup_tags": [
+        "survival_critical"
+      ],
+      "alternative_line": "为什么不先打【打击】：【全身撞击】是当前回合更好的可见交换。",
+      "target_pick_reason": "preferred_target",
+      "target_reason": "目标选择：当前按你指定的目标处理【立柱构造体】。",
+      "projected_split_triggered": false,
+      "projected_enemies": [
+        {
+          "index": 0,
+          "name": "立柱构造体",
+          "enemy_id": "CUBEX_CONSTRUCT",
+          "current_hp": 9,
+          "max_hp": 70,
+          "is_alive": true,
+          "is_hittable": true,
+          "intents": [
+            {
+              "index": 0,
+              "intent_type": "Attack",
+              "label": "12",
+              "damage": 12,
+              "hits": 1,
+              "total_damage": 12,
+              "status_card_count": null
+            },
+            {
+              "index": 1,
+              "intent_type": "Buff",
+              "label": null,
+              "damage": null,
+              "hits": null,
+              "total_damage": null,
+              "status_card_count": null
+            }
+          ]
+        }
+      ],
+      "targets_all_enemies": false,
+      "headline": "局面判断：当前是保命回合。可见伤害 12，当前格挡 0，还差 12。",
+      "teaching": "教学重点：这种回合要先保证能活过这一轮，不要预设下一抽一定能救回来。",
+      "matchup_note": "",
+      "best_alternative": {
+        "label": "打击",
+        "card_index": 0,
+        "target_index": 0,
+        "target_name": "立柱构造体",
+        "reason": "这一步更多是基于当前可见信息的低置信度功能性预估。",
+        "projected_unblocked_after": 12,
+        "projected_damage": 0,
+        "projected_block_delta": 0
+      }
+    },
+    "candidate_index": 3
+  },
+  "notes": {
+    "label_quality": "manual_reviewed_live_capture",
+    "summary": "Confirm whether the top-ranked line fits Generic Visible Rollout."
+  },
+  "manual_review": {
+    "applied_at": "2026-04-20T14:50:21",
+    "queue_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\queue\\combat_live_capture_encounter_queue\\latest_queue.json",
+    "queue_id": "live_combat_floorx_turn3_20260416_021206__a36e02ee8dcf",
+    "reviewer": "auto_iter_round1_live_capture",
+    "manual_label": {
+      "status": "approved",
+      "use_for_training": true,
+      "approved_rank": 1,
+      "chosen_action_name": "play_card",
+      "chosen_card_name": "全身撞击",
+      "chosen_card_index": 3,
+      "chosen_target_name": "立柱构造体",
+      "chosen_target_index": 0,
+      "candidate_id": "play_card|3|0",
+      "confirmed_tags": [],
+      "reviewer": "auto_iter_round1_live_capture",
+      "notes": "",
+      "confidence": 0.45,
+      "auto_labeled_at": "2026-04-16T22:43:43",
+      "auto_label_source": "pending_top1_gate"
+    },
+    "previous_expected_action": {},
+    "capture_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\captured\\live_coach\\live_combat_floorx_turn3_20260416_021206.json",
+    "benchmark_file": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\fixtures\\combat_encounter_benchmarks\\capture_generic_visible_rollout_立柱构造体_turn_3_a36e02ee.json"
+  }
+}

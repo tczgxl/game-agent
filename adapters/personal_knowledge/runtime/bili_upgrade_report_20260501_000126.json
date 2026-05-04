@@ -1,0 +1,32 @@
+{
+  "status": "ok",
+  "bridge_base_url": "http://127.0.0.1:8790",
+  "topics": [
+    "RAG knowledge base"
+  ],
+  "search_log": [
+    {
+      "topic": "RAG knowledge base",
+      "status": "ok",
+      "raw_count": 6,
+      "accepted_count": 1
+    }
+  ],
+  "saved_count": 1,
+  "skipped_count": 0,
+  "saved_items": [
+    {
+      "topic": "RAG knowledge base",
+      "url": "https://www.bilibili.com/video/BV1CQaSzCEyR",
+      "title": "首发体验 Dify RAG 2.0 Knowledge Pipeline，绝对是最新的",
+      "author": "我是布拿拿",
+      "subtitle_status": "fetched",
+      "path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\personal_knowledge\\library\\engineering\\ai_data\\20260501_000126_BiliKB-首发体验-Dify-RAG-2.0-Knowledge-Pipeline-绝对是最.md",
+      "top_label": "工科",
+      "subtopic_label": "AI与数据工程",
+      "char_count": 3340
+    }
+  ],
+  "skipped_items": [],
+  "generated_at": "2026-05-01 00:01:26"
+}

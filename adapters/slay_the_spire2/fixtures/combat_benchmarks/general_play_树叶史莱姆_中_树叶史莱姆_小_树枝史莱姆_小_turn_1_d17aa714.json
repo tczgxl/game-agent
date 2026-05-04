@@ -1,0 +1,777 @@
+﻿{
+  "schema_version": "combat_benchmark_v1",
+  "benchmark_name": "general_play__树叶史莱姆_中_树叶史莱姆_小_树枝史莱姆_小__turn_1__d17aa714",
+  "benchmark_tag": "general_play",
+  "source": {
+    "transition_id": "d17aa714fa2479fd4f38cc6dac0a860b502d6b16",
+    "session_id": "combat_transitions_20260419_171921",
+    "session_path": "C:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\combat_transition_sessions\\combat_transitions_20260419_171921.json",
+    "transition_index": 2,
+    "mode": "replay",
+    "source_type": "transition_dataset"
+  },
+  "identity": {
+    "screen": "COMBAT",
+    "scene_key": "47a44044b0ec706fedf89846871aaa191799d225",
+    "state_id": "4ff2754fb99a1f2ebbcee90c1f0c724c9a2a3256",
+    "turn": 1,
+    "character_id": "IRONCLAD",
+    "player_hp": 56,
+    "player_block": 0,
+    "player_energy": 3,
+    "enemy_count": 3,
+    "encounter_signature": "树叶史莱姆（中）__树叶史莱姆（小）__树枝史莱姆（小）"
+  },
+  "encounter_context": {
+    "profile_id": "generic_visible_rollout",
+    "display_name": "Generic Visible Rollout",
+    "active_tags": [],
+    "notes": [
+      "No encounter-specific profile matched; using generic visible-rollout ranking."
+    ],
+    "source": "matchup_tags"
+  },
+  "encounter_profile": {
+    "profile_id": "generic_visible_rollout",
+    "display_name": "Generic Visible Rollout",
+    "active_tags": [],
+    "notes": [
+      "No encounter-specific profile matched; using generic visible-rollout ranking."
+    ],
+    "source": "matchup_tags"
+  },
+  "state": {
+    "state_version": 6,
+    "run_id": "9JS68S0WJ4",
+    "screen": "COMBAT",
+    "session": {
+      "mode": "singleplayer",
+      "phase": "run",
+      "control_scope": "local_player"
+    },
+    "in_combat": true,
+    "turn": 1,
+    "available_actions": [
+      "end_turn",
+      "play_card"
+    ],
+    "combat": {
+      "player": {
+        "current_hp": 56,
+        "max_hp": 80,
+        "block": 0,
+        "energy": 3,
+        "stars": 0,
+        "focus": 0,
+        "powers": [],
+        "base_orb_slots": 0,
+        "orb_capacity": 0,
+        "empty_orb_slots": 0,
+        "orbs": []
+      },
+      "players": [
+        {
+          "player_id": "1",
+          "slot_index": 0,
+          "is_local": true,
+          "is_connected": true,
+          "character_id": "IRONCLAD",
+          "character_name": "铁甲战士",
+          "current_hp": 56,
+          "max_hp": 80,
+          "block": 0,
+          "energy": 3,
+          "stars": 0,
+          "focus": 0,
+          "is_alive": true
+        }
+      ],
+      "hand": [
+        {
+          "index": 0,
+          "card_id": "ASCENDERS_BANE",
+          "name": "进阶之灾",
+          "upgraded": false,
+          "target_type": "None",
+          "requires_target": false,
+          "target_index_space": null,
+          "valid_target_indices": [],
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": -1,
+          "star_cost": 0,
+          "playable": false,
+          "unplayable_reason": "unplayable"
+        },
+        {
+          "index": 1,
+          "card_id": "BASH",
+          "name": "痛击",
+          "upgraded": false,
+          "target_type": "AnyEnemy",
+          "requires_target": true,
+          "target_index_space": "enemies",
+          "valid_target_indices": [
+            0,
+            1,
+            2
+          ],
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 2,
+          "star_cost": 0,
+          "playable": true,
+          "unplayable_reason": null
+        },
+        {
+          "index": 2,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "target_type": "AnyEnemy",
+          "requires_target": true,
+          "target_index_space": "enemies",
+          "valid_target_indices": [
+            0,
+            1,
+            2
+          ],
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0,
+          "playable": true,
+          "unplayable_reason": null
+        },
+        {
+          "index": 3,
+          "card_id": "DEFEND_IRONCLAD",
+          "name": "防御",
+          "upgraded": false,
+          "target_type": "Self",
+          "requires_target": false,
+          "target_index_space": null,
+          "valid_target_indices": [],
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0,
+          "playable": true,
+          "unplayable_reason": null
+        },
+        {
+          "index": 4,
+          "card_id": "DEFEND_IRONCLAD",
+          "name": "防御",
+          "upgraded": false,
+          "target_type": "Self",
+          "requires_target": false,
+          "target_index_space": null,
+          "valid_target_indices": [],
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0,
+          "playable": true,
+          "unplayable_reason": null
+        }
+      ],
+      "enemies": [
+        {
+          "index": 0,
+          "enemy_id": "TWIG_SLIME_S",
+          "name": "树枝史莱姆（小）",
+          "current_hp": 12,
+          "max_hp": 12,
+          "block": 0,
+          "is_alive": true,
+          "is_hittable": true,
+          "powers": [],
+          "intent": "BUTT_MOVE",
+          "move_id": "BUTT_MOVE",
+          "intents": [
+            {
+              "index": 0,
+              "intent_type": "Attack",
+              "label": "4",
+              "damage": 4,
+              "hits": 1,
+              "total_damage": 4,
+              "status_card_count": null
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "enemy_id": "LEAF_SLIME_M",
+          "name": "树叶史莱姆（中）",
+          "current_hp": 34,
+          "max_hp": 34,
+          "block": 0,
+          "is_alive": true,
+          "is_hittable": true,
+          "powers": [],
+          "intent": "STICKY_SHOT",
+          "move_id": "STICKY_SHOT",
+          "intents": [
+            {
+              "index": 0,
+              "intent_type": "StatusCard",
+              "label": "2",
+              "damage": null,
+              "hits": null,
+              "total_damage": null,
+              "status_card_count": 2
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "enemy_id": "LEAF_SLIME_S",
+          "name": "树叶史莱姆（小）",
+          "current_hp": 16,
+          "max_hp": 16,
+          "block": 0,
+          "is_alive": true,
+          "is_hittable": true,
+          "powers": [],
+          "intent": "GOOP_MOVE",
+          "move_id": "GOOP_MOVE",
+          "intents": [
+            {
+              "index": 0,
+              "intent_type": "StatusCard",
+              "label": "1",
+              "damage": null,
+              "hits": null,
+              "total_damage": null,
+              "status_card_count": 1
+            }
+          ]
+        }
+      ]
+    },
+    "run": {
+      "character_id": "IRONCLAD",
+      "character_name": "铁甲战士",
+      "current_hp": 56,
+      "max_hp": 80,
+      "gold": 176,
+      "max_energy": 3,
+      "base_orb_slots": 0,
+      "deck": [
+        {
+          "index": 0,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 1,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 2,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 3,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 4,
+          "card_id": "STRIKE_IRONCLAD",
+          "name": "打击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 5,
+          "card_id": "DEFEND_IRONCLAD",
+          "name": "防御",
+          "upgraded": false,
+          "card_type": "Skill",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 6,
+          "card_id": "DEFEND_IRONCLAD",
+          "name": "防御",
+          "upgraded": false,
+          "card_type": "Skill",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 7,
+          "card_id": "DEFEND_IRONCLAD",
+          "name": "防御",
+          "upgraded": false,
+          "card_type": "Skill",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 8,
+          "card_id": "DEFEND_IRONCLAD",
+          "name": "防御",
+          "upgraded": false,
+          "card_type": "Skill",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        },
+        {
+          "index": 9,
+          "card_id": "BASH",
+          "name": "痛击",
+          "upgraded": false,
+          "card_type": "Attack",
+          "rarity": "Basic",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 2,
+          "star_cost": 0
+        },
+        {
+          "index": 10,
+          "card_id": "ASCENDERS_BANE",
+          "name": "进阶之灾",
+          "upgraded": false,
+          "card_type": "Curse",
+          "rarity": "Curse",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": -1,
+          "star_cost": 0
+        },
+        {
+          "index": 11,
+          "card_id": "THUNDERCLAP",
+          "name": "闪电霹雳+",
+          "upgraded": true,
+          "card_type": "Attack",
+          "rarity": "Common",
+          "costs_x": false,
+          "star_costs_x": false,
+          "energy_cost": 1,
+          "star_cost": 0
+        }
+      ],
+      "relics": [
+        {
+          "index": 0,
+          "relic_id": "BURNING_BLOOD",
+          "name": "燃烧之血",
+          "description": "在战斗结束时，回复[green]6[/green]点生命。",
+          "stack": null,
+          "is_melted": false
+        },
+        {
+          "index": 1,
+          "relic_id": "SILVER_CRUCIBLE",
+          "name": "白银熔炉",
+          "description": "你遇到的前[blue]3[/blue]组卡牌奖励将是被[gold]升级[/gold]过的。你打开的第一个宝箱将是[red]空的[/red]",
+          "stack": null,
+          "is_melted": false
+        }
+      ],
+      "players": [
+        {
+          "player_id": "1",
+          "slot_index": 0,
+          "is_local": true,
+          "is_connected": true,
+          "character_id": "IRONCLAD",
+          "character_name": "铁甲战士",
+          "current_hp": 56,
+          "max_hp": 80,
+          "gold": 176,
+          "is_alive": true
+        }
+      ],
+      "potions": [
+        {
+          "index": 0,
+          "potion_id": null,
+          "name": null,
+          "description": null,
+          "rarity": null,
+          "occupied": false,
+          "usage": null,
+          "target_type": null,
+          "is_queued": false,
+          "requires_target": false,
+          "target_index_space": null,
+          "valid_target_indices": [],
+          "can_use": false,
+          "can_discard": false
+        },
+        {
+          "index": 1,
+          "potion_id": null,
+          "name": null,
+          "description": null,
+          "rarity": null,
+          "occupied": false,
+          "usage": null,
+          "target_type": null,
+          "is_queued": false,
+          "requires_target": false,
+          "target_index_space": null,
+          "valid_target_indices": [],
+          "can_use": false,
+          "can_discard": false
+        }
+      ]
+    },
+    "multiplayer": null,
+    "multiplayer_lobby": null,
+    "map": null,
+    "selection": null,
+    "character_select": null,
+    "timeline": null,
+    "chest": null,
+    "event": null,
+    "shop": null,
+    "rest": null,
+    "reward": null,
+    "modal": null,
+    "game_over": null
+  },
+  "expected_action": {
+    "action_name": "play_card",
+    "candidate_id": "play_card|1|0",
+    "card_id": "BASH",
+    "card_name": "痛击",
+    "card_index": 1,
+    "target_name": "树枝史莱姆（小）",
+    "target_index": 0,
+    "confidence": 0.6,
+    "decision_tags": [
+      "play_card",
+      "engine_setup"
+    ]
+  },
+  "expected_candidate": {
+    "candidate_id": "play_card|1|0",
+    "action_name": "play_card",
+    "card_index": 1,
+    "target_index": 0,
+    "label": "痛击",
+    "card_name": "痛击",
+    "card_id": "BASH",
+    "card_type": "",
+    "enabled": true,
+    "reason": "这一步更多是基于当前可见信息的低置信度功能性预估。",
+    "headline": "局面判断：当前有伤害压力。可见伤害 4，当前格挡 0，还差 4。",
+    "teaching": "教学重点：这种回合需要平衡防线和输出，先看能不能用单步就减掉部分可见压力。",
+    "matchup_note": "对局提醒：多目标回合要同时看总伤害、减员和后续节奏。",
+    "target_name": "树枝史莱姆（小）",
+    "target_reason": "目标选择：当前按你指定的目标处理【树枝史莱姆（小）】。",
+    "notes": [
+      "仅基于当前可见信息的预估。",
+      "这张牌当前没有识别到明确的直伤或格挡信号。"
+    ],
+    "matchup_tags": [],
+    "action": {
+      "action_name": "play_card",
+      "card_index": 1,
+      "target_index": 0
+    },
+    "features": {
+      "is_end_turn": 0.0,
+      "is_play_card": 1.0,
+      "card_cost": 2.0,
+      "card_damage": 0.0,
+      "card_block": 0.0,
+      "projected_damage": 0.0,
+      "projected_block_delta": 0.0,
+      "projected_self_damage": 0.0,
+      "projected_unblocked_after": 4.0,
+      "gap_reduction": 0.0,
+      "gap_remaining_ratio": 1.0,
+      "post_gap_leq_one": 0.0,
+      "post_gap_zero": 0.0,
+      "projected_kill_count": 0.0,
+      "projected_prevented_damage": 0.0,
+      "remaining_energy": 1.0,
+      "local_confidence": 0.45,
+      "targets_all_enemies": 0.0,
+      "requires_target": 1.0,
+      "is_attack": 0.0,
+      "is_skill": 0.0,
+      "is_power": 0.0,
+      "target_current_hp": 12.0,
+      "target_remaining_hp_after": 12.0,
+      "target_damage_ratio": 0.0,
+      "target_intent_damage": 4.0,
+      "target_is_attacker": 1.0,
+      "projected_split_triggered": 0.0,
+      "skill_tax_attack": 0.0,
+      "skill_tax_skill": 0.0
+    },
+    "feature_vector": [
+      0.0,
+      1.0,
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      4.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.45,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      12.0,
+      12.0,
+      0.0,
+      4.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "preview": {
+      "phase": "COMBAT",
+      "action_name": "play_card",
+      "label": "痛击",
+      "enabled": true,
+      "card_index": 1,
+      "target_index": 0,
+      "target_name": "树枝史莱姆（小）",
+      "energy_cost": 2,
+      "projected_damage": 0,
+      "projected_block_delta": 0,
+      "projected_self_damage": 0,
+      "projected_block_after": 0,
+      "projected_incoming_after": 4,
+      "projected_unblocked_after": 4,
+      "projected_kill_count": 0,
+      "projected_prevented_damage": 0,
+      "remaining_energy": 1,
+      "confidence": 0.45,
+      "reason": "这一步更多是基于当前可见信息的低置信度功能性预估。",
+      "notes": [
+        "仅基于当前可见信息的预估。",
+        "这张牌当前没有识别到明确的直伤或格挡信号。"
+      ],
+      "matchup_tags": [],
+      "alternative_line": "为什么不先打【打击】：【痛击】是当前回合更好的可见交换。",
+      "target_pick_reason": "preferred_target",
+      "target_reason": "目标选择：当前按你指定的目标处理【树枝史莱姆（小）】。",
+      "projected_split_triggered": false,
+      "projected_enemies": [
+        {
+          "index": 0,
+          "name": "树枝史莱姆（小）",
+          "enemy_id": "TWIG_SLIME_S",
+          "current_hp": 12,
+          "max_hp": 12,
+          "is_alive": true,
+          "is_hittable": true,
+          "intents": [
+            {
+              "index": 0,
+              "intent_type": "Attack",
+              "label": "4",
+              "damage": 4,
+              "hits": 1,
+              "total_damage": 4,
+              "status_card_count": null
+            }
+          ]
+        },
+        {
+          "index": 1,
+          "name": "树叶史莱姆（中）",
+          "enemy_id": "LEAF_SLIME_M",
+          "current_hp": 34,
+          "max_hp": 34,
+          "is_alive": true,
+          "is_hittable": true,
+          "intents": [
+            {
+              "index": 0,
+              "intent_type": "StatusCard",
+              "label": "2",
+              "damage": null,
+              "hits": null,
+              "total_damage": null,
+              "status_card_count": 2
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "name": "树叶史莱姆（小）",
+          "enemy_id": "LEAF_SLIME_S",
+          "current_hp": 16,
+          "max_hp": 16,
+          "is_alive": true,
+          "is_hittable": true,
+          "intents": [
+            {
+              "index": 0,
+              "intent_type": "StatusCard",
+              "label": "1",
+              "damage": null,
+              "hits": null,
+              "total_damage": null,
+              "status_card_count": 1
+            }
+          ]
+        }
+      ],
+      "targets_all_enemies": false,
+      "headline": "局面判断：当前有伤害压力。可见伤害 4，当前格挡 0，还差 4。",
+      "teaching": "教学重点：这种回合需要平衡防线和输出，先看能不能用单步就减掉部分可见压力。",
+      "matchup_note": "对局提醒：多目标回合要同时看总伤害、减员和后续节奏。",
+      "best_alternative": {
+        "label": "打击",
+        "card_index": 2,
+        "target_index": 0,
+        "target_name": "树枝史莱姆（小）",
+        "reason": "这一步更多是基于当前可见信息的低置信度功能性预估。",
+        "projected_unblocked_after": 4,
+        "projected_damage": 0,
+        "projected_block_delta": 0
+      }
+    },
+    "candidate_index": 0
+  },
+  "transition_summary": {
+    "screen_transition": "COMBAT->MAP",
+    "previous_turn": 1,
+    "next_turn": null,
+    "turn_advanced": false,
+    "same_turn": false,
+    "player_delta": {
+      "hp_before": 56,
+      "hp_after": null,
+      "block_before": 0,
+      "block_after": null,
+      "energy_before": 3,
+      "energy_after": null,
+      "hp_delta": null,
+      "block_delta": null,
+      "energy_delta": null
+    },
+    "hand_delta": {
+      "cards_removed": [
+        {
+          "card_id": "ASCENDERS_BANE",
+          "count": 1
+        },
+        {
+          "card_id": "BASH",
+          "count": 1
+        },
+        {
+          "card_id": "DEFEND_IRONCLAD",
+          "count": 2
+        },
+        {
+          "card_id": "STRIKE_IRONCLAD",
+          "count": 1
+        }
+      ],
+      "cards_added": []
+    },
+    "enemy_deltas": [
+      {
+        "index": 0,
+        "name": "树枝史莱姆（小）",
+        "hp_before": 12,
+        "hp_after": null,
+        "block_before": 0,
+        "block_after": null,
+        "alive_before": true,
+        "alive_after": false
+      },
+      {
+        "index": 1,
+        "name": "树叶史莱姆（中）",
+        "hp_before": 34,
+        "hp_after": null,
+        "block_before": 0,
+        "block_after": null,
+        "alive_before": true,
+        "alive_after": false
+      },
+      {
+        "index": 2,
+        "name": "树叶史莱姆（小）",
+        "hp_before": 16,
+        "hp_after": null,
+        "block_before": 0,
+        "block_after": null,
+        "alive_before": true,
+        "alive_after": false
+      }
+    ],
+    "state_changed": true
+  },
+  "notes": {
+    "label_quality": "medium",
+    "summary": "Inferred `play_card` from the previous combat state with best transition score 3.00."
+  }
+}

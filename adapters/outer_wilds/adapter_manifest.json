@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "discoverable": true,
+  "adapter_id": "outer_wilds",
+  "game_name": "Outer Wilds (星际拓荒)",
+  "default_config": {
+    "script_path": "${PROJECT_DIR}/ow_companion_llm.py",
+    "save_dir": "%USERPROFILE%/AppData/LocalLow/Mobius Digital/Outer Wilds",
+    "adapter_dir": "${PROJECT_DIR}/adapters/outer_wilds",
+    "role_card": "You are a calm, low-pressure space companion. Speak gently and protect the player's sense of discovery. Use shared scene snapshots when available to ground the answer in the current need, scene guess, and next useful direction.",
+    "model": "",
+    "request_visible_messages": "",
+    "persisted_visible_messages": "",
+    "restored_visible_messages": "",
+    "enable_voice_input": false,
+    "enable_voice_output": false,
+    "enable_vision": true,
+    "interaction_mode": "companion",
+    "spoiler_level": "hint",
+    "action_permission": "analysis_only",
+    "enable_session_summary": true,
+    "status": "ready"
+  }
+}

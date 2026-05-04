@@ -1,0 +1,8 @@
+﻿{
+    "started_at":  "2026-04-16 02:58:55",
+    "pid":  7300,
+    "transcript_log":  "c:\\Users\\Fog\\Desktop\\ow\\adapters\\slay_the_spire2\\runtime\\run_summary\\overnight_refresh\\overnight_refresh_20260416_025855.transcript.log",
+    "iterations":  18,
+    "sleep_seconds":  1500,
+    "mode":  "refresh_only_no_promotion"
+}

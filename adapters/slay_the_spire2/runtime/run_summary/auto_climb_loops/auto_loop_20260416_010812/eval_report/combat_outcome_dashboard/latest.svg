@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1786" height="680" viewBox="0 0 1786 680">
+<rect x="0.0" y="0.0" width="1786.0" height="680.0" fill="#0F1318" stroke="none" rx="0.0" />
+<rect x="40.0" y="40.0" width="1706.0" height="230.0" fill="#171C22" stroke="none" rx="18.0" />
+<text x="66.0" y="74.0" fill="#E6EDF5" font-size="24" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="700" text-anchor="start">STS2 Auto Climb Outcome Dashboard - auto_loop_20260416_010812</text>
+<text x="66.0" y="106.0" fill="#93A4B8" font-size="16" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">Overall  n=17  Win 0.0%  Loss 11.8%  Trunc 88.2%</text>
+<rect x="1456.0" y="60.0" width="18.0" height="10.0" fill="#37C871" stroke="none" rx="2.0" />
+<text x="1481.0" y="70.0" fill="#93A4B8" font-size="13" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">Win</text>
+<rect x="1548.0" y="60.0" width="18.0" height="10.0" fill="#FF6678" stroke="none" rx="2.0" />
+<text x="1573.0" y="70.0" fill="#93A4B8" font-size="13" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">Loss</text>
+<rect x="1640.0" y="60.0" width="18.0" height="10.0" fill="#F5C45B" stroke="none" rx="2.0" />
+<text x="1665.0" y="70.0" fill="#93A4B8" font-size="13" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">Truncated</text>
+<text x="893.0" y="160.0" fill="#E6EDF5" font-size="16" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="middle">Outcome Rates By Tier</text>
+<rect x="80.0" y="180.0" width="381.0" height="74.0" fill="#222A33" stroke="none" rx="6.0" />
+<rect x="80.0" y="180.0" width="381.0" height="74.0" fill="#F5C45B" stroke="none" rx="0.0" />
+<rect x="80.0" y="180.0" width="381.0" height="74.0" fill="none" stroke="#2D3642" rx="6.0" />
+<text x="270.5" y="213.0" fill="#E6EDF5" font-size="20" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="700" text-anchor="middle">0.0%</text>
+<text x="270.5" y="236.0" fill="#93A4B8" font-size="12" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="middle">n=4</text>
+<text x="270.5" y="278.0" fill="#E6EDF5" font-size="14" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="middle">Weak</text>
+<rect x="495.0" y="180.0" width="381.0" height="74.0" fill="#222A33" stroke="none" rx="6.0" />
+<rect x="495.0" y="180.0" width="58.6" height="74.0" fill="#FF6678" stroke="none" rx="0.0" />
+<rect x="553.6" y="180.0" width="322.4" height="74.0" fill="#F5C45B" stroke="none" rx="0.0" />
+<rect x="495.0" y="180.0" width="381.0" height="74.0" fill="none" stroke="#2D3642" rx="6.0" />
+<text x="685.5" y="213.0" fill="#E6EDF5" font-size="20" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="700" text-anchor="middle">0.0%</text>
+<text x="685.5" y="236.0" fill="#93A4B8" font-size="12" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="middle">n=13</text>
+<text x="685.5" y="278.0" fill="#E6EDF5" font-size="14" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="middle">Normal</text>
+<rect x="910.0" y="180.0" width="381.0" height="74.0" fill="#222A33" stroke="none" rx="6.0" />
+<rect x="910.0" y="180.0" width="381.0" height="74.0" fill="none" stroke="#2D3642" rx="6.0" />
+<text x="1100.5" y="225.0" fill="#93A4B8" font-size="14" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="middle">No data</text>
+<text x="1100.5" y="278.0" fill="#E6EDF5" font-size="14" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="middle">Elite</text>
+<rect x="1325.0" y="180.0" width="381.0" height="74.0" fill="#222A33" stroke="none" rx="6.0" />
+<rect x="1325.0" y="180.0" width="381.0" height="74.0" fill="none" stroke="#2D3642" rx="6.0" />
+<text x="1515.5" y="225.0" fill="#93A4B8" font-size="14" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="middle">No data</text>
+<text x="1515.5" y="278.0" fill="#E6EDF5" font-size="14" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="600" text-anchor="middle">Boss</text>
+<rect x="40.0" y="276.0" width="840.0" height="160.0" fill="#171C22" stroke="none" rx="18.0" />
+<text x="60.0" y="304.0" fill="#E6EDF5" font-size="18" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="700" text-anchor="start">Weak Encounters</text>
+<text x="60.0" y="326.0" fill="#93A4B8" font-size="13" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">encounters=3 | samples=4 | mean win=0.0%</text>
+<text x="60.0" y="359.0" fill="#E6EDF5" font-size="13" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">蟾蜍蝌蚪 + 蟾蜍蝌蚪</text>
+<rect x="290.0" y="347.0" width="360.0" height="12.0" fill="#222A33" stroke="none" rx="6.0" />
+<rect x="290.0" y="347.0" width="360.0" height="12.0" fill="#F5C45B" stroke="none" rx="0.0" />
+<rect x="290.0" y="347.0" width="360.0" height="12.0" fill="none" stroke="#2D3642" rx="6.0" />
+<text x="666.0" y="358.0" fill="#93A4B8" font-size="12" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">0.0% | n=2</text>
+<text x="60.0" y="377.0" fill="#E6EDF5" font-size="13" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">树叶史莱姆（小） + 树枝史莱姆（中）</text>
+<rect x="290.0" y="365.0" width="360.0" height="12.0" fill="#222A33" stroke="none" rx="6.0" />
+<rect x="290.0" y="365.0" width="360.0" height="12.0" fill="#F5C45B" stroke="none" rx="0.0" />
+<rect x="290.0" y="365.0" width="360.0" height="12.0" fill="none" stroke="#2D3642" rx="6.0" />
+<text x="666.0" y="376.0" fill="#93A4B8" font-size="12" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">0.0% | n=1</text>
+<text x="60.0" y="395.0" fill="#E6EDF5" font-size="13" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">树叶史莱姆（小） + 树枝史莱姆（中） + 树…</text>
+<rect x="290.0" y="383.0" width="360.0" height="12.0" fill="#222A33" stroke="none" rx="6.0" />
+<rect x="290.0" y="383.0" width="360.0" height="12.0" fill="#F5C45B" stroke="none" rx="0.0" />
+<rect x="290.0" y="383.0" width="360.0" height="12.0" fill="none" stroke="#2D3642" rx="6.0" />
+<text x="666.0" y="394.0" fill="#93A4B8" font-size="12" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">0.0% | n=1</text>
+<rect x="906.0" y="276.0" width="840.0" height="214.0" fill="#171C22" stroke="none" rx="18.0" />
+<text x="926.0" y="304.0" fill="#E6EDF5" font-size="18" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="700" text-anchor="start">Normal Encounters</text>
+<text x="926.0" y="326.0" fill="#93A4B8" font-size="13" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">encounters=6 | samples=13 | mean win=0.0%</text>
+<text x="926.0" y="359.0" fill="#E6EDF5" font-size="13" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">噬尸蛞蝓 + 噬尸蛞蝓</text>
+<rect x="1156.0" y="347.0" width="360.0" height="12.0" fill="#222A33" stroke="none" rx="6.0" />
+<rect x="1156.0" y="347.0" width="360.0" height="12.0" fill="#F5C45B" stroke="none" rx="0.0" />
+<rect x="1156.0" y="347.0" width="360.0" height="12.0" fill="none" stroke="#2D3642" rx="6.0" />
+<text x="1532.0" y="358.0" fill="#93A4B8" font-size="12" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">0.0% | n=3</text>
+<text x="926.0" y="377.0" fill="#E6EDF5" font-size="13" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">化石追踪者</text>
+<rect x="1156.0" y="365.0" width="360.0" height="12.0" fill="#222A33" stroke="none" rx="6.0" />
+<rect x="1156.0" y="365.0" width="180.0" height="12.0" fill="#FF6678" stroke="none" rx="0.0" />
+<rect x="1336.0" y="365.0" width="180.0" height="12.0" fill="#F5C45B" stroke="none" rx="0.0" />
+<rect x="1156.0" y="365.0" width="360.0" height="12.0" fill="none" stroke="#2D3642" rx="6.0" />
+<text x="1532.0" y="376.0" fill="#93A4B8" font-size="12" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">0.0% | n=2</text>
+<text x="926.0" y="395.0" fill="#E6EDF5" font-size="13" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">小啃兽</text>
+<rect x="1156.0" y="383.0" width="360.0" height="12.0" fill="#222A33" stroke="none" rx="6.0" />
+<rect x="1156.0" y="383.0" width="360.0" height="12.0" fill="#F5C45B" stroke="none" rx="0.0" />
+<rect x="1156.0" y="383.0" width="360.0" height="12.0" fill="none" stroke="#2D3642" rx="6.0" />
+<text x="1532.0" y="394.0" fill="#93A4B8" font-size="12" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">0.0% | n=2</text>
+<text x="926.0" y="413.0" fill="#E6EDF5" font-size="13" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">异蛙寄生虫</text>
+<rect x="1156.0" y="401.0" width="360.0" height="12.0" fill="#222A33" stroke="none" rx="6.0" />
+<rect x="1156.0" y="401.0" width="180.0" height="12.0" fill="#FF6678" stroke="none" rx="0.0" />
+<rect x="1336.0" y="401.0" width="180.0" height="12.0" fill="#F5C45B" stroke="none" rx="0.0" />
+<rect x="1156.0" y="401.0" width="360.0" height="12.0" fill="none" stroke="#2D3642" rx="6.0" />
+<text x="1532.0" y="412.0" fill="#93A4B8" font-size="12" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">0.0% | n=2</text>
+<text x="926.0" y="431.0" fill="#E6EDF5" font-size="13" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">毛绒伏地虫</text>
+<rect x="1156.0" y="419.0" width="360.0" height="12.0" fill="#222A33" stroke="none" rx="6.0" />
+<rect x="1156.0" y="419.0" width="360.0" height="12.0" fill="#F5C45B" stroke="none" rx="0.0" />
+<rect x="1156.0" y="419.0" width="360.0" height="12.0" fill="none" stroke="#2D3642" rx="6.0" />
+<text x="1532.0" y="430.0" fill="#93A4B8" font-size="12" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">0.0% | n=2</text>
+<text x="926.0" y="449.0" fill="#E6EDF5" font-size="13" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">海洋混混</text>
+<rect x="1156.0" y="437.0" width="360.0" height="12.0" fill="#222A33" stroke="none" rx="6.0" />
+<rect x="1156.0" y="437.0" width="360.0" height="12.0" fill="#F5C45B" stroke="none" rx="0.0" />
+<rect x="1156.0" y="437.0" width="360.0" height="12.0" fill="none" stroke="#2D3642" rx="6.0" />
+<text x="1532.0" y="448.0" fill="#93A4B8" font-size="12" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">0.0% | n=2</text>
+<rect x="40.0" y="516.0" width="840.0" height="124.0" fill="#171C22" stroke="none" rx="18.0" />
+<text x="60.0" y="544.0" fill="#E6EDF5" font-size="18" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="700" text-anchor="start">Elite Encounters</text>
+<text x="60.0" y="566.0" fill="#93A4B8" font-size="13" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">encounters=0 | samples=0 | mean win=0.0%</text>
+<text x="460.0" y="578.0" fill="#93A4B8" font-size="16" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="middle">No encounters yet</text>
+<rect x="906.0" y="516.0" width="840.0" height="124.0" fill="#171C22" stroke="none" rx="18.0" />
+<text x="926.0" y="544.0" fill="#E6EDF5" font-size="18" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="700" text-anchor="start">Boss Encounters</text>
+<text x="926.0" y="566.0" fill="#93A4B8" font-size="13" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="start">encounters=0 | samples=0 | mean win=0.0%</text>
+<text x="1326.0" y="578.0" fill="#93A4B8" font-size="16" font-family="Segoe UI, Microsoft YaHei, sans-serif" font-weight="400" text-anchor="middle">No encounters yet</text>
+</svg>
